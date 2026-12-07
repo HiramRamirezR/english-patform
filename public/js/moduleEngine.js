@@ -1,4 +1,4 @@
-import { db } from './auth.js';
+import { db, auth } from './auth.js';
 import { collection, addDoc, serverTimestamp, doc, updateDoc, arrayUnion } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore.js";
 import { getStorage, ref, uploadBytes, getDownloadURL } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-storage.js";
 import { sendDiscordNotification } from './discord.js';
@@ -2027,6 +2027,18 @@ export class MoonsforestEngine {
             return;
         }
 
+        // Cupo semanal (1 audio cada 7 días): se valida en el servidor antes de grabar
+        const quota = await this.callEvaluationFunction({ action: 'check' });
+        if (!quota.ok) {
+            Swal.fire({
+                title: '⏳ Ya enviaste tu audio de esta semana',
+                text: quota.error || 'Vuelve la próxima semana para tu siguiente evaluación.',
+                icon: 'info',
+                confirmButtonColor: '#3b82f6'
+            });
+            return;
+        }
+
         // Rate limiting: max 1 evaluación cada 5 minutos
         const lastEvalKey = `last_eval_${this.options.userId}`;
         const lastEvalTime = parseInt(localStorage.getItem(lastEvalKey) || '0');
@@ -2254,6 +2266,28 @@ export class MoonsforestEngine {
         });
     }
 
+    // Llama a la Netlify Function create-evaluation con el token del alumno
+    async callEvaluationFunction(payload) {
+        try {
+            const user = auth.currentUser;
+            if (!user) return { ok: false, error: 'Inicia sesión de nuevo.' };
+
+            const token = await user.getIdToken();
+            const res = await fetch('/.netlify/functions/create-evaluation', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                    'Authorization': `Bearer ${token}`
+                },
+                body: JSON.stringify(payload)
+            });
+            const data = await res.json().catch(() => ({}));
+            return res.ok ? { ...data, ok: true } : { ok: false, error: data.error || `Error ${res.status}` };
+        } catch (err) {
+            return { ok: false, error: err.message };
+        }
+    }
+
     async uploadEvaluation(blobs, evalData) {
         const moduleId = this.options.moduleId || 'unknown';
         const lessonId = this.options.lessonId || 'unknown';
@@ -2304,22 +2338,29 @@ export class MoonsforestEngine {
         const lastEvalKey = `last_eval_${this.options.userId}`;
         localStorage.setItem(lastEvalKey, String(Date.now()));
 
-        // Crear documento en Firestore
-        const evalDoc = {
-            userId,
+        // Registrar la evaluación en el servidor (valida premium y cupo semanal)
+        const transcript = evalData.lines
+            .filter(l => l.role === 'student')
+            .map(l => ({ en: l.en, es: l.es }));
+
+        const result = await this.callEvaluationFunction({
+            action: 'create',
             moduleId,
             lessonId,
-            status: 'pending',
-            audioUrl,
             fileName,
-            transcript: evalData.lines
-                .filter(l => l.role === 'student')
-                .map(l => ({ en: l.en, es: l.es })),
-            createdAt: serverTimestamp(),
-            premium: true
-        };
+            audioUrl,
+            transcript
+        });
 
-        await addDoc(collection(db, 'evaluations'), evalDoc);
+        if (!result.ok) {
+            Swal.fire({
+                title: 'No se pudo enviar',
+                text: result.error,
+                icon: 'error',
+                confirmButtonColor: '#ef4444'
+            });
+            return;
+        }
 
         // Notificar Discord
         try {

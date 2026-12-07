@@ -16,11 +16,18 @@ service cloud.firestore {
     match /users/{userId} {
       allow read: if isSignedIn() && request.auth.uid == userId;
       allow read: if isAdmin();
-      allow create: if isSignedIn() && request.auth.uid == userId 
-                      && request.resource.data.get('isAdmin', false) == false;
-      allow update: if (isAdmin()) || 
-                      (isSignedIn() && request.auth.uid == userId 
-                      && request.resource.data.get('isAdmin', false) == false);
+      // Campos de cobro: solo los escriben las Netlify Functions (Admin SDK) o un admin.
+      // El alumno no puede darse premium ni tocar IDs de Stripe/Mercado Pago.
+      allow create: if isSignedIn() && request.auth.uid == userId
+                      && request.resource.data.get('isAdmin', false) == false
+                      && request.resource.data.get('isPremium', false) == false;
+      allow update: if (isAdmin()) ||
+                      (isSignedIn() && request.auth.uid == userId
+                      && request.resource.data.get('isAdmin', false) == false
+                      && !request.resource.data.diff(resource.data).affectedKeys().hasAny([
+                          'isAdmin', 'isPremium', 'premiumUntil',
+                          'stripeCustomerId', 'stripeSubscriptionId', 'mpSubscriptionId'
+                      ]));
     }
 
     // Reglas para la colección de maestros (PÚBLICA para alumnos)
@@ -38,7 +45,8 @@ service cloud.firestore {
 
     // Reglas para evaluaciones
     match /evaluations/{evalId} {
-      allow create: if isSignedIn() && request.resource.data.userId == request.auth.uid;
+      // Solo la Netlify Function create-evaluation crea evaluaciones (valida premium y cupo semanal)
+      allow create: if false;
       allow read, update, delete: if isAdmin();
       allow read: if isSignedIn() && resource.data.userId == request.auth.uid;
     }

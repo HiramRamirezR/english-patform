@@ -1361,12 +1361,24 @@ document.addEventListener('DOMContentLoaded', () => {
 /*  ONBOARDING TUTORIAL — Tour interactivo para nuevos exploradores           */
 /* -------------------------------------------------------------------------- */
 function showOnboardingTutorial(profile) {
+    // Se muestra una sola vez por alumno: si ya se vio, no volver a mostrarlo
+    const storageKey = `moonsforest_onboarding_${currentUser?.uid}`;
+    if (profile.onboardingSeen === true || localStorage.getItem(storageKey) === 'true') return;
+
     const completedLessons = profile.completedLessons || [];
     const weeklyProgress = profile.weeklyProgress || {};
 
     // Solo mostrar si es completamente nuevo (sin lecciones, sin progreso semanal)
     const isNew = completedLessons.length === 0 && Object.keys(weeklyProgress).length === 0;
     if (!isNew) return;
+
+    // Marcar como visto antes de mostrarlo, para que cerrar la página no lo vuelva a mostrar
+    localStorage.setItem(storageKey, 'true');
+    if (currentUser?.uid) {
+        updateDoc(doc(db, 'users', currentUser.uid), { onboardingSeen: true }).catch(err => {
+            console.warn('No se pudo guardar onboardingSeen:', err);
+        });
+    }
 
     // Esperar a que el DOM esté listo
     setTimeout(() => showTutorialStep(1), 800);

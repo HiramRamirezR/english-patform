@@ -1,10 +1,10 @@
 // public/js/payment.js
-// Mercado Pago Checkout Integration
+// Stripe Checkout Integration
 import { sendDiscordNotification } from './discord.js';
 
 /**
  * Inicia el flujo de suscripción premium ($100/mes)
- * Llama a la Netlify Function y redirige a Mercado Pago
+ * Llama a la Netlify Function y redirige a Stripe Checkout
  */
 export async function startSubscription(userId, userName, email) {
     try {
@@ -38,12 +38,13 @@ export async function startSubscription(userId, userName, email) {
         if (!result.isConfirmed) return;
 
         Swal.fire({
-            title: 'Conectando con Mercado Pago...',
+            title: 'Conectando con Stripe...',
             allowOutsideClick: false,
             didOpen: () => { Swal.showLoading(); }
         });
 
-        const response = await fetch('/.netlify/functions/mercadopago/create-subscription', {
+        // Crear sesión de checkout
+        const response = await fetch('/.netlify/functions/stripe-checkout', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({
@@ -56,13 +57,13 @@ export async function startSubscription(userId, userName, email) {
         const data = await response.json();
 
         if (!response.ok) {
-            throw new Error(data.error || 'Error al conectar con Mercado Pago');
+            throw new Error(data.error || 'Error al conectar con Stripe');
         }
 
         Swal.close();
 
-        // Redirigir a Mercado Pago Checkout
-        window.location.href = data.init_point;
+        // Redirigir a la página de pago alojada por Stripe
+        window.location.href = data.url;
 
     } catch (error) {
         window.devWarn("Error en suscripción:", error);
@@ -95,7 +96,7 @@ export async function startSubscription(userId, userName, email) {
 }
 
 /**
- * Procesa el retorno de Mercado Pago (success/failure)
+ * Procesa el retorno de Stripe (success/cancelled)
  * Se llama desde mapa.js al cargar la página con ?payment=success
  */
 export async function handlePaymentReturn(userId) {
@@ -123,7 +124,7 @@ export async function handlePaymentReturn(userId) {
         if (window.location.pathname.includes('mapa.html')) {
             window.location.reload();
         }
-    } else if (status === 'failed') {
+    } else if (status === 'cancelled') {
         Swal.fire({
             title: 'Pago no completado',
             text: 'La suscripción no se procesó. Si crees que es un error, intenta de nuevo.',

@@ -1,234 +1,632 @@
 {
   "id": "m5",
-  "title": "Módulo 5: En Movimiento",
-  "description": "Describe lo que está pasando ahora con el presente continuo.",
+  "title": "Módulo 5: Las Rocas Parlantes",
+  "description": "Describe el tamaño, la edad y la velocidad de las cosas.",
   "lessons": [
     {
       "id": "m5l1",
-      "title": "5.1: I Am Running",
-      "desc": "Cómo decir lo que estás haciendo ahora.",
-      "icon": "🏃",
-      "vocab_new": ["I am running", "Running"],
+      "title": "5.1: Grande y Pequeño",
+      "desc": "Describir tamaños.",
+      "icon": "📏",
+      "vocab_new": [
+        "Big",
+        "Small"
+      ],
       "vocab_review": [],
-      "story": { "en": "What are you doing right now? Let's learn!", "es": "¿Qué estás haciendo ahora mismo? ¡Vamos a aprender!" },
-      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+      "story": {
+        "en": "Look at the big rock! It is big. Now look at the small bird. It is small.",
+        "es": "¡Mira la roca grande! Es grande. Ahora mira el pájaro pequeño. Es pequeño."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m5l2",
-      "title": "5.2: Eating and Drinking",
-      "desc": "Acciones con comida y bebida.",
-      "icon": "🍽️",
-      "vocab_new": ["Eating", "Drinking"],
-      "vocab_review": ["Running", "I am running"],
-      "story": { "en": "Are you eating? Are you drinking? Tell me!", "es": "¿Estás comiendo? ¿Estás bebiendo? ¡Dime!" },
-      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+      "title": "5.2: Feliz y Cansado",
+      "desc": "Cómo se sienten las cosas.",
+      "icon": "😊",
+      "vocab_new": [
+        "Happy",
+        "Tired"
+      ],
+      "vocab_review": [
+        "Big",
+        "Small"
+      ],
+      "story": {
+        "en": "The bear is happy! The climb is big, and I am tired now.",
+        "es": "¡El oso está feliz! La subida es grande, y ahora estoy cansado."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m5l3",
-      "title": "5.3: Reading and Writing",
-      "desc": "Acciones tranquilas.",
-      "icon": "📖",
-      "vocab_new": ["Reading", "Writing"],
-      "vocab_review": ["Eating", "Drinking"],
-      "story": { "en": "I am reading a book. Are you writing?", "es": "Estoy leyendo un libro. ¿Estás escribiendo?" },
-      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+      "title": "5.3: Nuevo y Viejo",
+      "desc": "Hablar de cosas nuevas y viejas.",
+      "icon": "🆕",
+      "vocab_new": [
+        "New",
+        "Old"
+      ],
+      "vocab_review": [
+        "Big",
+        "Happy"
+      ],
+      "story": {
+        "en": "This rock is old. That tree is new. Are you happy?",
+        "es": "Esta roca es vieja. Aquel árbol es nuevo. ¿Estás feliz?"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m5l4",
-      "title": "5.4: Singing and Dancing",
-      "desc": "Acciones divertidas.",
-      "icon": "🎤",
-      "vocab_new": ["Singing", "Dancing"],
-      "vocab_review": ["Reading", "Writing"],
-      "story": { "en": "Listen! Moon is singing. Are you dancing?", "es": "¡Escucha! Moon está cantando. ¿Estás bailando?" },
-      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+      "title": "5.4: Rápido y Lento",
+      "desc": "Hablar de la velocidad.",
+      "icon": "⚡",
+      "vocab_new": [
+        "Fast",
+        "Slow"
+      ],
+      "vocab_review": [
+        "Old",
+        "New"
+      ],
+      "story": {
+        "en": "The river is fast! The bear is slow. Are you fast or slow?",
+        "es": "¡El río es rápido! El oso es lento. ¿Eres rápido o lento?"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m5l5",
-      "title": "5.5: Mini-Reto en Movimiento",
-      "desc": "Todo lo que estás haciendo.",
-      "icon": "⭐",
-      "vocab_new": [],
-      "vocab_review": ["Running", "Eating", "Drinking", "Reading", "Writing", "Singing", "Dancing", "I am running"],
-      "story": { "en": "Time for a movement challenge!", "es": "¡Hora de un reto en movimiento!" },
-      "flow": ["story_moment", "speed_speak", "matching", "boss_battle"]
+      "title": "5.5: Un perro grande",
+      "desc": "Describir a un perro.",
+      "icon": "🐶",
+      "vocab_new": [
+        "Dog",
+        "The dog is big"
+      ],
+      "vocab_review": [
+        "Big",
+        "Happy"
+      ],
+      "story": {
+        "en": "Here is my dog. The dog is big and happy!",
+        "es": "Aquí está mi perro. ¡El perro es grande y feliz!"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m5l6",
-      "title": "5.6: Swimming and Flying",
-      "desc": "En el agua y en el aire.",
-      "icon": "🏊",
-      "vocab_new": ["Swimming", "Flying"],
-      "vocab_review": ["Running", "Singing"],
-      "story": { "en": "Fish are swimming. Birds are flying. What about you?", "es": "Los peces nadan. Los pájaros vuelan. ¿Y tú?" },
-      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+      "title": "5.6: La roca vieja",
+      "desc": "Describir una roca.",
+      "icon": "🪨",
+      "vocab_new": [
+        "Rock",
+        "The rock is old"
+      ],
+      "vocab_review": [
+        "Old",
+        "Big"
+      ],
+      "story": {
+        "en": "Moon touches the rock. The rock is old and big. Listen!",
+        "es": "Moon toca la roca. La roca es vieja y grande. ¡Escucha!"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m5l7",
-      "title": "5.7: Cooking and Playing",
-      "desc": "En la cocina y en el juego.",
-      "icon": "🍳",
-      "vocab_new": ["Cooking", "Playing"],
-      "vocab_review": ["Swimming", "Flying", "Eating"],
-      "story": { "en": "Moon is cooking! The children are playing.", "es": "¡Moon está cocinando! Los niños están jugando." },
-      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+      "title": "5.7: ¿Es rápido?",
+      "desc": "Preguntar por la velocidad.",
+      "icon": "🐇",
+      "vocab_new": [
+        "It is fast",
+        "It is slow"
+      ],
+      "vocab_review": [
+        "Fast",
+        "Slow",
+        "Rock"
+      ],
+      "story": {
+        "en": "Is the river fast? Yes, it is fast! Is the bear fast? No, it is slow.",
+        "es": "¿El río es rápido? ¡Sí, es rápido! ¿El oso es rápido? No, es lento."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m5l8",
-      "title": "5.8: Sleeping and Smiling",
-      "desc": "Descanso y alegría.",
-      "icon": "😴",
-      "vocab_new": ["Sleeping", "Smiling"],
-      "vocab_review": ["Cooking", "Playing", "Dancing"],
-      "story": { "en": "The baby is sleeping. Everyone is smiling!", "es": "El bebé está durmiendo. ¡Todos están sonriendo!" },
-      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+      "title": "5.8: Pájaro pequeño",
+      "desc": "Describir animales pequeños.",
+      "icon": "🐦",
+      "vocab_new": [
+        "Bird",
+        "Small bird"
+      ],
+      "vocab_review": [
+        "Small",
+        "Big"
+      ],
+      "story": {
+        "en": "Look at the small bird on the big rock! The bird is happy.",
+        "es": "¡Mira al pájaro pequeño sobre la roca grande! El pájaro está feliz."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m5l9",
-      "title": "5.9: Walking and Talking",
-      "desc": "Acciones cotidianas.",
-      "icon": "🚶",
-      "vocab_new": ["Walking", "Talking"],
-      "vocab_review": ["Sleeping", "Smiling"],
-      "story": { "en": "We are walking in the forest. We are talking!", "es": "Estamos caminando en el bosque. ¡Estamos hablando!" },
-      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+      "title": "5.9: Estoy cansado",
+      "desc": "Hablar de cómo te sientes al subir.",
+      "icon": "🥱",
+      "vocab_new": [
+        "I am tired",
+        "I am happy"
+      ],
+      "vocab_review": [
+        "Tired",
+        "Happy",
+        "Fast"
+      ],
+      "story": {
+        "en": "We climb fast. I am tired! But I am happy.",
+        "es": "Subimos rápido. ¡Estoy cansado! Pero estoy feliz."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m5l10",
-      "title": "5.10: Segundo Reto",
-      "desc": "Todo sobre acciones en movimiento.",
-      "icon": "⭐",
+      "title": "5.10: Repaso de Rocas",
+      "desc": "Repasa lo que ya sabes.",
+      "icon": "🔁",
       "vocab_new": [],
-      "vocab_review": ["Running", "Eating", "Drinking", "Reading", "Writing", "Singing", "Dancing", "Swimming", "Flying", "Cooking", "Playing", "Sleeping", "Smiling", "Walking", "Talking"],
-      "story": { "en": "Another movement challenge!", "es": "¡Otro reto en movimiento!" },
-      "flow": ["story_moment", "speed_speak", "matching", "boss_battle"]
+      "vocab_review": [
+        "Big",
+        "Small",
+        "Old",
+        "New",
+        "Fast",
+        "Slow"
+      ],
+      "story": {
+        "en": "Let's review! Is it big or small? Is it old or new? Is the river fast or slow?",
+        "es": "¡Repasemos! ¿Es grande o pequeña? ¿Es vieja o nueva? ¿El río es rápido o lento?"
+      },
+      "flow": [
+        "story_moment",
+        "echo_chamber",
+        "picture_it",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m5l11",
-      "title": "5.11: Rompecabezas I",
-      "desc": "Ordena acciones.",
-      "icon": "🧩",
-      "vocab_new": ["Listening", "Watching"],
-      "vocab_review": ["I am running", "Running", "Walking", "Eating"],
-      "story": { "en": "Put the action words in order!", "es": "¡Pon las palabras de acción en orden!" },
-      "flow": ["story_moment", "listen_click", "drag_and_drop", "echo_chamber", "fill_in_blank", "matching"]
+      "title": "5.11: Árbol nuevo",
+      "desc": "Hablar de cosas nuevas.",
+      "icon": "🌳",
+      "vocab_new": [
+        "Tree",
+        "It is new"
+      ],
+      "vocab_review": [
+        "New",
+        "Big"
+      ],
+      "story": {
+        "en": "Look at the tree! It is new. It is big and green.",
+        "es": "¡Mira el árbol! Es nuevo. Es grande y verde."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m5l12",
-      "title": "5.12: Rompecabezas II",
-      "desc": "Más oraciones en presente continuo.",
-      "icon": "🧩",
-      "vocab_new": ["Now"],
-      "vocab_review": ["Listening", "Watching", "Singing", "Dancing", "Reading"],
-      "story": { "en": "What are you doing now? Put it together!", "es": "¿Qué estás haciendo ahora? ¡Ármalo!" },
-      "flow": ["story_moment", "listen_click", "drag_and_drop", "echo_chamber", "fill_in_blank", "matching"]
+      "title": "5.12: Río y Montaña",
+      "desc": "Lugares de la montaña.",
+      "icon": "🏔️",
+      "vocab_new": [
+        "River",
+        "Mountain"
+      ],
+      "vocab_review": [
+        "Fast",
+        "Big"
+      ],
+      "story": {
+        "en": "We cross the river! The water is fast. Now we climb the big mountain.",
+        "es": "¡Cruzamos el río! El agua es rápida. Ahora subimos la gran montaña."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m5l13",
-      "title": "5.13: Traducción I",
-      "desc": "Piensa en inglés: ¿qué está pasando?",
-      "icon": "💡",
-      "vocab_new": ["Sitting", "Standing"],
-      "vocab_review": ["I am", "Running", "Eating", "Drinking", "Now"],
-      "story": { "en": "Think in English! What is happening?", "es": "¡Piensa en inglés! ¿Qué está pasando?" },
-      "flow": ["story_moment", "listen_click", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+      "title": "5.13: Perro viejo",
+      "desc": "Describir a tu mascota.",
+      "icon": "🐕",
+      "vocab_new": [
+        "Small dog",
+        "Old dog"
+      ],
+      "vocab_review": [
+        "Dog",
+        "Happy"
+      ],
+      "story": {
+        "en": "My dog is small and old. He is happy!",
+        "es": "Mi perro es pequeño y viejo. ¡Él está feliz!"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m5l14",
-      "title": "5.14: Traducción II",
-      "desc": "Más traducciones de acciones.",
-      "icon": "💡",
-      "vocab_new": ["Today"],
-      "vocab_review": ["Sitting", "Standing", "Swimming", "Flying", "Cooking", "Playing"],
-      "story": { "en": "Today we are learning! Translate the actions.", "es": "¡Hoy estamos aprendiendo! Traduce las acciones." },
-      "flow": ["story_moment", "listen_click", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+      "title": "5.14: Son pequeños",
+      "desc": "Hablar de varias cosas.",
+      "icon": "🐾",
+      "vocab_new": [
+        "They are small",
+        "They are big"
+      ],
+      "vocab_review": [
+        "Bird",
+        "Dog"
+      ],
+      "story": {
+        "en": "Look at the birds! They are small. The bears are big!",
+        "es": "¡Mira los pájaros! Son pequeños. ¡Los osos son grandes!"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m5l15",
-      "title": "5.15: The Great Movement",
-      "desc": "Une todo: acciones y presente continuo.",
-      "icon": "🏛️",
-      "vocab_new": ["Fast", "Slow"],
-      "vocab_review": ["Running", "Walking", "Eating", "Drinking", "Singing", "Dancing", "Swimming", "Flying", "Cooking", "Playing", "Sleeping", "Smiling", "Talking", "Reading", "Writing", "Now", "Today"],
-      "story": { "en": "The forest is full of movement! What is everyone doing?", "es": "¡El bosque está lleno de movimiento! ¿Qué está haciendo cada quién?" },
-      "flow": ["story_moment", "listen_click", "echo_chamber", "drag_and_drop", "fill_in_blank", "matching"]
+      "title": "5.15: Oso grande",
+      "desc": "Describir a un oso.",
+      "icon": "🐻",
+      "vocab_new": [
+        "Bear",
+        "Big bear"
+      ],
+      "vocab_review": [
+        "Big",
+        "Tree"
+      ],
+      "story": {
+        "en": "Moon sees a big bear near the tree. Hello, big bear!",
+        "es": "Moon ve un oso grande cerca del árbol. ¡Hola, oso grande!"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m5l16",
-      "title": "5.16: Echo Continuo: Actions",
-      "desc": "Repite acciones sin pausa.",
-      "icon": "🔁",
-      "vocab_new": [],
-      "vocab_review": ["Running", "Walking", "Eating", "Drinking", "Reading", "Writing", "Singing", "Dancing"],
-      "story": { "en": "Repeat the actions! Fast and clear!", "es": "¡Repite las acciones! ¡Rápido y claro!" },
-      "flow": ["story_moment", "echo_chamber", "speed_speak", "memory_flip", "matching", "boss_battle"]
+      "title": "5.16: El lobo viejo",
+      "desc": "Describir a un lobo.",
+      "icon": "🐺",
+      "vocab_new": [
+        "Wolf",
+        "It is old"
+      ],
+      "vocab_review": [
+        "Old",
+        "Slow"
+      ],
+      "story": {
+        "en": "The wolf is old, and it is slow. Be kind to the wolf!",
+        "es": "El lobo es viejo y lento. ¡Sé amable con el lobo!"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m5l17",
-      "title": "5.17: Echo Continuo: Movement",
-      "desc": "Más verbos en movimiento.",
-      "icon": "🔁",
-      "vocab_new": [],
-      "vocab_review": ["Swimming", "Flying", "Cooking", "Playing", "Sleeping", "Smiling", "Walking", "Talking"],
-      "story": { "en": "Keep going! Say what everyone is doing!", "es": "¡Sigue! ¡Di lo que todos están haciendo!" },
-      "flow": ["story_moment", "echo_chamber", "speed_speak", "memory_flip", "matching", "boss_battle"]
+      "title": "5.17: Muy grande",
+      "desc": "Dar más fuerza a tu descripción.",
+      "icon": "⛰️",
+      "vocab_new": [
+        "Very big",
+        "Very small"
+      ],
+      "vocab_review": [
+        "Rock",
+        "Big",
+        "Small"
+      ],
+      "story": {
+        "en": "The mountain is very big! The bird is very small. Look!",
+        "es": "¡La montaña es muy grande! El pájaro es muy pequeño. ¡Mira!"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m5l18",
-      "title": "5.18: Echo Continuo: Now",
-      "desc": "Describe lo que pasa ahora sin parar.",
-      "icon": "🔁",
-      "vocab_new": [],
-      "vocab_review": ["Listening", "Watching", "Sitting", "Standing", "Now", "Today", "Fast", "Slow"],
-      "story": { "en": "Right now! What is happening?", "es": "¡Ahora mismo! ¿Qué está pasando?" },
-      "flow": ["story_moment", "echo_chamber", "speed_speak", "memory_flip", "matching", "boss_battle"]
+      "title": "5.18: Vamos a la cima",
+      "desc": "Una conversación en la montaña.",
+      "icon": "🚀",
+      "vocab_new": [
+        "Let's go",
+        "Look!"
+      ],
+      "vocab_review": [
+        "Big",
+        "Old",
+        "Fast",
+        "Happy",
+        "Tired"
+      ],
+      "story": {
+        "en": "Look! The big rock is old. Let's go! I am tired, but I am happy.",
+        "es": "¡Mira! La roca grande es vieja. ¡Vamos! Estoy cansado, pero estoy feliz."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m5l19",
-      "title": "5.19: Rehearsal",
-      "desc": "Ensayo general antes del festival.",
+      "title": "5.19: Ensayo General",
+      "desc": "Practica antes del guardián.",
       "icon": "🎭",
       "vocab_new": [],
-      "vocab_review": ["I am running", "Running", "Walking", "Eating", "Drinking", "Reading", "Writing", "Singing", "Dancing", "Swimming", "Flying", "Cooking", "Playing", "Sleeping", "Smiling", "Talking", "Listening", "Watching", "Sitting", "Standing", "Now", "Today", "Fast", "Slow"],
-      "story": { "en": "Get ready for the movement festival!", "es": "¡Prepárate para el festival de movimiento!" },
-      "flow": ["story_moment", "listen_click", "echo_chamber", "memory_flip", "matching", "boss_battle"]
+      "vocab_review": [
+        "Big",
+        "Small",
+        "Old",
+        "New",
+        "Fast",
+        "Tired"
+      ],
+      "story": {
+        "en": "Practice all the rocks before the guardian! Is it big or small? Is it old or new?",
+        "es": "¡Practica con todas las rocas antes del guardián! ¿Es grande o pequeña? ¿Es vieja o nueva?"
+      },
+      "flow": [
+        "story_moment",
+        "echo_chamber",
+        "picture_it",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m5l20",
-      "title": "5.20: 🎪 El Festival — What Are You Doing?",
-      "desc": "Roleplay: ¿qué está pasando en el festival?",
-      "icon": "🎪",
-      "vocab_new": [],
-      "vocab_review": ["I am running", "Running", "Walking", "Eating", "Drinking", "Reading", "Writing", "Singing", "Dancing", "Swimming", "Flying", "Cooking", "Playing", "Sleeping", "Smiling", "Talking", "Listening", "Watching", "Sitting", "Standing", "Now", "Today", "Fast", "Slow"],
-      "story": { "en": "Welcome to the Movement Festival! Everyone is doing something. What are you doing?", "es": "¡Bienvenido al Festival de Movimiento! Todos están haciendo algo. ¿Qué estás haciendo tú?" },
-      "flow": ["story_moment", "listen_click", "echo_chamber", "memory_flip", "matching", "boss_battle"]
+      "title": "5.20: El Guardián de las Rocas",
+      "desc": "El jefe de la estación.",
+      "icon": "🪨",
+      "vocab_new": [
+        "Big",
+        "Small",
+        "Old",
+        "New",
+        "Fast"
+      ],
+      "vocab_review": [],
+      "story": {
+        "en": "The rock guardian is ready. Show Moon what you have learned!",
+        "es": "El guardián de las rocas está listo. ¡Muéstrale a Moon lo que aprendiste!"
+      },
+      "flow": [
+        "story_moment",
+        "boss_battle"
+      ]
     }
   ],
   "evaluations": [
     {
       "id": "m5_eval_1",
-      "title": "Evaluación M5: What Are You Doing?",
+      "title": "Conversación en las Rocas Parlantes",
       "preview": {
-        "en": "You and Moon are at the Movement Festival! Talk about what everyone is doing right now.",
-        "es": "¡Tú y Moon están en el Festival de Movimiento! Hablen sobre lo que todos están haciendo ahora."
+        "en": "You are at the Talking Rocks. Moon shows you big and old rocks. Describe them and tell how you feel.",
+        "es": "Estás en las Rocas Parlantes. Moon te muestra rocas grandes y viejas. Descríbelas y cuenta cómo te sientes."
       },
       "lines": [
-        { "role": "moon", "en": "Welcome to the Movement Festival! So many things happening!", "es": "¡Bienvenido al Festival de Movimiento! ¡Tantas cosas pasando!" },
-        { "role": "student", "en": "(Greet Moon and say you are happy and excited!)", "es": "(Saluda a Moon y di que estás feliz y emocionado.)" },
-        { "role": "moon", "en": "Look! A bird is flying. What is it doing?", "es": "¡Mira! Un pájaro está volando. ¿Qué está haciendo?" },
-        { "role": "student", "en": "(Say: The bird is flying! It is fast!)", "es": "(Di: ¡El pájaro está volando! Es rápido.)" },
-        { "role": "moon", "en": "And over there, a boy is dancing. What is he doing?", "es": "Y allá, un niño está bailando. ¿Qué está haciendo?" },
-        { "role": "student", "en": "(Say: He is dancing! He is happy.)", "es": "(Di: ¡Él está bailando! Él está feliz.)" },
-        { "role": "moon", "en": "I am singing! Can you hear me? What am I doing?", "es": "¡Estoy cantando! ¿Puedes oírme? ¿Qué estoy haciendo?" },
-        { "role": "student", "en": "(Say: You are singing, Moon! You are amazing.)", "es": "(Di: ¡Estás cantando, Moon! Eres increíble.)" },
-        { "role": "moon", "en": "A girl is eating an apple. What is she doing?", "es": "Una niña está comiendo una manzana. ¿Qué está haciendo?" },
-        { "role": "student", "en": "(Say: She is eating an apple. The apple is yummy!)", "es": "(Di: Ella está comiendo una manzana. ¡La manzana es deliciosa!)" },
-        { "role": "moon", "en": "Two friends are playing and laughing. What are they doing?", "es": "Dos amigos están jugando y riendo. ¿Qué están haciendo?" },
-        { "role": "student", "en": "(Say: They are playing. They are happy!)", "es": "(Di: Están jugando. ¡Están felices!)" },
-        { "role": "moon", "en": "What about you? What are you doing right now?", "es": "¿Y tú? ¿Qué estás haciendo ahora mismo?" },
-        { "role": "student", "en": "(Say: I am talking to Moon! I am learning English.)", "es": "(Di: ¡Estoy hablando con Moon! Estoy aprendiendo inglés.)" },
-        { "role": "moon", "en": "Wonderful! The festival is amazing. Thank you for coming!", "es": "¡Maravilloso! El festival es increíble. ¡Gracias por venir!" },
-        { "role": "student", "en": "(Say goodbye and thank Moon for the festival!)", "es": "(Despídete y agradece a Moon por el festival.)" }
+        {
+          "role": "moon",
+          "en": "Welcome to the Talking Rocks! Look at this big rock.",
+          "es": "¡Bienvenido a las Rocas Parlantes! Mira esta roca grande."
+        },
+        {
+          "role": "student",
+          "en": "Wow! It is very big. Is it old?",
+          "es": "¡Wow! Es muy grande. ¿Es vieja?"
+        },
+        {
+          "role": "moon",
+          "en": "Yes, it is old. Look at the small bird on it!",
+          "es": "Sí, es vieja. ¡Mira el pájaro pequeño encima!"
+        },
+        {
+          "role": "student",
+          "en": "The bird is small and fast!",
+          "es": "¡El pájaro es pequeño y rápido!"
+        },
+        {
+          "role": "moon",
+          "en": "How do you feel? Are you tired?",
+          "es": "¿Cómo te sientes? ¿Estás cansado?"
+        },
+        {
+          "role": "student",
+          "en": "I am tired, but I am happy!",
+          "es": "¡Estoy cansado, pero estoy feliz!"
+        },
+        {
+          "role": "moon",
+          "en": "Let's go! The river is fast, so be careful.",
+          "es": "¡Vamos! El río es rápido, así que ten cuidado."
+        },
+        {
+          "role": "student",
+          "en": "Let's go! Goodbye, Moon. Thank you!",
+          "es": "¡Vamos! ¡Adiós, Moon! ¡Gracias!"
+        }
       ]
     }
   ]

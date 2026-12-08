@@ -1,0 +1,289 @@
+{
+  "id": "m17",
+  "title": "Módulo 17: Las Huellas en el Barro",
+  "description": "Cuenta lo que hiciste con verbos de pasado irregular.",
+  "lessons": [
+    {
+      "id": "m17l1",
+      "title": "17.1: Fui al Parque",
+      "desc": "Verbo irregular: fui.",
+      "icon": "🌳",
+      "vocab_new": ["Went", "Park"],
+      "vocab_review": [],
+      "story": {
+        "en": "I went to the park. Look at the big green trees!",
+        "es": "Fui al parque. ¡Mira los árboles verdes!"
+      },
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m17l2",
+      "title": "17.2: Vi un Pájaro",
+      "desc": "Contar lo que viste.",
+      "icon": "👀",
+      "vocab_new": ["I went to the park", "Saw"],
+      "vocab_review": ["Went", "Park"],
+      "story": {
+        "en": "I went to the park with Moon. I saw a bird!",
+        "es": "Fui al parque con Moon. ¡Vi un pájaro!"
+      },
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m17l3",
+      "title": "17.3: Un Pájaro Azul",
+      "desc": "Describir lo que viste.",
+      "icon": "🐦",
+      "vocab_new": ["I saw a bird", "Bird"],
+      "vocab_review": ["Saw", "I went to the park"],
+      "story": {
+        "en": "I saw a bird in the tree. It is blue!",
+        "es": "Vi un pájaro en el árbol. ¡Es azul!"
+      },
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m17l4",
+      "title": "17.4: Comí Pizza",
+      "desc": "Contar lo que comiste.",
+      "icon": "🍕",
+      "vocab_new": ["Ate", "Pizza"],
+      "vocab_review": ["I saw a bird", "Bird"],
+      "story": {
+        "en": "After the trail, I ate pizza. Yum!",
+        "es": "Después del sendero, comí pizza. ¡Mmm!"
+      },
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m17l5",
+      "title": "17.5: Un Sándwich",
+      "desc": "Decir qué comiste a mediodía.",
+      "icon": "🥪",
+      "vocab_new": ["I had a sandwich", "Sandwich"],
+      "vocab_review": ["Ate", "Pizza"],
+      "story": {
+        "en": "At lunch I had a sandwich with Moon.",
+        "es": "A la hora de comer, comí un sándwich con Moon."
+      },
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m17l6",
+      "title": "17.6: Corrí Rápido",
+      "desc": "Verbo irregular: corrí.",
+      "icon": "🏃",
+      "vocab_new": ["Ran", "Fast"],
+      "vocab_review": ["I had a sandwich", "Ate"],
+      "story": {
+        "en": "I ran fast up the trail!",
+        "es": "¡Corrí rápido por el sendero!"
+      },
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m17l7",
+      "title": "17.7: Bebí Leche",
+      "desc": "Contar qué bebiste.",
+      "icon": "🥛",
+      "vocab_new": ["Drank", "Milk"],
+      "vocab_review": ["Ran", "Fast"],
+      "story": {
+        "en": "I drank milk after my run.",
+        "es": "Bebí leche después de correr."
+      },
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m17l8",
+      "title": "17.8: Hice un Pastel",
+      "desc": "Contar lo que hiciste.",
+      "icon": "🎂",
+      "vocab_new": ["Made", "I made a cake"],
+      "vocab_review": ["Drank", "Milk"],
+      "story": {
+        "en": "I made a cake for Moon! It is sweet.",
+        "es": "¡Hice un pastel para Moon! Está dulce."
+      },
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m17l9",
+      "title": "17.9: Una Foto",
+      "desc": "Contar que tomaste una foto.",
+      "icon": "📸",
+      "vocab_new": ["Took", "Photo"],
+      "vocab_review": ["I made a cake", "Made"],
+      "story": {
+        "en": "I took a photo of the bird.",
+        "es": "Tomé una foto del pájaro."
+      },
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m17l10",
+      "title": "17.10: Vine a Casa",
+      "desc": "Contar cómo llegaste.",
+      "icon": "🏠",
+      "vocab_new": ["Came", "Home"],
+      "vocab_review": ["Took", "Photo"],
+      "story": {
+        "en": "After the park, I came home.",
+        "es": "Después del parque, vine a casa."
+      },
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m17l11",
+      "title": "17.11: Conseguí un Mapa",
+      "desc": "Verbo irregular: conseguí.",
+      "icon": "🗺️",
+      "vocab_new": ["Got", "Map"],
+      "vocab_review": ["Came", "Home"],
+      "story": {
+        "en": "At the market I got a map.",
+        "es": "En el mercado conseguí un mapa."
+      },
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m17l12",
+      "title": "17.12: Compré un Sombrero",
+      "desc": "Contar lo que compraste.",
+      "icon": "🛍️",
+      "vocab_new": ["Bought", "Hat"],
+      "vocab_review": ["Got", "Map"],
+      "story": {
+        "en": "I bought a hat at the market.",
+        "es": "Compré un sombrero en el mercado."
+      },
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m17l13",
+      "title": "17.13: Repaso de Irregulares",
+      "desc": "Repasa fui, vi y comí.",
+      "icon": "🔁",
+      "vocab_new": [],
+      "vocab_review": ["Went", "Saw", "Ate"],
+      "story": {
+        "en": "Yesterday I went to the park. I saw a bird. Then I ate pizza.",
+        "es": "Ayer fui al parque. Vi un pájaro. Luego comí pizza."
+      },
+      "flow": ["story_moment", "echo_chamber", "picture_it", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m17l14",
+      "title": "17.14: Corrí, Bebí, Comí",
+      "desc": "Repasa más verbos.",
+      "icon": "🏃",
+      "vocab_new": [],
+      "vocab_review": ["Ran", "Drank", "I had a sandwich"],
+      "story": {
+        "en": "I ran to the river and drank water. Then I had a sandwich.",
+        "es": "Corrí al río y bebí agua. Luego comí un sándwich."
+      },
+      "flow": ["story_moment", "echo_chamber", "picture_it", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m17l15",
+      "title": "17.15: Hice, Tomé, Vine",
+      "desc": "Repasa más verbos.",
+      "icon": "🛠️",
+      "vocab_new": [],
+      "vocab_review": ["Made", "Took", "Came"],
+      "story": {
+        "en": "I made a cake. I took a photo. Then I came home.",
+        "es": "Hice un pastel. Tomé una foto. Luego vine a casa."
+      },
+      "flow": ["story_moment", "echo_chamber", "picture_it", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m17l16",
+      "title": "17.16: Conseguí y Compré",
+      "desc": "Repasa compras y encuentros.",
+      "icon": "🛒",
+      "vocab_new": [],
+      "vocab_review": ["Got", "Bought", "Milk", "Hat"],
+      "story": {
+        "en": "I got milk and I bought a hat.",
+        "es": "Conseguí leche y compré un sombrero."
+      },
+      "flow": ["story_moment", "echo_chamber", "picture_it", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m17l17",
+      "title": "17.17: Sentí y Conté",
+      "desc": "Cómo te sentiste y lo que contaste.",
+      "icon": "😌",
+      "vocab_new": ["Felt", "Told"],
+      "vocab_review": ["Got", "Bought"],
+      "story": {
+        "en": "I felt happy. I told Moon my story!",
+        "es": "Me sentí feliz. ¡Le conté mi historia a Moon!"
+      },
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m17l18",
+      "title": "17.18: Mi Historia",
+      "desc": "Repasa frases completas.",
+      "icon": "📖",
+      "vocab_new": [],
+      "vocab_review": ["I went to the park", "I saw a bird", "Pizza", "Photo"],
+      "story": {
+        "en": "I went to the park. I saw a bird. I ate pizza. I took a photo!",
+        "es": "Fui al parque. Vi un pájaro. Comí pizza. ¡Tomé una foto!"
+      },
+      "flow": ["story_moment", "echo_chamber", "picture_it", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m17l19",
+      "title": "17.19: Ensayo de Irregulares",
+      "desc": "Practica antes del guardián.",
+      "icon": "🎭",
+      "vocab_new": [],
+      "vocab_review": ["Went", "Saw", "Ate", "Ran", "Bought"],
+      "story": {
+        "en": "Practice your past story before the guardian!",
+        "es": "¡Practica tu historia en pasado antes del guardián!"
+      },
+      "flow": ["story_moment", "echo_chamber", "speed_speak", "matching"]
+    },
+    {
+      "id": "m17l20",
+      "title": "17.20: El Guardián de las Huellas",
+      "desc": "El jefe de la estación.",
+      "icon": "🐾",
+      "vocab_new": ["Went", "Saw", "Ate", "Ran", "Bought"],
+      "vocab_review": [],
+      "story": {
+        "en": "The mud guardian follows your footprints! Show Moon what you have learned.",
+        "es": "¡El guardián del barro sigue tus huellas! Muéstrale a Moon lo que aprendiste."
+      },
+      "flow": ["story_moment", "boss_battle"]
+    }
+  ],
+  "evaluations": [
+    {
+      "id": "m17_eval_1",
+      "title": "Lo Que Hice el Fin de Semana",
+      "preview": {
+        "en": "Moon wants to hear about your weekend. Tell about the park, the bird, the pizza, and the hat.",
+        "es": "Moon quiere saber de tu fin de semana. Cuenta sobre el parque, el pájaro, la pizza y el sombrero."
+      },
+      "lines": [
+        { "role": "moon", "en": "Hello! What did you do this weekend?", "es": "¡Hola! ¿Qué hiciste este fin de semana?" },
+        { "role": "student", "en": "I went to the park. It was a great day!", "es": "Fui al parque. ¡Fue un gran día!" },
+        { "role": "moon", "en": "Nice! Did you see anything?", "es": "¡Qué bien! ¿Viste algo?" },
+        { "role": "student", "en": "I saw a bird. It was blue!", "es": "Vi un pájaro. ¡Era azul!" },
+        { "role": "moon", "en": "Wow! What did you eat?", "es": "¡Wow! ¿Qué comiste?" },
+        { "role": "student", "en": "I ate pizza. Then I bought a hat.", "es": "Comí pizza. Luego compré un sombrero." },
+        { "role": "moon", "en": "A new hat! Did you take a photo?", "es": "¡Un sombrero nuevo! ¿Tomaste una foto?" },
+        { "role": "student", "en": "Yes, I took a photo. Then I came home.", "es": "Sí, tomé una foto. Luego vine a casa." },
+        { "role": "moon", "en": "Thank you for sharing! Goodbye!", "es": "¡Gracias por compartir! ¡Adiós!" },
+        { "role": "student", "en": "Goodbye Moon!", "es": "¡Adiós Moon!" }
+      ]
+    }
+  ]
+}

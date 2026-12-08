@@ -1,0 +1,289 @@
+{
+  "id": "m16",
+  "title": "Módulo 16: La Telaraña de Plata",
+  "description": "Cuenta lo que hiciste ayer con verbos en pasado regular.",
+  "lessons": [
+    {
+      "id": "m16l1",
+      "title": "16.1: Ayer",
+      "desc": "Hablar de ayer.",
+      "icon": "📅",
+      "vocab_new": ["Yesterday", "Played"],
+      "vocab_review": [],
+      "story": {
+        "en": "Yesterday, I played in the forest with Moon.",
+        "es": "Ayer jugué en el bosque con Moon."
+      },
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m16l2",
+      "title": "16.2: Fútbol de Ayer",
+      "desc": "Contar que jugaste fútbol.",
+      "icon": "⚽",
+      "vocab_new": ["Soccer", "I played soccer yesterday"],
+      "vocab_review": ["Yesterday", "Played"],
+      "story": {
+        "en": "I played soccer yesterday. Did you play too?",
+        "es": "Jugué fútbol ayer. ¿Tú también jugaste?"
+      },
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m16l3",
+      "title": "16.3: Caminé",
+      "desc": "Verbos de movimiento en pasado.",
+      "icon": "🚶",
+      "vocab_new": ["Walked", "Home"],
+      "vocab_review": ["Soccer", "Yesterday"],
+      "story": {
+        "en": "Yesterday I walked home with my friend.",
+        "es": "Ayer caminé a casa con mi amigo."
+      },
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m16l4",
+      "title": "16.4: Por el Sendero",
+      "desc": "Contar el camino a casa.",
+      "icon": "🥾",
+      "vocab_new": ["I walked home", "Trail"],
+      "vocab_review": ["Walked", "Home"],
+      "story": {
+        "en": "I walked home on the trail with Moon.",
+        "es": "Caminé a casa por el sendero con Moon."
+      },
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m16l5",
+      "title": "16.5: Mi Cuarto",
+      "desc": "Contar que limpiaste.",
+      "icon": "🛏️",
+      "vocab_new": ["Cleaned", "My room"],
+      "vocab_review": ["Yesterday", "Walked"],
+      "story": {
+        "en": "Yesterday I cleaned my room. Now it is clean!",
+        "es": "Ayer limpié mi cuarto. ¡Ahora está limpio!"
+      },
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m16l6",
+      "title": "16.6: Limpié Mi Cuarto",
+      "desc": "Frase completa de limpieza.",
+      "icon": "🧹",
+      "vocab_new": ["I cleaned my room", "Clean"],
+      "vocab_review": ["Cleaned", "My room"],
+      "story": {
+        "en": "I cleaned my room. Now my room is clean!",
+        "es": "Limpié mi cuarto. ¡Ahora mi cuarto está limpio!"
+      },
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m16l7",
+      "title": "16.7: Miré la Tele",
+      "desc": "Contar lo que viste en la tele.",
+      "icon": "📺",
+      "vocab_new": ["Watched", "TV"],
+      "vocab_review": ["Cleaned", "Yesterday"],
+      "story": {
+        "en": "I watched a funny show on TV.",
+        "es": "Miré un programa gracioso en la tele."
+      },
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m16l8",
+      "title": "16.8: Hora de Cenar",
+      "desc": "Hablar de la cena.",
+      "icon": "🍽️",
+      "vocab_new": ["Dinner", "I watched TV"],
+      "vocab_review": ["Watched", "TV"],
+      "story": {
+        "en": "Dinner time! After dinner, I watched TV with my family.",
+        "es": "¡Hora de cenar! Después de cenar, miré la tele con mi familia."
+      },
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m16l9",
+      "title": "16.9: Hablé con mi Amigo",
+      "desc": "Contar una conversación.",
+      "icon": "💬",
+      "vocab_new": ["Talked", "Friend"],
+      "vocab_review": ["Dinner", "I watched TV"],
+      "story": {
+        "en": "I talked with my friend after the trail.",
+        "es": "Hablé con mi amigo después del sendero."
+      },
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m16l10",
+      "title": "16.10: Estudié",
+      "desc": "Hablar de la tarea.",
+      "icon": "📚",
+      "vocab_new": ["Studied", "Homework"],
+      "vocab_review": ["Talked", "Friend"],
+      "story": {
+        "en": "Yesterday I studied my homework. Good job!",
+        "es": "Ayer estudié mi tarea. ¡Buen trabajo!"
+      },
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m16l11",
+      "title": "16.11: Cociné la Cena",
+      "desc": "Contar que cocinaste.",
+      "icon": "🍳",
+      "vocab_new": ["Cooked", "Food"],
+      "vocab_review": ["Dinner", "Studied"],
+      "story": {
+        "en": "I cooked food for my family.",
+        "es": "Cociné comida para mi familia."
+      },
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m16l12",
+      "title": "16.12: Salté y Reí",
+      "desc": "Más verbos regulares.",
+      "icon": "😄",
+      "vocab_new": ["Jumped", "Laughed"],
+      "vocab_review": ["Cooked", "Food"],
+      "story": {
+        "en": "The frog jumped into the pond. We laughed a lot!",
+        "es": "El sapo saltó al estanque. ¡Nos reímos mucho!"
+      },
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m16l13",
+      "title": "16.13: Repaso de Ayer",
+      "desc": "Repasa lo que hiciste.",
+      "icon": "🔁",
+      "vocab_new": [],
+      "vocab_review": ["Played", "Walked", "Cleaned"],
+      "story": {
+        "en": "Yesterday I played, I walked, and I cleaned. I worked hard!",
+        "es": "Ayer jugué, caminé y limpié. ¡Trabajé duro!"
+      },
+      "flow": ["story_moment", "echo_chamber", "picture_it", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m16l14",
+      "title": "16.14: Miré, Hablé, Estudié",
+      "desc": "Repasa más verbos.",
+      "icon": "📝",
+      "vocab_new": [],
+      "vocab_review": ["Watched", "Talked", "Studied"],
+      "story": {
+        "en": "I watched TV, I talked with a friend, and I studied.",
+        "es": "Miré la tele, hablé con un amigo y estudié."
+      },
+      "flow": ["story_moment", "echo_chamber", "picture_it", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m16l15",
+      "title": "16.15: Cociné, Salté, Reí",
+      "desc": "Repasa los verbos del día.",
+      "icon": "🎉",
+      "vocab_new": [],
+      "vocab_review": ["Cooked", "Jumped", "Laughed"],
+      "story": {
+        "en": "I cooked, I jumped, and I laughed. What a fun day!",
+        "es": "Cociné, salté y reí. ¡Qué día tan divertido!"
+      },
+      "flow": ["story_moment", "echo_chamber", "picture_it", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m16l16",
+      "title": "16.16: Ayer Jugué",
+      "desc": "Repasa frases de ayer.",
+      "icon": "⚽",
+      "vocab_new": [],
+      "vocab_review": ["Yesterday", "I played soccer yesterday", "I walked home"],
+      "story": {
+        "en": "Yesterday I played soccer. Then I walked home.",
+        "es": "Ayer jugué fútbol. Luego caminé a casa."
+      },
+      "flow": ["story_moment", "echo_chamber", "picture_it", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m16l17",
+      "title": "16.17: Mi Día",
+      "desc": "Repasa frases completas.",
+      "icon": "🏠",
+      "vocab_new": [],
+      "vocab_review": ["I cleaned my room", "I watched TV", "Trail"],
+      "story": {
+        "en": "I cleaned my room. I watched TV. Then I walked the trail.",
+        "es": "Limpié mi cuarto. Miré la tele. Luego caminé por el sendero."
+      },
+      "flow": ["story_moment", "echo_chamber", "picture_it", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m16l18",
+      "title": "16.18: Tarea y Amigos",
+      "desc": "Repasa tarea, cena y amigos.",
+      "icon": "🤝",
+      "vocab_new": [],
+      "vocab_review": ["Homework", "Dinner", "Friend", "Food"],
+      "story": {
+        "en": "After my homework, I cooked food with my friend.",
+        "es": "Después de mi tarea, cociné comida con mi amigo."
+      },
+      "flow": ["story_moment", "echo_chamber", "picture_it", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m16l19",
+      "title": "16.19: Ensayo de Ayer",
+      "desc": "Practica antes de la guardiana.",
+      "icon": "🎭",
+      "vocab_new": [],
+      "vocab_review": ["Yesterday", "I played soccer yesterday", "I walked home", "I cleaned my room", "I watched TV"],
+      "story": {
+        "en": "Practice your story about yesterday before the guardian!",
+        "es": "¡Practica tu historia de ayer antes de la guardiana!"
+      },
+      "flow": ["story_moment", "echo_chamber", "speed_speak", "matching"]
+    },
+    {
+      "id": "m16l20",
+      "title": "16.20: La Guardiana de la Telaraña",
+      "desc": "El jefe de la estación.",
+      "icon": "🕸️",
+      "vocab_new": ["Yesterday", "I played soccer yesterday", "I walked home", "I cleaned my room", "Watched"],
+      "vocab_review": [],
+      "story": {
+        "en": "The web guardian wants to hear your story! Show Moon what you have learned.",
+        "es": "¡La guardiana de la telaraña quiere escuchar tu historia! Muéstrale a Moon lo que aprendiste."
+      },
+      "flow": ["story_moment", "boss_battle"]
+    }
+  ],
+  "evaluations": [
+    {
+      "id": "m16_eval_1",
+      "title": "Lo Que Hiciste Ayer",
+      "preview": {
+        "en": "Moon asks what you did yesterday. Tell about the soccer, the walk home, and your room.",
+        "es": "Moon te pregunta qué hiciste ayer. Cuenta sobre el fútbol, tu caminata a casa y tu cuarto."
+      },
+      "lines": [
+        { "role": "moon", "en": "Hello! Tell me about yesterday.", "es": "¡Hola! Cuéntame sobre ayer." },
+        { "role": "student", "en": "Yesterday I played soccer with my friend.", "es": "Ayer jugué fútbol con mi amigo." },
+        { "role": "moon", "en": "Nice! And then?", "es": "¡Qué bien! ¿Y luego?" },
+        { "role": "student", "en": "I walked home on the trail.", "es": "Caminé a casa por el sendero." },
+        { "role": "moon", "en": "Good job! Did you clean your room?", "es": "¡Buen trabajo! ¿Limpiaste tu cuarto?" },
+        { "role": "student", "en": "Yes, I cleaned my room. Then I watched TV.", "es": "Sí, limpié mi cuarto. Luego miré la tele." },
+        { "role": "moon", "en": "Did you talk with your family after dinner?", "es": "¿Hablaste con tu familia después de cenar?" },
+        { "role": "student", "en": "Yes, I talked with them. Thank you, Moon!", "es": "Sí, hablé con ellos. ¡Gracias, Moon!" },
+        { "role": "moon", "en": "Goodbye! See you on the trail!", "es": "¡Adiós! ¡Nos vemos en el sendero!" },
+        { "role": "student", "en": "Goodbye Moon!", "es": "¡Adiós Moon!" }
+      ]
+    }
+  ]
+}

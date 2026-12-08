@@ -1,0 +1,652 @@
+{
+  "id": "m18",
+  "title": "Módulo 18: El Tronco Hueco",
+  "description": "Habla de tus planes: lo que vas a hacer, lo que quieres y adónde irás.",
+  "lessons": [
+    {
+      "id": "m18l1",
+      "title": "18.1: Voy a visitar",
+      "desc": "Hablar de lo que vas a hacer.",
+      "icon": "🗓️",
+      "vocab_new": [
+        "I am going to",
+        "Visit"
+      ],
+      "vocab_review": [],
+      "story": {
+        "en": "Today I have a plan. I am going to visit my friend!",
+        "es": "Hoy tengo un plan. ¡Voy a visitar a mi amigo!"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m18l2",
+      "title": "18.2: Mi tía y mi tío",
+      "desc": "Planes con tu familia.",
+      "icon": "👩",
+      "vocab_new": [
+        "Aunt",
+        "Uncle"
+      ],
+      "vocab_review": [
+        "I am going to",
+        "Visit"
+      ],
+      "story": {
+        "en": "My aunt is kind. I am going to visit my aunt and my uncle!",
+        "es": "Mi tía es amable. ¡Voy a visitar a mi tía y a mi tío!"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m18l3",
+      "title": "18.3: Quiero jugar",
+      "desc": "Decir lo que quieres hacer.",
+      "icon": "💭",
+      "vocab_new": [
+        "I want to",
+        "Play"
+      ],
+      "vocab_review": [
+        "Aunt",
+        "Visit"
+      ],
+      "story": {
+        "en": "What do you want to do? I want to play in the forest!",
+        "es": "¿Qué quieres hacer? ¡Quiero jugar en el bosque!"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m18l4",
+      "title": "18.4: Vamos a la playa",
+      "desc": "Planear un paseo.",
+      "icon": "🏖️",
+      "vocab_new": [
+        "We are going to",
+        "Beach"
+      ],
+      "vocab_review": [
+        "I want to",
+        "Play"
+      ],
+      "story": {
+        "en": "We are going to the beach! I want to swim.",
+        "es": "¡Vamos a la playa! Quiero nadar."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m18l5",
+      "title": "18.5: Mañana es fin de semana",
+      "desc": "Hablar del futuro cercano.",
+      "icon": "🌅",
+      "vocab_new": [
+        "Tomorrow",
+        "Weekend"
+      ],
+      "vocab_review": [
+        "Today",
+        "I am going to"
+      ],
+      "story": {
+        "en": "Today we rest. Tomorrow is the weekend!",
+        "es": "Hoy descansamos. ¡Mañana es fin de semana!"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m18l6",
+      "title": "18.6: ¿Qué vas a hacer?",
+      "desc": "Preguntar por los planes.",
+      "icon": "❓",
+      "vocab_new": [
+        "What are you going to do?"
+      ],
+      "vocab_review": [
+        "Tomorrow",
+        "Weekend",
+        "Hi"
+      ],
+      "story": {
+        "en": "Hi Ana! What are you going to do tomorrow?",
+        "es": "¡Hola Ana! ¿Qué vas a hacer mañana?"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m18l7",
+      "title": "18.7: Hora del almuerzo",
+      "desc": "Planes para la comida.",
+      "icon": "🍽️",
+      "vocab_new": [
+        "I am going to eat",
+        "Lunch"
+      ],
+      "vocab_review": [
+        "Hungry",
+        "Food"
+      ],
+      "story": {
+        "en": "It is lunch time! I am going to eat rice and fish.",
+        "es": "¡Es hora del almuerzo! Voy a comer arroz y pescado."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m18l8",
+      "title": "18.8: Caminemos al parque",
+      "desc": "Proponer un plan.",
+      "icon": "🌳",
+      "vocab_new": [
+        "Let's walk",
+        "Park"
+      ],
+      "vocab_review": [
+        "Let's go",
+        "Walk"
+      ],
+      "story": {
+        "en": "Let's walk to the park! Let's go!",
+        "es": "¡Caminemos al parque! ¡Vamos!"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m18l9",
+      "title": "18.9: ¿Quieres jugar?",
+      "desc": "Invitar a alguien.",
+      "icon": "🤔",
+      "vocab_new": [
+        "Do you want to",
+        "Sure"
+      ],
+      "vocab_review": [
+        "I want to",
+        "Play",
+        "Yes"
+      ],
+      "story": {
+        "en": "Do you want to play? Sure! Let's go!",
+        "es": "¿Quieres jugar? ¡Claro! ¡Vamos!"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m18l10",
+      "title": "18.10: Lo siento, no puedo",
+      "desc": "Decir que no puedes ir.",
+      "icon": "😔",
+      "vocab_new": [
+        "Go",
+        "Sorry"
+      ],
+      "vocab_review": [
+        "Can't",
+        "Beach",
+        "Do you want to"
+      ],
+      "story": {
+        "en": "Do you want to go to the beach? Sorry, I can't go today.",
+        "es": "¿Quieres ir a la playa? Lo siento, hoy no puedo ir."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m18l11",
+      "title": "18.11: Quizás la próxima semana",
+      "desc": "Hablar de planes futuros.",
+      "icon": "📆",
+      "vocab_new": [
+        "Next week",
+        "Maybe"
+      ],
+      "vocab_review": [
+        "Beach",
+        "Go",
+        "Can"
+      ],
+      "story": {
+        "en": "Maybe we can go to the beach next week!",
+        "es": "¡Quizás podemos ir a la playa la próxima semana!"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m18l12",
+      "title": "18.12: Voy a leer",
+      "desc": "Planes tranquilos.",
+      "icon": "📖",
+      "vocab_new": [
+        "Read",
+        "Book"
+      ],
+      "vocab_review": [
+        "I am going to",
+        "Lunch",
+        "Today"
+      ],
+      "story": {
+        "en": "After lunch, I am going to read a book.",
+        "es": "Después del almuerzo, voy a leer un libro."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m18l13",
+      "title": "18.13: Bailemos y cantemos",
+      "desc": "Planes para divertirse.",
+      "icon": "💃",
+      "vocab_new": [
+        "Let's dance",
+        "Sing"
+      ],
+      "vocab_review": [
+        "Play",
+        "Let's go"
+      ],
+      "story": {
+        "en": "Let's dance and sing with Moon!",
+        "es": "¡Bailemos y cantemos con Moon!"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m18l14",
+      "title": "18.14: Tengo un plan",
+      "desc": "Hablar de tu agenda.",
+      "icon": "📝",
+      "vocab_new": [
+        "Plan",
+        "Busy"
+      ],
+      "vocab_review": [
+        "I have",
+        "I am not",
+        "Today"
+      ],
+      "story": {
+        "en": "I have a plan for today. I am not busy! Do you have a plan?",
+        "es": "Tengo un plan para hoy. ¡No estoy ocupado! ¿Tienes un plan?"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m18l15",
+      "title": "18.15: Voy a aprender",
+      "desc": "Metas para el futuro.",
+      "icon": "📘",
+      "vocab_new": [
+        "Learn",
+        "English"
+      ],
+      "vocab_review": [
+        "I am going to",
+        "Read",
+        "Book",
+        "Plan"
+      ],
+      "story": {
+        "en": "I am going to learn English with Moon! Let's learn together.",
+        "es": "¡Voy a aprender inglés con Moon! Aprendamos juntos."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m18l16",
+      "title": "18.16: Repaso de planes",
+      "desc": "Cuenta tus planes.",
+      "icon": "🗺️",
+      "vocab_new": [],
+      "vocab_review": [
+        "I am going to",
+        "Visit",
+        "Aunt",
+        "I want to",
+        "Beach",
+        "Tomorrow"
+      ],
+      "story": {
+        "en": "Tell me your plans! I am going to visit my aunt. I want to go to the beach.",
+        "es": "¡Cuéntame tus planes! Voy a visitar a mi tía. Quiero ir a la playa."
+      },
+      "flow": [
+        "story_moment",
+        "echo_chamber",
+        "picture_it",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m18l17",
+      "title": "18.17: Buena suerte",
+      "desc": "Desear algo bueno a alguien.",
+      "icon": "🍀",
+      "vocab_new": [
+        "Have fun",
+        "Good luck"
+      ],
+      "vocab_review": [
+        "Tomorrow",
+        "Thank you",
+        "Go"
+      ],
+      "story": {
+        "en": "Your trip is tomorrow! Good luck and have fun!",
+        "es": "¡Tu viaje es mañana! ¡Buena suerte y diviértete!"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m18l18",
+      "title": "18.18: Hasta pronto",
+      "desc": "Una conversación de planes.",
+      "icon": "👋",
+      "vocab_new": [
+        "See you soon"
+      ],
+      "vocab_review": [
+        "Hi",
+        "What are you going to do?",
+        "I am going to",
+        "Beach",
+        "Have fun",
+        "Good luck"
+      ],
+      "story": {
+        "en": "Hi Ana! What are you going to do? I am going to the beach. Have fun! See you soon.",
+        "es": "¡Hola Ana! ¿Qué vas a hacer? Voy a la playa. ¡Diviértete! Nos vemos pronto."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m18l19",
+      "title": "18.19: Ensayo de planes",
+      "desc": "Repasa todo antes del guardián.",
+      "icon": "🎭",
+      "vocab_new": [],
+      "vocab_review": [
+        "Visit",
+        "Aunt",
+        "Plan",
+        "Busy",
+        "Learn",
+        "I want to"
+      ],
+      "story": {
+        "en": "Practice your plans with Moon. I want to learn English and visit my aunt!",
+        "es": "Practica tus planes con Moon. ¡Quiero aprender inglés y visitar a mi tía!"
+      },
+      "flow": [
+        "story_moment",
+        "echo_chamber",
+        "picture_it",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m18l20",
+      "title": "18.20: El Guardián del Tronco Hueco",
+      "desc": "El jefe de la estación.",
+      "icon": "🌳",
+      "vocab_new": [
+        "I am going to",
+        "I want to",
+        "Tomorrow",
+        "What are you going to do?",
+        "Beach"
+      ],
+      "vocab_review": [
+        "Visit",
+        "Weekend",
+        "Have fun"
+      ],
+      "story": {
+        "en": "The guardian of the Hollow Trunk asks: What are you going to do tomorrow? Answer with your plan!",
+        "es": "El guardián del Tronco Hueco pregunta: ¿Qué vas a hacer mañana? ¡Responde con tu plan!"
+      },
+      "flow": [
+        "story_moment",
+        "boss_battle"
+      ]
+    }
+  ],
+  "evaluations": [
+    {
+      "id": "m18_eval_1",
+      "title": "Conversación de planes",
+      "preview": {
+        "en": "You are on the trail with Moon. Tell your plans for tomorrow and the weekend.",
+        "es": "Vas por el sendero con Moon. Cuenta tus planes para mañana y para el fin de semana."
+      },
+      "lines": [
+        {
+          "role": "moon",
+          "en": "Hi! What are you going to do tomorrow?",
+          "es": "¡Hola! ¿Qué vas a hacer mañana?"
+        },
+        {
+          "role": "student",
+          "en": "I am going to visit my aunt. Then I want to go to the beach.",
+          "es": "Voy a visitar a mi tía. Luego quiero ir a la playa."
+        },
+        {
+          "role": "moon",
+          "en": "Nice plan! Do you want to walk to the park with me?",
+          "es": "¡Buen plan! ¿Quieres caminar al parque conmigo?"
+        },
+        {
+          "role": "student",
+          "en": "Sure! Let's go!",
+          "es": "¡Claro! ¡Vamos!"
+        },
+        {
+          "role": "moon",
+          "en": "What about the weekend?",
+          "es": "¿Y el fin de semana?"
+        },
+        {
+          "role": "student",
+          "en": "Maybe I can go to the beach next week.",
+          "es": "Quizás pueda ir a la playa la próxima semana."
+        },
+        {
+          "role": "moon",
+          "en": "What are you going to eat for lunch?",
+          "es": "¿Qué vas a comer en el almuerzo?"
+        },
+        {
+          "role": "student",
+          "en": "I am going to eat rice and fish. I am hungry!",
+          "es": "Voy a comer arroz y pescado. ¡Tengo hambre!"
+        },
+        {
+          "role": "moon",
+          "en": "Have fun! See you soon!",
+          "es": "¡Diviértete! ¡Nos vemos pronto!"
+        },
+        {
+          "role": "student",
+          "en": "Thank you, Moon! My name is [your name]. See you soon!",
+          "es": "¡Gracias, Moon! Mi nombre es [tu nombre]. ¡Nos vemos pronto!"
+        }
+      ]
+    }
+  ]
+}

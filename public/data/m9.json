@@ -1,234 +1,629 @@
 {
   "id": "m9",
-  "title": "Módulo 9: La Búsqueda del Tesoro",
-  "description": "Encuentra objetos usando preposiciones de lugar.",
+  "title": "Módulo 9: Tormenta de Verano",
+  "description": "Descubre el clima y habla de cómo está el tiempo en la montaña.",
   "lessons": [
     {
       "id": "m9l1",
-      "title": "9.1: In and On",
-      "desc": "Preposiciones básicas de lugar.",
-      "icon": "📍",
-      "vocab_new": ["In", "On"],
+      "title": "9.1: ¡Hace sol!",
+      "desc": "Describe el clima soleado.",
+      "icon": "☀️",
+      "vocab_new": [
+        "Sun",
+        "It is sunny"
+      ],
       "vocab_review": [],
-      "story": { "en": "Where is the box? It is IN the cave. Where is the key? It is ON the rock.", "es": "¿Dónde está la caja? Está DENTRO de la cueva. ¿Dónde está la llave? Está SOBRE la roca." },
-      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+      "story": {
+        "en": "Look up! The sun is out. It is sunny today!",
+        "es": "¡Mira arriba! Salió el sol. ¡Hoy está soleado!"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m9l2",
-      "title": "9.2: Under and Behind",
-      "desc": "Más preposiciones de lugar.",
-      "icon": "🔍",
-      "vocab_new": ["Under", "Behind"],
-      "vocab_review": ["In", "On"],
-      "story": { "en": "The gem is UNDER the tree. The treasure is BEHIND the chest.", "es": "La gema está DEBAJO del árbol. El tesoro está DETRÁS del cofre." },
-      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+      "title": "9.2: Está lloviendo",
+      "desc": "Habla de la lluvia.",
+      "icon": "🌧️",
+      "vocab_new": [
+        "Rain",
+        "It is raining"
+      ],
+      "vocab_review": [
+        "Sun",
+        "It is sunny"
+      ],
+      "story": {
+        "en": "Listen to the drops! It is raining now. Where is my umbrella?",
+        "es": "¡Escucha las gotas! Ahora está lloviendo. ¿Dónde está mi paraguas?"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m9l3",
-      "title": "9.3: Next to and Between",
-      "desc": "Preposiciones de cercanía.",
-      "icon": "🗺️",
-      "vocab_new": ["Next to", "Between"],
-      "vocab_review": ["Under", "Behind"],
-      "story": { "en": "The box is NEXT TO the tree. The key is BETWEEN the rocks.", "es": "La caja está AL LADO del árbol. La llave está ENTRE las rocas." },
-      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+      "title": "9.3: Hace frío",
+      "desc": "Describe el frío.",
+      "icon": "🥶",
+      "vocab_new": [
+        "Cold",
+        "It is cold"
+      ],
+      "vocab_review": [
+        "It is sunny",
+        "It is raining"
+      ],
+      "story": {
+        "en": "Brr! It is cold on the mountain. Put on your jacket!",
+        "es": "¡Brr! Hace frío en la montaña. ¡Ponte tu chaqueta!"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m9l4",
-      "title": "9.4: Where Is It?",
-      "desc": "Preguntar y responder ubicaciones.",
-      "icon": "❓",
-      "vocab_new": ["Where", "It is"],
-      "vocab_review": ["In", "On", "Under", "Behind", "Next to", "Between"],
-      "story": { "en": "Where is the key? It is under the rock! Where is the gem? It is in the chest!", "es": "¿Dónde está la llave? ¡Está debajo de la roca! ¿Dónde está la gema? ¡Está dentro del cofre!" },
-      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+      "title": "9.4: Hace calor",
+      "desc": "Describe el calor.",
+      "icon": "🌡️",
+      "vocab_new": [
+        "Hot",
+        "It is hot"
+      ],
+      "vocab_review": [
+        "Cold",
+        "It is cold"
+      ],
+      "story": {
+        "en": "It is hot today! I am thirsty. Let's drink some water.",
+        "es": "¡Hoy hace calor! Tengo sed. Vamos a beber un poco de agua."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m9l5",
-      "title": "9.5: Mini-Reto de Ubicación",
-      "desc": "Encuentra los objetos.",
-      "icon": "⭐",
-      "vocab_new": [],
-      "vocab_review": ["In", "On", "Under", "Behind", "Next to", "Between", "Where", "It is"],
-      "story": { "en": "Time to find the objects! Where are they?", "es": "¡Hora de encontrar los objetos! ¿Dónde están?" },
-      "flow": ["story_moment", "speed_speak", "matching", "boss_battle"]
+      "title": "9.5: Cielo nublado",
+      "desc": "Describe un día nublado.",
+      "icon": "☁️",
+      "vocab_new": [
+        "Cloudy",
+        "It is cloudy"
+      ],
+      "vocab_review": [
+        "Rain",
+        "It is raining"
+      ],
+      "story": {
+        "en": "The sky is gray. It is cloudy today. Maybe it will rain.",
+        "es": "El cielo está gris. Hoy está nublado. Tal vez llueva."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m9l6",
-      "title": "9.6: Box and Rock",
-      "desc": "Objetos para esconder el tesoro.",
-      "icon": "📦",
-      "vocab_new": ["Box", "Rock"],
-      "vocab_review": ["In", "On", "Under"],
-      "story": { "en": "This is a box. It is big. This is a rock. It is small.", "es": "Esta es una caja. Es grande. Esta es una roca. Es pequeña." },
-      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+      "title": "9.6: Hace viento",
+      "desc": "Describe el viento.",
+      "icon": "💨",
+      "vocab_new": [
+        "Windy",
+        "It is windy"
+      ],
+      "vocab_review": [
+        "Cloudy",
+        "Cold"
+      ],
+      "story": {
+        "en": "Hold your hat! It is windy on the trail.",
+        "es": "¡Sujeta tu sombrero! Hace viento en el sendero."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m9l7",
-      "title": "9.7: Tree and Key",
-      "desc": "El árbol y la llave del tesoro.",
-      "icon": "🔑",
-      "vocab_new": ["Tree", "Key"],
-      "vocab_review": ["Box", "Rock", "Behind", "Between"],
-      "story": { "en": "The tree is big. The key is small. The key is behind the tree!", "es": "El árbol es grande. La llave es pequeña. ¡La llave está detrás del árbol!" },
-      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+      "title": "9.7: Nieve",
+      "desc": "Habla de la nieve.",
+      "icon": "❄️",
+      "vocab_new": [
+        "Snowy",
+        "It is snowing"
+      ],
+      "vocab_review": [
+        "Cold",
+        "Windy"
+      ],
+      "story": {
+        "en": "Look! It is snowing on the high mountain. Let's make a snowman!",
+        "es": "¡Mira! Está nevando en la montaña alta. ¡Vamos a hacer un muñeco de nieve!"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m9l8",
-      "title": "9.8: Treasure and Chest",
-      "desc": "El tesoro y el cofre.",
-      "icon": "💎",
-      "vocab_new": ["Treasure", "Chest"],
-      "vocab_review": ["Tree", "Key", "Next to", "Under"],
-      "story": { "en": "The treasure is in the chest! The chest is next to the tree.", "es": "¡El tesoro está en el cofre! El cofre está al lado del árbol." },
-      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+      "title": "9.8: ¿Qué clima hace?",
+      "desc": "Pregunta por el clima.",
+      "icon": "🌤️",
+      "vocab_new": [
+        "Weather",
+        "What is the weather like?"
+      ],
+      "vocab_review": [
+        "Sunny",
+        "It is sunny",
+        "Today"
+      ],
+      "story": {
+        "en": "What is the weather like today? It is sunny!",
+        "es": "¿Cómo está el clima hoy? ¡Está soleado!"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m9l9",
-      "title": "9.9: Gem",
-      "desc": "La gema brillante.",
-      "icon": "💠",
-      "vocab_new": ["Gem"],
-      "vocab_review": ["Treasure", "Chest", "Box", "Rock", "In", "On", "Under"],
-      "story": { "en": "Look! A red gem! It is in the box. It is beautiful!", "es": "¡Mira! ¡Una gema roja! Está en la caja. ¡Es hermosa!" },
-      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+      "title": "9.9: Verano e invierno",
+      "desc": "Habla de dos estaciones.",
+      "icon": "🌞",
+      "vocab_new": [
+        "Summer",
+        "Winter"
+      ],
+      "vocab_review": [
+        "Hot",
+        "Cold",
+        "I like"
+      ],
+      "story": {
+        "en": "Summer is hot. Winter is cold. I like summer!",
+        "es": "El verano es caluroso. El invierno es frío. ¡Me gusta el verano!"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m9l10",
-      "title": "9.10: Segundo Reto",
-      "desc": "Todo sobre objetos y ubicaciones.",
-      "icon": "⭐",
-      "vocab_new": [],
-      "vocab_review": ["Box", "Rock", "Tree", "Key", "Treasure", "Chest", "Gem", "In", "On", "Under", "Behind", "Next to", "Between"],
-      "story": { "en": "Another treasure challenge! Find all the objects!", "es": "¡Otro reto del tesoro! ¡Encuentra todos los objetos!" },
-      "flow": ["story_moment", "speed_speak", "matching", "boss_battle"]
+      "title": "9.10: Las estaciones",
+      "desc": "Habla de las cuatro estaciones.",
+      "icon": "🍂",
+      "vocab_new": [
+        "Seasons",
+        "Spring"
+      ],
+      "vocab_review": [
+        "Summer",
+        "Winter",
+        "Cold"
+      ],
+      "story": {
+        "en": "There are four seasons. Spring is green. What season do you like?",
+        "es": "Hay cuatro estaciones. La primavera es verde. ¿Qué estación te gusta?"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m9l11",
-      "title": "9.11: Rompecabezas I",
-      "desc": "Ordena las oraciones de ubicación.",
-      "icon": "🧩",
-      "vocab_new": ["Here", "There"],
-      "vocab_review": ["In", "On", "Under", "Behind", "Next to", "Between", "Where", "It is"],
-      "story": { "en": "Put the words in order! Where is the key?", "es": "¡Pon las palabras en orden! ¿Dónde está la llave?" },
-      "flow": ["story_moment", "listen_click", "drag_and_drop", "echo_chamber", "fill_in_blank", "matching"]
+      "title": "9.11: ¡Tormenta!",
+      "desc": "Describe una tormenta.",
+      "icon": "⛈️",
+      "vocab_new": [
+        "Storm",
+        "Thunder"
+      ],
+      "vocab_review": [
+        "Rain",
+        "Windy"
+      ],
+      "story": {
+        "en": "Thunder! A big storm is coming. Be careful!",
+        "es": "¡Trueno! Viene una tormenta grande. ¡Ten cuidado!"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m9l12",
-      "title": "9.12: Rompecabezas II",
-      "desc": "Más oraciones con preposiciones.",
-      "icon": "🧩",
-      "vocab_new": ["Look", "Found"],
-      "vocab_review": ["Here", "There", "Box", "Rock", "Tree", "Key", "Treasure", "Chest", "Gem"],
-      "story": { "en": "Look! I found the gem! It is between the rocks!", "es": "¡Mira! ¡Encontré la gema! Está entre las rocas." },
-      "flow": ["story_moment", "listen_click", "drag_and_drop", "echo_chamber", "fill_in_blank", "matching"]
+      "title": "9.12: Está congelando",
+      "desc": "Describe un frío muy fuerte.",
+      "icon": "🥶",
+      "vocab_new": [
+        "Freezing",
+        "It is freezing"
+      ],
+      "vocab_review": [
+        "Cold",
+        "Snowy"
+      ],
+      "story": {
+        "en": "Brrr! It is freezing today. Let's go inside.",
+        "es": "¡Brrr! Hoy hace muchísimo frío. Vamos adentro."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m9l13",
-      "title": "9.13: Traducción I",
-      "desc": "Piensa en inglés: ¿dónde está?",
-      "icon": "💡",
-      "vocab_new": ["Here it is", "Let us go"],
-      "vocab_review": ["In", "On", "Under", "Behind", "Next to", "Between", "Where", "It is", "Here", "There"],
-      "story": { "en": "Think in English! Where are the objects?", "es": "¡Piensa en inglés! ¿Dónde están los objetos?" },
-      "flow": ["story_moment", "listen_click", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+      "title": "9.13: Días lluviosos",
+      "desc": "Habla de tus días favoritos.",
+      "icon": "🌧️",
+      "vocab_new": [
+        "Rainy",
+        "Rainy day"
+      ],
+      "vocab_review": [
+        "Rain",
+        "I like"
+      ],
+      "story": {
+        "en": "I like rainy days. I stay home and read a book.",
+        "es": "Me gustan los días lluviosos. Me quedo en casa y leo un libro."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m9l14",
-      "title": "9.14: Traducción II",
-      "desc": "Más traducciones de ubicación.",
-      "icon": "💡",
-      "vocab_new": ["Ready", "Start"],
-      "vocab_review": ["Here it is", "Let us go", "Box", "Rock", "Tree", "Key", "Treasure", "Chest", "Gem"],
-      "story": { "en": "Ready? Start the treasure hunt! Translate the clues!", "es": "¿Listo? ¡Empieza la búsqueda del tesoro! ¡Traduce las pistas!" },
-      "flow": ["story_moment", "listen_click", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+      "title": "9.14: Siempre y a veces",
+      "desc": "Habla de la frecuencia del clima.",
+      "icon": "🔀",
+      "vocab_new": [
+        "Always",
+        "Sometimes"
+      ],
+      "vocab_review": [
+        "Hot",
+        "Cold",
+        "Summer",
+        "Winter"
+      ],
+      "story": {
+        "en": "In summer it is always hot. In winter it is sometimes cold.",
+        "es": "En verano siempre hace calor. En invierno a veces hace frío."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m9l15",
-      "title": "9.15: The Treasure Map",
-      "desc": "Une todo: objetos, preposiciones y ubicaciones.",
-      "icon": "🗺️",
-      "vocab_new": ["Map", "Hunt", "Clue"],
-      "vocab_review": ["Box", "Rock", "Tree", "Key", "Treasure", "Chest", "Gem", "In", "On", "Under", "Behind", "Next to", "Between", "Where", "It is", "Here", "There"],
-      "story": { "en": "The treasure map is ready! Follow the clues and find the treasure!", "es": "¡El mapa del tesoro está listo! ¡Sigue las pistas y encuentra el tesoro!" },
-      "flow": ["story_moment", "listen_click", "echo_chamber", "drag_and_drop", "fill_in_blank", "matching"]
+      "title": "9.15: Mi clima favorito",
+      "desc": "Habla de tu clima favorito.",
+      "icon": "⭐",
+      "vocab_new": [
+        "Favorite",
+        "My favorite"
+      ],
+      "vocab_review": [
+        "Sunny",
+        "Rainy",
+        "Summer"
+      ],
+      "story": {
+        "en": "What is your favorite weather? Mine is sunny!",
+        "es": "¿Cuál es tu clima favorito? ¡El mío es soleado!"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m9l16",
-      "title": "9.16: Echo Continuo: Prepositions",
-      "desc": "Repite preposiciones sin pausa.",
+      "title": "9.16: Repaso del clima",
+      "desc": "Repasa cómo está el tiempo.",
       "icon": "🔁",
       "vocab_new": [],
-      "vocab_review": ["In", "On", "Under", "Behind", "Next to", "Between"],
-      "story": { "en": "Repeat the prepositions! Fast and clear!", "es": "¡Repite las preposiciones! ¡Rápido y claro!" },
-      "flow": ["story_moment", "echo_chamber", "speed_speak", "memory_flip", "matching", "boss_battle"]
+      "vocab_review": [
+        "It is sunny",
+        "It is raining",
+        "It is cold",
+        "It is hot"
+      ],
+      "story": {
+        "en": "Let's review the weather! It is sunny. It is raining. It is cold. It is hot!",
+        "es": "¡Repasemos el clima! Está soleado. Está lloviendo. Hace frío. ¡Hace calor!"
+      },
+      "flow": [
+        "story_moment",
+        "echo_chamber",
+        "picture_it",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m9l17",
-      "title": "9.17: Echo Continuo: Objects",
-      "desc": "Los objetos del tesoro.",
-      "icon": "🔁",
-      "vocab_new": [],
-      "vocab_review": ["Box", "Rock", "Tree", "Key", "Treasure", "Chest", "Gem"],
-      "story": { "en": "Say the object names! Box, rock, tree, key!", "es": "¡Di los nombres de los objetos! ¡Caja, roca, árbol, llave!" },
-      "flow": ["story_moment", "echo_chamber", "speed_speak", "memory_flip", "matching", "boss_battle"]
+      "title": "9.17: Clima en la montaña",
+      "desc": "Habla del clima en las alturas.",
+      "icon": "🏔️",
+      "vocab_new": [
+        "Mountain",
+        "On the mountain"
+      ],
+      "vocab_review": [
+        "Windy",
+        "Snowy",
+        "Fast"
+      ],
+      "story": {
+        "en": "On the mountain, the weather changes fast.",
+        "es": "En la montaña, el clima cambia rápido."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m9l18",
-      "title": "9.18: Echo Continuo: Clues",
-      "desc": "Da pistas de ubicación sin parar.",
-      "icon": "🔁",
-      "vocab_new": [],
-      "vocab_review": ["Where", "It is", "Here", "There", "Here it is", "Let us go", "Look", "Found"],
-      "story": { "en": "Give the clues! Where is the treasure?", "es": "¡Da las pistas! ¿Dónde está el tesoro?" },
-      "flow": ["story_moment", "echo_chamber", "speed_speak", "memory_flip", "matching", "boss_battle"]
+      "title": "9.18: Lleva tu paraguas",
+      "desc": "Pide que alguien lleve algo.",
+      "icon": "☂️",
+      "vocab_new": [
+        "Take",
+        "Umbrella"
+      ],
+      "vocab_review": [
+        "Cold",
+        "Freezing"
+      ],
+      "story": {
+        "en": "It is raining. Take your umbrella! It is freezing, too.",
+        "es": "Está lloviendo. ¡Lleva tu paraguas! Además hace muchísimo frío."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m9l19",
-      "title": "9.19: Rehearsal",
-      "desc": "Ensayo general antes de la búsqueda.",
+      "title": "9.19: Ensayo del tiempo",
+      "desc": "Practica la charla del clima.",
       "icon": "🎭",
       "vocab_new": [],
-      "vocab_review": ["Box", "Rock", "Tree", "Key", "Treasure", "Chest", "Gem", "In", "On", "Under", "Behind", "Next to", "Between", "Where", "It is", "Here", "There", "Here it is", "Let us go", "Look", "Found", "Map", "Hunt", "Clue", "Ready", "Start"],
-      "story": { "en": "Get ready for the treasure hunt! Review everything!", "es": "¡Prepárate para la búsqueda del tesoro! ¡Repasa todo!" },
-      "flow": ["story_moment", "listen_click", "echo_chamber", "memory_flip", "matching", "boss_battle"]
+      "vocab_review": [
+        "Sunny",
+        "Rainy",
+        "Cold",
+        "Hot",
+        "What is the weather like?"
+      ],
+      "story": {
+        "en": "Practice the weather talk before the guardian! What is the weather like?",
+        "es": "¡Practica la charla del clima antes del guardián! ¿Cómo está el clima?"
+      },
+      "flow": [
+        "story_moment",
+        "echo_chamber",
+        "picture_it",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m9l20",
-      "title": "9.20: 🗺️ La Búsqueda del Tesoro",
-      "desc": "Roleplay: Encuentra el tesoro con pistas de Moon.",
-      "icon": "🗺️",
-      "vocab_new": [],
-      "vocab_review": ["Box", "Rock", "Tree", "Key", "Treasure", "Chest", "Gem", "In", "On", "Under", "Behind", "Next to", "Between", "Where", "It is", "Here", "There", "Here it is", "Let us go", "Look", "Found", "Map", "Hunt", "Clue"],
-      "story": { "en": "Welcome to the Treasure Hunt! Moon has hidden the treasure. Follow the clues and find it!", "es": "¡Bienvenido a la Búsqueda del Tesoro! Moon ha escondido el tesoro. ¡Sigue las pistas y encuentra el tesoro!" },
-      "flow": ["story_moment", "listen_click", "echo_chamber", "memory_flip", "matching", "boss_battle"]
+      "title": "9.20: El Guardián de la Tormenta",
+      "desc": "El jefe de la estación.",
+      "icon": "⛈️",
+      "vocab_new": [
+        "What is the weather like?",
+        "It is sunny",
+        "It is raining",
+        "It is cold"
+      ],
+      "vocab_review": [],
+      "story": {
+        "en": "The storm guardian is ready. Show Moon what you know about the weather!",
+        "es": "El guardián de la tormenta está listo. ¡Muéstrale a Moon lo que sabes del clima!"
+      },
+      "flow": [
+        "story_moment",
+        "boss_battle"
+      ]
     }
   ],
   "evaluations": [
     {
       "id": "m9_eval_1",
-      "title": "Evaluación M9: La Búsqueda del Tesoro",
+      "title": "Charla sobre el clima",
       "preview": {
-        "en": "You and Moon are on a treasure hunt! Moon gives clues using prepositions. You find the objects!",
-        "es": "¡Tú y Moon están en una búsqueda del tesoro! Moon da pistas usando preposiciones. ¡Tú encuentras los objetos!"
+        "en": "You are on the mountain. Moon asks about the weather. Talk about today's weather.",
+        "es": "Estás en la montaña. Moon pregunta por el clima. Habla del clima de hoy."
       },
       "lines": [
-        { "role": "moon", "en": "Welcome to the treasure hunt! I have hidden the treasure. Can you find it?", "es": "¡Bienvenido a la búsqueda del tesoro! He escondido el tesoro. ¿Puedes encontrarlo?" },
-        { "role": "student", "en": "(Say: Yes! I am ready! Let us go!)", "es": "(Di: ¡Sí! ¡Estoy listo! ¡Vamos!)" },
-        { "role": "moon", "en": "Here is your first clue. The key is IN the box.", "es": "Aquí está tu primera pista. La llave está DENTRO de la caja." },
-        { "role": "student", "en": "(Say: The key is in the box! I found it!)", "es": "(Di: ¡La llave está en la caja! ¡La encontré!)" },
-        { "role": "moon", "en": "Great job! Now, the gem is ON the rock.", "es": "¡Buen trabajo! Ahora, la gema está SOBRE la roca." },
-        { "role": "student", "en": "(Say: The gem is on the rock! It is beautiful!)", "es": "(Di: ¡La gema está sobre la roca! ¡Es hermosa!)" },
-        { "role": "moon", "en": "Wonderful! The chest is UNDER the tree.", "es": "¡Maravilloso! El cofre está DEBAJO del árbol." },
-        { "role": "student", "en": "(Say: The chest is under the tree! It is big!)", "es": "(Di: ¡El cofre está debajo del árbol! ¡Es grande!)" },
-        { "role": "moon", "en": "Almost there! The treasure is BEHIND the chest.", "es": "¡Casi llegas! El tesoro está DETRÁS del cofre." },
-        { "role": "student", "en": "(Say: The treasure is behind the chest! I found it!)", "es": "(Di: ¡El tesoro está detrás del cofre! ¡Lo encontré!)" },
-        { "role": "moon", "en": "One more! A blue gem is NEXT TO the tree.", "es": "¡Una más! Una gema azul está AL LADO del árbol." },
-        { "role": "student", "en": "(Say: The blue gem is next to the tree! I have it!)", "es": "(Di: ¡La gema azul está al lado del árbol! ¡La tengo!)" },
-        { "role": "moon", "en": "Last clue! Two red gems are BETWEEN the rocks.", "es": "¡Última pista! Dos gemas rojas están ENTRE las rocas." },
-        { "role": "student", "en": "(Say: The red gems are between the rocks! I found all the treasure!)", "es": "(Di: ¡Las gemas rojas están entre las rocas! ¡Encontré todo el tesoro!)" },
-        { "role": "moon", "en": "You did it! You found all the treasure! You are a treasure hunter!", "es": "¡Lo lograste! ¡Encontraste todo el tesoro! ¡Eres un cazatesoros!" },
-        { "role": "student", "en": "(Say: Thank you, Moon! That was fun! The treasure is mine!)", "es": "(Di: ¡Gracias, Moon! ¡Eso fue divertido! ¡El tesoro es mío!)" }
+        {
+          "role": "moon",
+          "en": "Good morning! What is the weather like today?",
+          "es": "¡Buenos días! ¿Cómo está el clima hoy?"
+        },
+        {
+          "role": "student",
+          "en": "It is sunny! I like the sun.",
+          "es": "¡Está soleado! Me gusta el sol."
+        },
+        {
+          "role": "moon",
+          "en": "Nice! Is it cold or hot?",
+          "es": "¡Qué bien! ¿Hace frío o calor?"
+        },
+        {
+          "role": "student",
+          "en": "It is hot. I am thirsty!",
+          "es": "Hace calor. ¡Tengo sed!"
+        },
+        {
+          "role": "moon",
+          "en": "Oh no, the clouds are coming. What do you think?",
+          "es": "Oh no, vienen las nubes. ¿Qué opinas?"
+        },
+        {
+          "role": "student",
+          "en": "Maybe it will rain. Let's take an umbrella!",
+          "es": "Tal vez llueva. ¡Llevemos un paraguas!"
+        },
+        {
+          "role": "moon",
+          "en": "Good idea! What is your favorite weather?",
+          "es": "¡Buena idea! ¿Cuál es tu clima favorito?"
+        },
+        {
+          "role": "student",
+          "en": "My favorite weather is sunny. Thank you, Moon!",
+          "es": "Mi clima favorito es soleado. ¡Gracias, Moon!"
+        }
       ]
     }
   ]

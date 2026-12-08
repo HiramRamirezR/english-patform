@@ -1,0 +1,612 @@
+{
+  "id": "m20",
+  "title": "Módulo 20: La Cumbre",
+  "description": "Repasa todo el camino y cuenta tu día y tus planes.",
+  "lessons": [
+    {
+      "id": "m20l1",
+      "title": "20.1: Buenos días, Moon",
+      "desc": "Saludos del camino.",
+      "icon": "👋",
+      "vocab_new": [],
+      "vocab_review": [
+        "Hello",
+        "Good morning",
+        "Nice to meet you",
+        "Goodbye"
+      ],
+      "story": {
+        "en": "Good morning, Moon! Hello! Nice to meet you again!",
+        "es": "¡Buenos días, Moon! ¡Hola! ¡Mucho gusto de volver a verte!"
+      },
+      "flow": [
+        "story_moment",
+        "echo_chamber",
+        "picture_it",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m20l2",
+      "title": "20.2: Me presento otra vez",
+      "desc": "Presentarte.",
+      "icon": "🏷️",
+      "vocab_new": [],
+      "vocab_review": [
+        "My name is",
+        "I am from",
+        "Where are you from?",
+        "I am"
+      ],
+      "story": {
+        "en": "My name is Ana. I am from Mexico. Where are you from?",
+        "es": "Mi nombre es Ana. Soy de México. ¿De dónde eres?"
+      },
+      "flow": [
+        "story_moment",
+        "echo_chamber",
+        "picture_it",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m20l3",
+      "title": "20.3: Mi familia",
+      "desc": "Hablar de tu familia.",
+      "icon": "👨‍👩‍👧‍👦",
+      "vocab_new": [],
+      "vocab_review": [
+        "Family",
+        "Mother",
+        "Father",
+        "Brother",
+        "Sister"
+      ],
+      "story": {
+        "en": "This is my family. My mother is kind and my father is funny!",
+        "es": "Esta es mi familia. Mi mamá es amable y mi papá es gracioso."
+      },
+      "flow": [
+        "story_moment",
+        "echo_chamber",
+        "picture_it",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m20l4",
+      "title": "20.4: Lo que me gusta",
+      "desc": "Gustos y comida.",
+      "icon": "❤️",
+      "vocab_new": [],
+      "vocab_review": [
+        "I like",
+        "Apple",
+        "Banana",
+        "Don't like"
+      ],
+      "story": {
+        "en": "I like apples and bananas. Do you like them too?",
+        "es": "Me gustan las manzanas y los plátanos. ¿A ti también te gustan?"
+      },
+      "flow": [
+        "story_moment",
+        "echo_chamber",
+        "picture_it",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m20l5",
+      "title": "20.5: Mis rutinas",
+      "desc": "Cada día, siempre y nunca.",
+      "icon": "📅",
+      "vocab_new": [],
+      "vocab_review": [
+        "Every day",
+        "Always",
+        "Sometimes",
+        "Never"
+      ],
+      "story": {
+        "en": "Every day I walk with Moon. Sometimes I run. I never stop!",
+        "es": "Todos los días camino con Moon. A veces corro. ¡Nunca me detengo!"
+      },
+      "flow": [
+        "story_moment",
+        "echo_chamber",
+        "picture_it",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m20l6",
+      "title": "20.6: Lo que puedo hacer",
+      "desc": "Hablar de tus habilidades.",
+      "icon": "💪",
+      "vocab_new": [],
+      "vocab_review": [
+        "Can",
+        "Can't",
+        "Swim",
+        "Climb"
+      ],
+      "story": {
+        "en": "I can swim and I can climb! I can't fly.",
+        "es": "¡Puedo nadar y puedo trepar! No puedo volar."
+      },
+      "flow": [
+        "story_moment",
+        "echo_chamber",
+        "picture_it",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m20l7",
+      "title": "20.7: El clima de hoy",
+      "desc": "Hablar del clima.",
+      "icon": "⛅",
+      "vocab_new": [],
+      "vocab_review": [
+        "Sunny",
+        "Cloudy",
+        "Windy",
+        "Cold",
+        "Today"
+      ],
+      "story": {
+        "en": "Today it is sunny. Tomorrow it may be windy and cold.",
+        "es": "Hoy está soleado. Mañana puede hacer viento y frío."
+      },
+      "flow": [
+        "story_moment",
+        "echo_chamber",
+        "picture_it",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m20l8",
+      "title": "20.8: Ropa para la cumbre",
+      "desc": "Ropa para el frío.",
+      "icon": "🧥",
+      "vocab_new": [],
+      "vocab_review": [
+        "Jacket",
+        "Boots",
+        "Scarf",
+        "Hat"
+      ],
+      "story": {
+        "en": "It is cold up here. Wear your jacket, boots, and scarf!",
+        "es": "Hace frío aquí arriba. ¡Usa tu chaqueta, tus botas y tu bufanda!"
+      },
+      "flow": [
+        "story_moment",
+        "echo_chamber",
+        "picture_it",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m20l9",
+      "title": "20.9: Lugares del camino",
+      "desc": "Lugares de la montaña.",
+      "icon": "🗺️",
+      "vocab_new": [],
+      "vocab_review": [
+        "Mountain",
+        "River",
+        "Forest",
+        "Cave",
+        "Bridge"
+      ],
+      "story": {
+        "en": "We cross the bridge over the river. Then we walk through the forest.",
+        "es": "Cruzamos el puente sobre el río. Luego caminamos por el bosque."
+      },
+      "flow": [
+        "story_moment",
+        "echo_chamber",
+        "picture_it",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m20l10",
+      "title": "20.10: Ayer",
+      "desc": "Hablar del pasado.",
+      "icon": "⏪",
+      "vocab_new": [
+        "Yesterday",
+        "I was"
+      ],
+      "vocab_review": [
+        "Tired",
+        "Happy",
+        "Hungry"
+      ],
+      "story": {
+        "en": "Yesterday I was tired. Today I am happy!",
+        "es": "Ayer estuve cansado/a. ¡Hoy estoy feliz!"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m20l11",
+      "title": "20.11: Planes para mañana",
+      "desc": "Hablar de tus planes.",
+      "icon": "🗓️",
+      "vocab_new": [],
+      "vocab_review": [
+        "I am going to",
+        "Visit",
+        "Tomorrow",
+        "Beach"
+      ],
+      "story": {
+        "en": "Tomorrow I am going to visit my aunt. Then we go to the beach!",
+        "es": "Mañana voy a visitar a mi tía. ¡Luego vamos a la playa!"
+      },
+      "flow": [
+        "story_moment",
+        "echo_chamber",
+        "picture_it",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m20l12",
+      "title": "20.12: Mis opiniones",
+      "desc": "Dar tu opinión.",
+      "icon": "💭",
+      "vocab_new": [],
+      "vocab_review": [
+        "I think",
+        "Fun",
+        "Great",
+        "I like it"
+      ],
+      "story": {
+        "en": "I think this trip is fun! It is great! I like it!",
+        "es": "¡Creo que este viaje es divertido! ¡Es genial! ¡Me gusta!"
+      },
+      "flow": [
+        "story_moment",
+        "echo_chamber",
+        "picture_it",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m20l13",
+      "title": "20.13: Vamos",
+      "desc": "Frases para avanzar.",
+      "icon": "🚶",
+      "vocab_new": [],
+      "vocab_review": [
+        "Let's go",
+        "Walk",
+        "Thank you",
+        "Goodbye"
+      ],
+      "story": {
+        "en": "Let's go! Thank you for climbing with me. Goodbye for now!",
+        "es": "¡Vamos! ¡Gracias por subir conmigo! ¡Adiós por ahora!"
+      },
+      "flow": [
+        "story_moment",
+        "echo_chamber",
+        "picture_it",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m20l14",
+      "title": "20.14: ¿Cómo estás?",
+      "desc": "Hablar de cómo te sientes.",
+      "icon": "🙂",
+      "vocab_new": [],
+      "vocab_review": [
+        "How are you?",
+        "Fine",
+        "I feel good",
+        "I am happy"
+      ],
+      "story": {
+        "en": "How are you today? I am fine! I feel good!",
+        "es": "¿Cómo estás hoy? ¡Estoy bien! ¡Me siento bien!"
+      },
+      "flow": [
+        "story_moment",
+        "echo_chamber",
+        "picture_it",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m20l15",
+      "title": "20.15: Ya casi llegamos",
+      "desc": "Ánimo antes de la cumbre.",
+      "icon": "🏁",
+      "vocab_new": [
+        "Almost there",
+        "Keep going"
+      ],
+      "vocab_review": [
+        "Can",
+        "Climb",
+        "Tired"
+      ],
+      "story": {
+        "en": "Almost there! Keep going, you can do it!",
+        "es": "¡Ya casi llegamos! ¡Sigue así, tú puedes!"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m20l16",
+      "title": "20.16: Repaso del camino",
+      "desc": "Repasa lo que ya sabes.",
+      "icon": "🗨️",
+      "vocab_new": [],
+      "vocab_review": [
+        "Hello",
+        "My name is",
+        "Family",
+        "I like",
+        "Can",
+        "Mountain"
+      ],
+      "story": {
+        "en": "Let's review! Hello, my name is Ana. I can climb the mountain.",
+        "es": "¡Repasemos! Hola, mi nombre es Ana. Puedo subir la montaña."
+      },
+      "flow": [
+        "story_moment",
+        "echo_chamber",
+        "picture_it",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m20l17",
+      "title": "20.17: Ten cuidado",
+      "desc": "Avisos en el sendero.",
+      "icon": "⚠️",
+      "vocab_new": [
+        "Be careful"
+      ],
+      "vocab_review": [
+        "Bridge",
+        "Dangerous",
+        "Careful",
+        "Thank you"
+      ],
+      "story": {
+        "en": "Be careful on the bridge! It is dangerous. Thank you!",
+        "es": "¡Ten cuidado en el puente! Es peligroso. ¡Gracias!"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m20l18",
+      "title": "20.18: Casi en la cumbre",
+      "desc": "Ya casi llegas.",
+      "icon": "⛰️",
+      "vocab_new": [
+        "Summit",
+        "We made it"
+      ],
+      "vocab_review": [
+        "Almost there",
+        "Mountain",
+        "Climb"
+      ],
+      "story": {
+        "en": "We are almost at the summit! We made it!",
+        "es": "¡Casi llegamos a la cumbre! ¡Lo logramos!"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m20l19",
+      "title": "20.19: Ensayo final",
+      "desc": "Practica todo antes del jefe.",
+      "icon": "🎭",
+      "vocab_new": [],
+      "vocab_review": [
+        "Hello",
+        "I am going to",
+        "Tomorrow",
+        "I think",
+        "Can",
+        "Tell me"
+      ],
+      "story": {
+        "en": "Practice everything with Moon. Tell me your plans and your opinion!",
+        "es": "¡Practica todo con Moon! ¡Cuéntame tus planes y tu opinión!"
+      },
+      "flow": [
+        "story_moment",
+        "echo_chamber",
+        "picture_it",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m20l20",
+      "title": "20.20: El Guardián de la Cumbre",
+      "desc": "El jefe final de la cumbre.",
+      "icon": "⛰️",
+      "vocab_new": [
+        "Summit",
+        "We made it",
+        "I think",
+        "I like it",
+        "I am going to"
+      ],
+      "vocab_review": [
+        "Tomorrow",
+        "Hello",
+        "Goodbye"
+      ],
+      "story": {
+        "en": "The guardian of the summit is ready. Tell Moon about your day and your plans!",
+        "es": "El guardián de la cumbre está listo. ¡Cuéntale a Moon tu día y tus planes!"
+      },
+      "flow": [
+        "story_moment",
+        "boss_battle"
+      ]
+    }
+  ],
+  "evaluations": [
+    {
+      "id": "m20_eval_1",
+      "title": "Conversación de cierre en la cumbre",
+      "preview": {
+        "en": "You reached the summit with Moon. Tell about your day, your plans and your opinions.",
+        "es": "Llegaste a la cumbre con Moon. Cuenta tu día, tus planes y tus opiniones."
+      },
+      "lines": [
+        {
+          "role": "moon",
+          "en": "We made it to the summit! How are you today?",
+          "es": "¡Lo logramos, llegamos a la cumbre! ¿Cómo estás hoy?"
+        },
+        {
+          "role": "student",
+          "en": "I am fine! I feel good. We made it!",
+          "es": "¡Estoy bien! Me siento bien. ¡Lo logramos!"
+        },
+        {
+          "role": "moon",
+          "en": "What did you do yesterday?",
+          "es": "¿Qué hiciste ayer?"
+        },
+        {
+          "role": "student",
+          "en": "Yesterday I was tired. Today I am happy!",
+          "es": "Ayer estuve cansado/a. ¡Hoy estoy feliz!"
+        },
+        {
+          "role": "moon",
+          "en": "What are you going to do tomorrow?",
+          "es": "¿Qué vas a hacer mañana?"
+        },
+        {
+          "role": "student",
+          "en": "I am going to visit my aunt. Then I want to go to the beach.",
+          "es": "Voy a visitar a mi tía. Luego quiero ir a la playa."
+        },
+        {
+          "role": "moon",
+          "en": "What do you think of this trip?",
+          "es": "¿Qué piensas de este viaje?"
+        },
+        {
+          "role": "student",
+          "en": "I think it is fun! I like it. Thank you, Moon!",
+          "es": "¡Creo que es divertido! Me gusta. ¡Gracias, Moon!"
+        },
+        {
+          "role": "moon",
+          "en": "Goodbye, see you on the next mountain!",
+          "es": "¡Adiós, nos vemos en la próxima montaña!"
+        },
+        {
+          "role": "student",
+          "en": "Goodbye Moon! My name is [your name]. I climbed the mountain!",
+          "es": "¡Adiós Moon! Mi nombre es [tu nombre]. ¡Subí la montaña!"
+        }
+      ]
+    }
+  ]
+}

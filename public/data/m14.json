@@ -1,0 +1,287 @@
+{
+  "id": "m14",
+  "title": "Módulo 14: El Camino de la Serpiente",
+  "description": "Pide direcciones y aprende a moverte por el sendero.",
+  "lessons": [
+    {
+      "id": "m14l1",
+      "title": "14.1: Disculpe",
+      "desc": "Llamar la atención de alguien.",
+      "icon": "🙋",
+      "vocab_new": ["Excuse me", "Map"],
+      "vocab_review": [],
+      "story": {
+        "en": "Excuse me! Do you know the way? Let's look at the map.",
+        "es": "¡Disculpe! ¿Sabes el camino? Veamos el mapa."
+      },
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m14l2",
+      "title": "14.2: Gira a la Izquierda",
+      "desc": "Dar vuelta a la izquierda.",
+      "icon": "⬅️",
+      "vocab_new": ["Turn left", "Turn right"],
+      "vocab_review": ["Excuse me"],
+      "story": {
+        "en": "Turn left at the big tree. Then turn right at the river.",
+        "es": "Gira a la izquierda en el árbol grande. Luego gira a la derecha en el río."
+      },
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m14l3",
+      "title": "14.3: Sigue Derecho",
+      "desc": "Seguir en línea recta.",
+      "icon": "⬆️",
+      "vocab_new": ["Go straight", "Bridge"],
+      "vocab_review": ["Turn left", "Turn right"],
+      "story": {
+        "en": "Go straight across the bridge. Careful, it is long!",
+        "es": "Sigue derecho por el puente. ¡Cuidado, es largo!"
+      },
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m14l4",
+      "title": "14.4: El Bosque y el Río",
+      "desc": "Ubicar lugares en el camino.",
+      "icon": "🌳",
+      "vocab_new": ["Forest", "River"],
+      "vocab_review": ["Go straight", "Turn left"],
+      "story": {
+        "en": "The forest is on the left. The river is on the right.",
+        "es": "El bosque está a la izquierda. El río está a la derecha."
+      },
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m14l5",
+      "title": "14.5: ¿Dónde está el baño?",
+      "desc": "Preguntar por el baño.",
+      "icon": "🚻",
+      "vocab_new": ["Bathroom", "Where is the bathroom?"],
+      "vocab_review": ["Excuse me", "Forest"],
+      "story": {
+        "en": "Excuse me, where is the bathroom?",
+        "es": "Disculpe, ¿dónde está el baño?"
+      },
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m14l6",
+      "title": "14.6: Junto al Puente",
+      "desc": "Responder con una ubicación.",
+      "icon": "🌉",
+      "vocab_new": ["It is next to the bridge", "Next to"],
+      "vocab_review": ["Where is the bathroom?", "Bridge"],
+      "story": {
+        "en": "The bathroom? It is next to the bridge! Let's go.",
+        "es": "¿El baño? Está junto al puente. ¡Vamos!"
+      },
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m14l7",
+      "title": "14.7: Detrás y Entre",
+      "desc": "Ubicar cosas con detrás y entre.",
+      "icon": "🔙",
+      "vocab_new": ["Behind", "Between"],
+      "vocab_review": ["Next to", "River"],
+      "story": {
+        "en": "The cave is behind the big rock. The bird is between two trees.",
+        "es": "La cueva está detrás de la roca grande. El pájaro está entre dos árboles."
+      },
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m14l8",
+      "title": "14.8: Debajo del Puente",
+      "desc": "Ubicar algo debajo de otra cosa.",
+      "icon": "⬇️",
+      "vocab_new": ["Under", "Cave"],
+      "vocab_review": ["Behind", "Between"],
+      "story": {
+        "en": "Go under the bridge to find the cave.",
+        "es": "Pasa por debajo del puente para encontrar la cueva."
+      },
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m14l9",
+      "title": "14.9: ¡Cuidado!",
+      "desc": "Advertir de un peligro.",
+      "icon": "⚠️",
+      "vocab_new": ["Careful", "Dangerous"],
+      "vocab_review": ["Bridge", "Cave"],
+      "story": {
+        "en": "Careful! The river is dangerous today.",
+        "es": "¡Cuidado! El río es peligroso hoy."
+      },
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m14l10",
+      "title": "14.10: Es Seguro",
+      "desc": "Decir si algo es seguro.",
+      "icon": "✅",
+      "vocab_new": ["Safe", "Mountain"],
+      "vocab_review": ["Careful", "Dangerous"],
+      "story": {
+        "en": "Is the mountain safe? Yes, the trail is safe.",
+        "es": "¿La montaña es segura? Sí, el sendero es seguro."
+      },
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m14l11",
+      "title": "14.11: A la Izquierda y a la Derecha",
+      "desc": "Ubicar cosas a cada lado.",
+      "icon": "↔️",
+      "vocab_new": ["On the left", "On the right"],
+      "vocab_review": ["Safe", "Mountain"],
+      "story": {
+        "en": "The map is on the left. The tent is on the right.",
+        "es": "El mapa está a la izquierda. La carpa está a la derecha."
+      },
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m14l12",
+      "title": "14.12: Sigue Adelante",
+      "desc": "Dar instrucciones largas.",
+      "icon": "🚶",
+      "vocab_new": ["Straight ahead", "Keep going"],
+      "vocab_review": ["Go straight", "On the left"],
+      "story": {
+        "en": "Keep going straight ahead, then turn left.",
+        "es": "Sigue adelante y luego gira a la izquierda."
+      },
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m14l13",
+      "title": "14.13: Repaso de Direcciones",
+      "desc": "Repasa izquierda, derecha y recto.",
+      "icon": "🔁",
+      "vocab_new": [],
+      "vocab_review": ["Turn left", "Turn right", "Go straight"],
+      "story": {
+        "en": "Turn left, turn right, go straight! Follow Moon.",
+        "es": "¡Gira a la izquierda, gira a la derecha, sigue derecho! Sigue a Moon."
+      },
+      "flow": ["story_moment", "echo_chamber", "picture_it", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m14l14",
+      "title": "14.14: Preguntar el Camino",
+      "desc": "Practica preguntar por el baño.",
+      "icon": "🙋",
+      "vocab_new": [],
+      "vocab_review": ["Excuse me", "Where is the bathroom?", "It is next to the bridge"],
+      "story": {
+        "en": "Excuse me, where is the bathroom? It is next to the bridge.",
+        "es": "Disculpe, ¿dónde está el baño? Está junto al puente."
+      },
+      "flow": ["story_moment", "echo_chamber", "picture_it", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m14l15",
+      "title": "14.15: El Mapa del Bosque",
+      "desc": "Repasa lugares del camino.",
+      "icon": "🗺️",
+      "vocab_new": [],
+      "vocab_review": ["Map", "Forest", "River", "Bridge"],
+      "story": {
+        "en": "Look at the map. The forest is big and the river is wide.",
+        "es": "Mira el mapa. El bosque es grande y el río es ancho."
+      },
+      "flow": ["story_moment", "echo_chamber", "picture_it", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m14l16",
+      "title": "14.16: Detrás, Entre, Debajo",
+      "desc": "Repasa cómo ubicar cosas.",
+      "icon": "🧭",
+      "vocab_new": [],
+      "vocab_review": ["Behind", "Between", "Under"],
+      "story": {
+        "en": "The cave is behind the rock, between two trees, and under the bridge.",
+        "es": "La cueva está detrás de la roca, entre dos árboles y debajo del puente."
+      },
+      "flow": ["story_moment", "echo_chamber", "picture_it", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m14l17",
+      "title": "14.17: Ten Cuidado",
+      "desc": "Repasa advertencias y seguridad.",
+      "icon": "⚠️",
+      "vocab_new": [],
+      "vocab_review": ["Careful", "Dangerous", "Safe"],
+      "story": {
+        "en": "Be careful! The path can be dangerous. Is the bridge safe?",
+        "es": "¡Ten cuidado! El camino puede ser peligroso. ¿El puente es seguro?"
+      },
+      "flow": ["story_moment", "echo_chamber", "picture_it", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m14l18",
+      "title": "14.18: Sigue el Camino",
+      "desc": "Repasa instrucciones completas.",
+      "icon": "🥾",
+      "vocab_new": [],
+      "vocab_review": ["It is next to the bridge", "On the left", "Straight ahead", "Keep going"],
+      "story": {
+        "en": "Keep going straight ahead. The bridge is on the left.",
+        "es": "Sigue derecho. El puente está a la izquierda."
+      },
+      "flow": ["story_moment", "echo_chamber", "picture_it", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m14l19",
+      "title": "14.19: Ensayo del Camino",
+      "desc": "Practica antes de la serpiente.",
+      "icon": "🎭",
+      "vocab_new": [],
+      "vocab_review": ["Turn left", "Excuse me", "Where is the bathroom?", "It is next to the bridge"],
+      "story": {
+        "en": "Practice asking for directions before the guardian!",
+        "es": "¡Practica cómo pedir direcciones antes del guardián!"
+      },
+      "flow": ["story_moment", "echo_chamber", "speed_speak", "matching"]
+    },
+    {
+      "id": "m14l20",
+      "title": "14.20: La Serpiente Guardiana",
+      "desc": "El jefe de la estación.",
+      "icon": "🐍",
+      "vocab_new": ["Turn left", "Turn right", "Go straight", "Where is the bathroom?", "It is next to the bridge"],
+      "vocab_review": [],
+      "story": {
+        "en": "The snake guardian asks you the way! Show Moon what you know.",
+        "es": "¡La serpiente guardiana te pide el camino! Muéstrale a Moon lo que sabes."
+      },
+      "flow": ["story_moment", "boss_battle"]
+    }
+  ],
+  "evaluations": [
+    {
+      "id": "m14_eval_1",
+      "title": "Pedir Direcciones en el Sendero",
+      "preview": {
+        "en": "You are on the trail and you are lost. Ask Moon for directions to the bathroom.",
+        "es": "Estás en el sendero y te perdiste. Pídele a Moon direcciones para llegar al baño."
+      },
+      "lines": [
+        { "role": "moon", "en": "Hello! Do you need help?", "es": "¡Hola! ¿Necesitas ayuda?" },
+        { "role": "student", "en": "Yes, please! Where is the bathroom?", "es": "¡Sí, por favor! ¿Dónde está el baño?" },
+        { "role": "moon", "en": "It is next to the bridge. Go straight, then turn right.", "es": "Está junto al puente. Sigue derecho y luego gira a la derecha." },
+        { "role": "student", "en": "Go straight, then turn right. Thank you!", "es": "Sigue derecho y luego gira a la derecha. ¡Gracias!" },
+        { "role": "moon", "en": "Keep going straight ahead. Be careful on the bridge!", "es": "Sigue derecho. ¡Ten cuidado en el puente!" },
+        { "role": "student", "en": "I will be careful. Where is the river?", "es": "Tendré cuidado. ¿Dónde está el río?" },
+        { "role": "moon", "en": "The river is on the left.", "es": "El río está a la izquierda." },
+        { "role": "student", "en": "Thank you, Moon! See you on the trail!", "es": "¡Gracias, Moon! ¡Nos vemos en el sendero!" }
+      ]
+    }
+  ]
+}

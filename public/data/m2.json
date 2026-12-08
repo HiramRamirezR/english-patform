@@ -1,573 +1,318 @@
 {
   "id": "m2",
-  "title": "Módulo 2: El Bosque de los Animales",
-  "description": "Aprende a describir cosas de la naturaleza.",
+  "title": "Módulo 2: El Puente Colgante",
+  "description": "Señala y nombra lo que tienes cerca y lo que está lejos.",
   "lessons": [
     {
       "id": "m2l1",
-      "title": "2.1: Es y Son",
-      "desc": "Introducción a objetos y animales.",
-      "icon": "🐾",
-      "vocab_new": [
-        "It is",
-        "They are"
-      ],
-      "vocab_review": [],
+      "title": "2.1: Esto es...",
+      "desc": "Hablar de lo que tienes cerca.",
+      "icon": "🎒",
+      "vocab_new": ["This is", "Backpack"],
+      "vocab_review": ["Hello", "I am"],
       "story": {
-        "en": "Let's explore the forest!",
-        "es": "¡Exploremos el bosque!"
+        "en": "Hello! I am Moon. This is my backpack.",
+        "es": "¡Hola! Yo soy Moon. Esta es mi mochila."
       },
-      "flow": [
-        "story_moment",
-        "listen_click",
-        "echo_chamber",
-        "picture_it",
-        "echo_chamber_translation",
-        "speed_speak",
-        "memory_flip",
-        "matching"
-      ]
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
     },
     {
       "id": "m2l2",
-      "title": "2.2: Animales Salvajes",
-      "desc": "Conoce a los habitantes.",
-      "icon": "🐻",
-      "vocab_new": [
-        "Bear",
-        "Wolf",
-        "Bird"
-      ],
-      "vocab_review": [],
+      "title": "2.2: Eso es...",
+      "desc": "Hablar de lo que está lejos.",
+      "icon": "🐶",
+      "vocab_new": ["That is", "Dog"],
+      "vocab_review": ["This is", "Hello"],
       "story": {
-        "en": "Let's explore the forest!",
-        "es": "¡Exploremos el bosque!"
+        "en": "Look at the hill! That is a dog. Hello, dog!",
+        "es": "¡Mira la colina! Eso es un perro. ¡Hola, perro!"
       },
-      "flow": [
-        "story_moment",
-        "listen_click",
-        "echo_chamber",
-        "picture_it",
-        "echo_chamber_translation",
-        "speed_speak",
-        "memory_flip",
-        "matching"
-      ]
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
     },
     {
       "id": "m2l3",
-      "title": "2.3: La Naturaleza",
-      "desc": "Árboles y más.",
-      "icon": "🌳",
-      "vocab_new": [
-        "Tree",
-        "Forest"
-      ],
-      "vocab_review": [],
+      "title": "2.3: ¿Qué es esto?",
+      "desc": "Preguntar qué es algo.",
+      "icon": "❓",
+      "vocab_new": ["What is this?", "Look at"],
+      "vocab_review": ["This is", "That is"],
       "story": {
-        "en": "Let's explore the forest!",
-        "es": "¡Exploremos el bosque!"
+        "en": "What is this? Look at this! This is a map.",
+        "es": "¿Qué es esto? ¡Mira esto! Esto es un mapa."
       },
-      "flow": [
-        "story_moment",
-        "listen_click",
-        "echo_chamber",
-        "picture_it",
-        "echo_chamber_translation",
-        "speed_speak",
-        "memory_flip",
-        "matching"
-      ]
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
     },
     {
       "id": "m2l4",
-      "title": "2.4: Tamaños",
-      "desc": "Grande y pequeño.",
-      "icon": "📏",
-      "vocab_new": [
-        "Big",
-        "Small"
-      ],
-      "vocab_review": [],
+      "title": "2.4: Mapa y brújula",
+      "desc": "Nombrar objetos para explorar.",
+      "icon": "🧭",
+      "vocab_new": ["Map", "Compass"],
+      "vocab_review": ["What is this?", "This is"],
       "story": {
-        "en": "Let's explore the forest!",
-        "es": "¡Exploremos el bosque!"
+        "en": "What is this? This is a map. This is a compass!",
+        "es": "¿Qué es esto? Esto es un mapa. ¡Esto es una brújula!"
       },
-      "flow": [
-        "story_moment",
-        "listen_click",
-        "echo_chamber",
-        "picture_it",
-        "echo_chamber_translation",
-        "speed_speak",
-        "memory_flip",
-        "matching"
-      ]
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
     },
     {
       "id": "m2l5",
-      "title": "2.5: Reto Intermedio",
-      "desc": "Uniendo conceptos.",
-      "icon": "⭐",
-      "vocab_new": [
-        "It is big",
-        "They are small",
-        "Big bear"
-      ],
-      "vocab_review": [],
+      "title": "2.5: Es una linterna",
+      "desc": "Describir cosas con It is.",
+      "icon": "🔦",
+      "vocab_new": ["It is", "Flashlight"],
+      "vocab_review": ["Backpack", "This is"],
       "story": {
-        "en": "Let's explore the forest!",
-        "es": "¡Exploremos el bosque!"
+        "en": "This is my backpack. This is a flashlight. It is small!",
+        "es": "Esta es mi mochila. Esta es una linterna. ¡Es pequeña!"
       },
-      "flow": [
-        "story_moment",
-        "listen_click",
-        "echo_chamber",
-        "picture_it",
-        "echo_chamber_translation",
-        "speed_speak",
-        "memory_flip",
-        "matching"
-      ]
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
     },
     {
       "id": "m2l6",
-      "title": "2.6: Colores del Bosque",
-      "desc": "Rojo, Azul, Verde.",
-      "icon": "🎨",
-      "vocab_new": [
-        "Red",
-        "Blue",
-        "Green"
-      ],
-      "vocab_review": [],
+      "title": "2.6: Carpa y sombrero",
+      "desc": "Cosas del campamento.",
+      "icon": "⛺",
+      "vocab_new": ["Tent", "Hat"],
+      "vocab_review": ["That is", "Look at"],
       "story": {
-        "en": "Let's explore the forest!",
-        "es": "¡Exploremos el bosque!"
+        "en": "Look at that! That is a tent. That is a hat!",
+        "es": "¡Mira eso! Eso es una carpa. ¡Eso es un sombrero!"
       },
-      "flow": [
-        "story_moment",
-        "listen_click",
-        "echo_chamber",
-        "picture_it",
-        "echo_chamber_translation",
-        "speed_speak",
-        "memory_flip",
-        "matching"
-      ]
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
     },
     {
       "id": "m2l7",
-      "title": "2.7: Descubriendo Colores",
-      "desc": "Describiendo con colores.",
-      "icon": "🖌️",
-      "vocab_new": [
-        "It is red",
-        "They are green",
-        "Blue bird"
-      ],
-      "vocab_review": [],
+      "title": "2.7: Son botas",
+      "desc": "Hablar de varias cosas.",
+      "icon": "👢",
+      "vocab_new": ["They are", "Boots"],
+      "vocab_review": ["Hat", "Tent"],
       "story": {
-        "en": "Let's explore the forest!",
-        "es": "¡Exploremos el bosque!"
+        "en": "That is a tent. They are boots. They are big!",
+        "es": "Eso es una carpa. Son botas. ¡Son grandes!"
       },
-      "flow": [
-        "story_moment",
-        "listen_click",
-        "echo_chamber",
-        "picture_it",
-        "echo_chamber_translation",
-        "speed_speak",
-        "memory_flip",
-        "matching"
-      ]
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
     },
     {
       "id": "m2l8",
-      "title": "2.8: Uniendo Adjetivos",
-      "desc": "Adjetivo + Sustantivo.",
-      "icon": "💡",
-      "vocab_new": [
-        "Green tree",
-        "Big wolf",
-        "Small bird"
-      ],
-      "vocab_review": [],
+      "title": "2.8: Hace frío",
+      "desc": "Hablar de la ropa para la montaña.",
+      "icon": "🧥",
+      "vocab_new": ["Jacket", "Cold"],
+      "vocab_review": ["It is", "This is", "Boots"],
       "story": {
-        "en": "Let's explore the forest!",
-        "es": "¡Exploremos el bosque!"
+        "en": "It is cold on the mountain! This is my jacket.",
+        "es": "¡Hace frío en la montaña! Esta es mi chaqueta."
       },
-      "flow": [
-        "story_moment",
-        "listen_click",
-        "echo_chamber",
-        "picture_it",
-        "echo_chamber_translation",
-        "speed_speak",
-        "memory_flip",
-        "matching"
-      ]
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
     },
     {
       "id": "m2l9",
-      "title": "2.9: Más Animales",
-      "desc": "Plurales sencillos.",
-      "icon": "🐦",
-      "vocab_new": [
-        "Bears",
-        "Birds",
-        "Trees"
-      ],
-      "vocab_review": [],
+      "title": "2.9: Cuerda grande",
+      "desc": "Describir el tamaño con big.",
+      "icon": "🪢",
+      "vocab_new": ["Rope", "Big"],
+      "vocab_review": ["It is", "Flashlight"],
       "story": {
-        "en": "Let's explore the forest!",
-        "es": "¡Exploremos el bosque!"
+        "en": "This is a big rope. Be careful, it is strong!",
+        "es": "Esta es una cuerda grande. ¡Cuidado, es fuerte!"
       },
-      "flow": [
-        "story_moment",
-        "listen_click",
-        "echo_chamber",
-        "picture_it",
-        "echo_chamber_translation",
-        "speed_speak",
-        "memory_flip",
-        "matching"
-      ]
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
     },
     {
       "id": "m2l10",
-      "title": "2.10: Segundo Reto",
-      "desc": "Todo junto.",
-      "icon": "🧗",
-      "vocab_new": [
-        "They are big bears",
-        "They are green trees",
-        "Big bears",
-        "Blue bird"
-      ],
-      "vocab_review": [
-        "Green trees"
-      ],
+      "title": "2.10: Repaso de esto y aquello",
+      "desc": "Repasa lo que ya sabes.",
+      "icon": "🔁",
+      "vocab_new": [],
+      "vocab_review": ["This is", "That is", "It is", "They are"],
       "story": {
-        "en": "Let's explore the forest!",
-        "es": "¡Exploremos el bosque!"
+        "en": "This is my backpack. That is a tent. It is cold. They are boots!",
+        "es": "Esta es mi mochila. Eso es una carpa. Hace frío. ¡Son botas!"
       },
-      "flow": [
-        "story_moment",
-        "listen_click",
-        "echo_chamber",
-        "picture_it",
-        "echo_chamber_translation",
-        "speed_speak",
-        "memory_flip",
-        "matching"
-      ]
+      "flow": ["story_moment", "echo_chamber", "picture_it", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
     },
     {
       "id": "m2l11",
-      "title": "2.11: Rompecabezas I",
-      "desc": "Ordena palabras.",
-      "icon": "🧩",
-      "vocab_new": [
-        "They are wolves",
-        "Big bear",
-        "Small tree",
-        "Wolves"
-      ],
-      "vocab_review": [],
+      "title": "2.11: El puente",
+      "desc": "Nombrar el puente y el río.",
+      "icon": "🌉",
+      "vocab_new": ["Bridge", "River"],
+      "vocab_review": ["This is", "That is", "Big"],
       "story": {
-        "en": "Let's explore the forest!",
-        "es": "¡Exploremos el bosque!"
+        "en": "Moon walks across the bridge! This is a bridge. That is a river.",
+        "es": "¡Moon cruza el puente! Esto es un puente. Eso es un río."
       },
-      "flow": [
-        "story_moment",
-        "listen_click",
-        "echo_chamber",
-        "picture_it",
-        "echo_chamber_translation",
-        "speed_speak",
-        "memory_flip",
-        "matching"
-      ]
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
     },
     {
       "id": "m2l12",
-      "title": "2.12: Rompecabezas II",
-      "desc": "Más orden.",
-      "icon": "🧩",
-      "vocab_new": [
-        "A small blue bird",
-        "The forest is big",
-        "Small bird",
-        "Green trees"
-      ],
-      "vocab_review": [
-        "Big forest"
-      ],
+      "title": "2.12: Montaña y cueva",
+      "desc": "Nombrar lugares de la montaña.",
+      "icon": "🏔️",
+      "vocab_new": ["Mountain", "Cave"],
+      "vocab_review": ["That is", "This is", "Bridge"],
       "story": {
-        "en": "Let's explore the forest!",
-        "es": "¡Exploremos el bosque!"
+        "en": "That is a mountain. This is a cave! Is it safe?",
+        "es": "Eso es una montaña. ¡Esto es una cueva! ¿Es seguro?"
       },
-      "flow": [
-        "story_moment",
-        "listen_click",
-        "echo_chamber",
-        "picture_it",
-        "echo_chamber_translation",
-        "speed_speak",
-        "memory_flip",
-        "matching"
-      ]
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
     },
     {
       "id": "m2l13",
-      "title": "2.13: Traducción I",
-      "desc": "Piensa en inglés.",
-      "icon": "⚡",
-      "vocab_new": [
-        "They are happy birds",
-        "I see",
-        "Happy birds",
-        "Red bear"
-      ],
-      "vocab_review": [],
+      "title": "2.13: Árbol y bosque",
+      "desc": "Describir el bosque.",
+      "icon": "🌲",
+      "vocab_new": ["Tree", "Forest"],
+      "vocab_review": ["This is", "That is", "Big", "Mountain"],
       "story": {
-        "en": "Let's explore the forest!",
-        "es": "¡Exploremos el bosque!"
+        "en": "This is a tree. That is a forest. It is big!",
+        "es": "Esto es un árbol. Eso es un bosque. ¡Es grande!"
       },
-      "flow": [
-        "story_moment",
-        "listen_click",
-        "echo_chamber",
-        "picture_it",
-        "echo_chamber_translation",
-        "speed_speak",
-        "memory_flip",
-        "matching"
-      ]
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
     },
     {
       "id": "m2l14",
-      "title": "2.14: Traducción II",
-      "desc": "Dominio mental.",
-      "icon": "⚡",
-      "vocab_new": [
-        "The wolf is tired",
-        "Tired",
-        "Look at",
-        "Big day"
-      ],
-      "vocab_review": [],
+      "title": "2.14: Oso y lobo",
+      "desc": "Animales del bosque.",
+      "icon": "🐻",
+      "vocab_new": ["Bear", "Wolf"],
+      "vocab_review": ["Forest", "This is", "Look at"],
       "story": {
-        "en": "Let's explore the forest!",
-        "es": "¡Exploremos el bosque!"
+        "en": "Look at that! That is a bear. This is a wolf. Be careful!",
+        "es": "¡Mira eso! Ese es un oso. Este es un lobo. ¡Cuidado!"
       },
-      "flow": [
-        "story_moment",
-        "listen_click",
-        "echo_chamber",
-        "picture_it",
-        "echo_chamber_translation",
-        "speed_speak",
-        "memory_flip",
-        "matching"
-      ]
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
     },
     {
       "id": "m2l15",
-      "title": "2.15: El Gran Ensamblaje",
-      "desc": "Armado de frases largas.",
-      "icon": "🏗️",
-      "vocab_new": [
-        "Goodbye green bear",
-        "Hello",
-        "Goodbye",
-        "Blue birds"
-      ],
-      "vocab_review": [],
+      "title": "2.15: Pajarito pequeño",
+      "desc": "Describir algo pequeño.",
+      "icon": "🐦",
+      "vocab_new": ["Bird", "Small"],
+      "vocab_review": ["It is", "Tree", "Big"],
       "story": {
-        "en": "Let's explore the forest!",
-        "es": "¡Exploremos el bosque!"
+        "en": "That is a bird. It is small! It is in the tree.",
+        "es": "Eso es un pájaro. ¡Es pequeño! Está en el árbol."
       },
-      "flow": [
-        "story_moment",
-        "listen_click",
-        "echo_chamber",
-        "picture_it",
-        "echo_chamber_translation",
-        "speed_speak",
-        "memory_flip",
-        "matching"
-      ]
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
     },
     {
       "id": "m2l16",
-      "title": "2.16: Eco Continuo 1",
-      "desc": "Fluidez natural.",
-      "icon": "🗣️",
-      "vocab_new": [
-        "They are small birds",
-        "The tree is green",
-        "Big bear",
-        "Small birds"
-      ],
-      "vocab_review": [
-        "Green tree"
-      ],
+      "title": "2.16: Son pájaros",
+      "desc": "Hablar de varios animales.",
+      "icon": "🐦",
+      "vocab_new": ["Birds", "Trees"],
+      "vocab_review": ["They are", "Small", "Forest"],
       "story": {
-        "en": "Let's explore the forest!",
-        "es": "¡Exploremos el bosque!"
+        "en": "They are birds! They are small. Look at the trees!",
+        "es": "¡Son pájaros! Son pequeños. ¡Mira los árboles!"
       },
-      "flow": [
-        "story_moment",
-        "listen_click",
-        "echo_chamber",
-        "picture_it",
-        "echo_chamber_translation",
-        "speed_speak",
-        "memory_flip",
-        "matching"
-      ]
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
     },
     {
       "id": "m2l17",
-      "title": "2.17: Eco Continuo 2",
-      "desc": "Fluidez visual.",
-      "icon": "🗣️",
-      "vocab_new": [
-        "They are red trees",
-        "Hello blue bird",
-        "Blue bird",
-        "Red trees"
-      ],
-      "vocab_review": [
-        "Forest"
-      ],
+      "title": "2.17: Azul y rojo",
+      "desc": "Describir colores.",
+      "icon": "🎨",
+      "vocab_new": ["Blue", "Red"],
+      "vocab_review": ["Bird", "Tree", "They are"],
       "story": {
-        "en": "Let's explore the forest!",
-        "es": "¡Exploremos el bosque!"
+        "en": "This is a blue bird. That is a red tree!",
+        "es": "¡Esto es un pájaro azul! ¡Eso es un árbol rojo!"
       },
-      "flow": [
-        "story_moment",
-        "listen_click",
-        "echo_chamber",
-        "picture_it",
-        "echo_chamber_translation",
-        "speed_speak",
-        "memory_flip",
-        "matching"
-      ]
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
     },
     {
       "id": "m2l18",
-      "title": "2.18: Eco Continuo 3",
-      "desc": "Fluidez de adjetivos.",
-      "icon": "🗣️",
-      "vocab_new": [
-        "It is tired",
-        "They are happy bears",
-        "Tired",
-        "Happy bears"
-      ],
-      "vocab_review": [
-        "Big wolf"
-      ],
+      "title": "2.18: Día soleado",
+      "desc": "Describir el día en la montaña.",
+      "icon": "☀️",
+      "vocab_new": ["Green", "Sunny"],
+      "vocab_review": ["It is", "Mountain", "Forest", "Red"],
       "story": {
-        "en": "Let's explore the forest!",
-        "es": "¡Exploremos el bosque!"
+        "en": "It is a sunny day on the mountain! The forest is green.",
+        "es": "¡Es un día soleado en la montaña! El bosque es verde."
       },
-      "flow": [
-        "story_moment",
-        "listen_click",
-        "echo_chamber",
-        "picture_it",
-        "echo_chamber_translation",
-        "speed_speak",
-        "memory_flip",
-        "matching"
-      ]
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
     },
     {
       "id": "m2l19",
-      "title": "2.19: Ensayo General",
-      "desc": "Preparación para el Jefe.",
+      "title": "2.19: Ensayo general",
+      "desc": "Practica antes del guardián.",
       "icon": "🎭",
-      "vocab_new": [
-        "They are brown bears",
-        "Hello small blue bird",
-        "The forest is ready",
-        "Ready"
-      ],
-      "vocab_review": [
-        "Brown bears",
-        "Blue bird"
-      ],
+      "vocab_new": [],
+      "vocab_review": ["This is", "That is", "It is", "They are", "Bridge", "Mountain", "Bird"],
       "story": {
-        "en": "Let's explore the forest!",
-        "es": "¡Exploremos el bosque!"
+        "en": "Practice everything before the bridge guardian! This is a bridge. That is a mountain. They are birds.",
+        "es": "¡Practica todo antes del guardián del puente! Esto es un puente. Eso es una montaña. Son pájaros."
       },
-      "flow": [
-        "story_moment",
-        "listen_click",
-        "echo_chamber",
-        "picture_it",
-        "echo_chamber_translation",
-        "speed_speak",
-        "memory_flip",
-        "matching"
-      ]
+      "flow": ["story_moment", "echo_chamber", "picture_it", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
     },
     {
       "id": "m2l20",
-      "title": "2.20: La Fogata",
-      "desc": "El Jefe del Río.",
-      "icon": "🔥",
-      "vocab_new": [
-        "I am ready",
-        "They are blue birds",
-        "They are green trees",
-        "Goodbye animals"
-      ],
-      "vocab_review": [
-        "I see the forest"
-      ],
+      "title": "2.20: El Guardián del Puente",
+      "desc": "El jefe de la estación.",
+      "icon": "🌉",
+      "vocab_new": ["This is", "That is", "It is", "They are", "Bridge"],
+      "vocab_review": [],
       "story": {
-        "en": "Let's explore the forest!",
-        "es": "¡Exploremos el bosque!"
+        "en": "The bridge guardian wants to know what things are. Show him what you have learned!",
+        "es": "El guardián del puente quiere saber qué son las cosas. ¡Muéstrale lo que aprendiste!"
       },
-      "flow": [
-        "story_moment",
-        "listen_click",
-        "echo_chamber",
-        "memory_flip",
-        "matching",
-        "boss_battle"
-      ]
+      "flow": ["story_moment", "boss_battle"]
     }
   ],
   "evaluations": [
     {
       "id": "m2_eval_1",
-      "title": "Paseo por el Bosque",
+      "title": "Conversación en el Puente",
       "preview": {
-        "en": "You and Moon are taking a walk in the forest. Look around! Describe the animals, trees, and colors you see.",
-        "es": "Tú y Moon están dando un paseo por el bosque. ¡Mira a tu alrededor! Describe los animales, árboles y colores que ves."
+        "en": "You are on the hanging bridge. Moon shows you things around you. Point to them and say what they are.",
+        "es": "Estás en el puente colgante. Moon te muestra cosas a tu alrededor. Señálalas y di qué son."
       },
       "lines": [
-        { "role": "moon", "en": "Welcome to the forest! Let's take a walk. What do you see?", "es": "¡Bienvenido al bosque! Vamos a caminar. ¿Qué ves?" },
-        { "role": "student", "en": "(Say hello and look around. Point to something!)", "es": "(Saluda y mira a tu alrededor. ¡Señala algo!)" },
-        { "role": "moon", "en": "Look! A bear! What is it?", "es": "¡Mira! ¡Un oso! ¿Qué es?" },
-        { "role": "student", "en": "It is a bear. It is big and brown.", "es": "Es un oso. Es grande y café." },
-        { "role": "moon", "en": "And up in the tree — what are those?", "es": "Y arriba en el árbol — ¿qué son esos?" },
-        { "role": "student", "en": "They are birds. They are small and blue.", "es": "Son pájaros. Son pequeños y azules." },
-        { "role": "moon", "en": "I see a wolf too. What color is it?", "es": "También veo un lobo. ¿De qué color es?" },
-        { "role": "student", "en": "The wolf is gray. It is big and tired.", "es": "El lobo es gris. Es grande y está cansado." },
-        { "role": "moon", "en": "Look at the trees! What are they like?", "es": "¡Mira los árboles! ¿Cómo son?" },
-        { "role": "student", "en": "They are green and tall. The forest is big!", "es": "Son verdes y altos. ¡El bosque es grande!" },
-        { "role": "moon", "en": "What is your favorite animal in the forest?", "es": "¿Cuál es tu animal favorito en el bosque?" },
-        { "role": "student", "en": "(Say your favorite animal and describe it!)", "es": "(Di tu animal favorito y descríbelo.)" },
-        { "role": "moon", "en": "Wonderful! You are a true forest explorer!", "es": "¡Maravilloso! Eres un verdadero explorador del bosque!" },
-        { "role": "student", "en": "(Say goodbye and thank Moon for the walk!)", "es": "(Despídete y agradece a Moon por el paseo.)" }
+        {
+          "role": "moon",
+          "en": "Hello! What is this?",
+          "es": "¡Hola! ¿Qué es esto?"
+        },
+        {
+          "role": "student",
+          "en": "This is my backpack.",
+          "es": "Esto es mi mochila."
+        },
+        {
+          "role": "moon",
+          "en": "Nice! What is that?",
+          "es": "¡Qué bien! ¿Qué es eso?"
+        },
+        {
+          "role": "student",
+          "en": "That is a bridge. It is big!",
+          "es": "Eso es un puente. ¡Es grande!"
+        },
+        {
+          "role": "moon",
+          "en": "Look at the trees and the birds!",
+          "es": "¡Mira los árboles y los pájaros!"
+        },
+        {
+          "role": "student",
+          "en": "They are birds. They are small.",
+          "es": "Son pájaros. Son pequeños."
+        },
+        {
+          "role": "moon",
+          "en": "You are a great climber! Goodbye, see you on the trail.",
+          "es": "¡Eres un gran escalador! Adiós, nos vemos en el sendero."
+        },
+        {
+          "role": "student",
+          "en": "Goodbye Moon. Thank you!",
+          "es": "¡Adiós Moon! ¡Gracias!"
+        }
       ]
     }
   ]

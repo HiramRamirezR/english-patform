@@ -1,106 +1,21 @@
 {
   "id": "m1",
   "title": "Módulo 1: Campamento Base",
-  "description": "Pierde el miedo al micrófono. Pronombres y emociones básicas.",
+  "description": "Saluda, preséntate y habla de cómo te sientes.",
   "lessons": [
     {
       "id": "m1l1",
       "title": "1.1: Hola y Adiós",
-      "desc": "Saludos básicos y exploración.",
+      "desc": "Saludos y despedidas.",
       "icon": "👋",
       "vocab_new": [
         "Hello",
         "Goodbye"
       ],
       "vocab_review": [],
-      "steps": [
-        {
-          "type": "story_moment",
-          "en": "Welcome to the Base Camp! Let's learn to say Hello and Goodbye.",
-          "es": "¡Bienvenido al Campamento Base! Vamos a aprender a saludar y despedirnos."
-        },
-        {
-          "type": "listen_click",
-          "prompt": "p_listen",
-          "cards": [
-            {
-              "word": "Hello",
-              "translation": "Hola",
-              "emoji": "👋"
-            },
-            {
-              "word": "Goodbye",
-              "translation": "Adiós",
-              "emoji": "✨"
-            }
-          ]
-        },
-        {
-          "type": "echo_chamber",
-          "prompt": "p_echo",
-          "word": "Hello",
-          "successMsg": "s_pron"
-        },
-        {
-          "type": "picture_it",
-          "prompt": "Tap the picture of the word Moon says!",
-          "word_to_find": "Hello",
-          "options": [
-            "Hello",
-            "Goodbye",
-            "I am",
-            "Happy"
-          ],
-          "emojisMap": {
-            "Hello": "👋",
-            "Goodbye": "✨",
-            "I am": "👤",
-            "Happy": "😊"
-          }
-        },
-        {
-          "type": "interstitial_moon",
-          "message": {
-            "en": "You're doing fantastic! Ready for a quick challenge?",
-            "es": "¡Lo haces fantástico! ¿Listo para un reto rápido?"
-          }
-        },
-        {
-          "type": "speed_speak",
-          "prompt": "Say the words fast before the bar goes red!",
-          "seconds_per_word": 5,
-          "words": [
-            "Hello",
-            "Goodbye",
-            "Hello"
-          ]
-        },
-        {
-          "type": "memory_flip",
-          "prompt": "Find the matching pairs! Listen closely.",
-          "pairs": {
-            "Hello": "👋",
-            "Goodbye": "✨"
-          }
-        }
-      ]
-    },
-    {
-      "id": "m1l2",
-      "title": "1.2: Mañana y Noche",
-      "desc": "Saludos de todo el día.",
-      "icon": "☀️",
-      "vocab_new": [
-        "Good morning",
-        "Good night"
-      ],
-      "vocab_review": [
-        "Hello",
-        "Goodbye"
-      ],
       "story": {
-        "en": "The sun is up! Let's say Good morning, and when the moon is out, we say Good night.",
-        "es": "¡El sol salió! Decimos Buenos días, y cuando la luna sale, decimos Buenas noches."
+        "en": "Welcome to the Base Camp! Let's say Hello and Goodbye.",
+        "es": "¡Bienvenido al Campamento Base! Vamos a decir Hola y Adiós."
       },
       "flow": [
         "story_moment",
@@ -111,26 +26,53 @@
         "echo_chamber_translation",
         "speed_speak",
         "memory_flip",
-        "drag_and_drop",
+        "matching"
+      ]
+    },
+    {
+      "id": "m1l2",
+      "title": "1.2: Buenos Días y Buenas Noches",
+      "desc": "Saludos según la hora.",
+      "icon": "☀️",
+      "vocab_new": [
+        "Good morning",
+        "Good night"
+      ],
+      "vocab_review": [
+        "Hello",
+        "Goodbye"
+      ],
+      "story": {
+        "en": "The sun is up! Say Good morning. When the moon comes out, say Good night.",
+        "es": "¡Salió el sol! Di Buenos días. Cuando sale la luna, di Buenas noches."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
         "matching"
       ]
     },
     {
       "id": "m1l3",
       "title": "1.3: Yo soy...",
-      "desc": "Introducción a \"I am\".",
+      "desc": "Hablar de ti.",
       "icon": "👤",
       "vocab_new": [
         "I am",
         "I"
       ],
       "vocab_review": [
-        "Hello",
-        "Good morning"
+        "Hello"
       ],
       "story": {
-        "en": "Today we will talk about ourselves! Let's say: I am.",
-        "es": "¡Hoy hablaremos de nosotros mismos! Vamos a decir: Yo soy."
+        "en": "Let's talk about ourselves. Hello, I am Moon.",
+        "es": "Hablemos de nosotros. Hola, yo soy Moon."
       },
       "flow": [
         "story_moment",
@@ -146,21 +88,19 @@
     },
     {
       "id": "m1l4",
-      "title": "1.4: Niño o Niña",
-      "desc": "Vocabulario de identidad.",
-      "icon": "👦",
+      "title": "1.4: Mi nombre es...",
+      "desc": "Decir tu nombre.",
+      "icon": "🏷️",
       "vocab_new": [
-        "Boy",
-        "Girl",
-        "Student"
+        "My name is",
+        "Name"
       ],
       "vocab_review": [
-        "I am",
-        "I"
+        "I am"
       ],
       "story": {
-        "en": "Are you a boy or a girl? We are all students!",
-        "es": "¿Eres niño o niña? ¡Todos somos estudiantes!"
+        "en": "What is your name? My name is Ana.",
+        "es": "¿Cuál es tu nombre? Mi nombre es Ana."
       },
       "flow": [
         "story_moment",
@@ -176,122 +116,48 @@
     },
     {
       "id": "m1l5",
-      "title": "1.5: Reto Intermedio",
-      "desc": "El primer desafío mezclado.",
-      "icon": "⭐",
-      "steps": [
-        {
-          "type": "drag_and_drop",
-          "prompt": "Yo soy niño",
-          "timer": true,
-          "target": "I am a boy",
-          "options": [
-            "am",
-            "boy",
-            "a",
-            "I"
-          ]
-        },
-        {
-          "type": "echo_chamber",
-          "prompt": "¡Ahora dilo tú mismo!",
-          "word": "I am a boy",
-          "successMsg": "s_fluency"
-        },
-        {
-          "type": "drag_and_drop",
-          "prompt": "Yo soy niña",
-          "timer": true,
-          "target": "I am a girl",
-          "options": [
-            "I",
-            "a",
-            "girl",
-            "am"
-          ]
-        },
-        {
-          "type": "echo_chamber",
-          "prompt": "¡Ahora dilo tú mismo!",
-          "word": "I am a girl",
-          "successMsg": "s_fluency"
-        },
-        {
-          "type": "drag_and_drop",
-          "prompt": "Buenos días, estudiante",
-          "timer": true,
-          "target": "Good morning student",
-          "options": [
-            "morning",
-            "student",
-            "Good"
-          ]
-        },
-        {
-          "type": "echo_chamber",
-          "prompt": "¡Ahora dilo tú mismo!",
-          "word": "Good morning student",
-          "successMsg": "s_fluency"
-        },
-        {
-          "type": "fill_in_blank",
-          "prompt": "💡 Complete the sentence — choose the right word:",
-          "sentence": "I ___ a boy.",
-          "answer": "am",
-          "options": [
-            "am",
-            "is",
-            "are"
-          ],
-          "successMsg": {
-            "en": "Perfect! 'am' goes with 'I'.",
-            "es": "¡Correcto! 'am' va con 'I'."
-          }
-        },
-        {
-          "type": "fill_in_blank",
-          "prompt": "💡 Complete the sentence:",
-          "sentence": "___ morning, student!",
-          "answer": "Good",
-          "options": [
-            "Good",
-            "Hello",
-            "Goodbye"
-          ],
-          "successMsg": {
-            "en": "Excellent! You know your greetings!",
-            "es": "¡Excelente! Conoces los saludos."
-          }
-        },
-        {
-          "type": "matching",
-          "prompt": "🧩 Final Challenge!",
-          "timer": true,
-          "pairs": {
-            "Hello": "Hola",
-            "Goodbye": "Adiós",
-            "Boy": "Niño",
-            "Girl": "Niña"
-          }
-        }
+      "title": "1.5: Mucho gusto",
+      "desc": "Conocer a alguien.",
+      "icon": "🤝",
+      "vocab_new": [
+        "Nice to meet you"
+      ],
+      "vocab_review": [
+        "Hello",
+        "My name is"
+      ],
+      "story": {
+        "en": "Nice to meet you! I am glad to see you.",
+        "es": "¡Mucho gusto! Me alegra verte."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
       ]
     },
     {
       "id": "m1l6",
-      "title": "1.6: Feliz y Triste",
-      "desc": "Emociones básicas.",
-      "icon": "😊",
+      "title": "1.6: ¿Cómo estás?",
+      "desc": "Preguntar cómo está alguien.",
+      "icon": "🙂",
       "vocab_new": [
-        "Happy",
-        "Sad"
+        "How are you?",
+        "Fine"
       ],
       "vocab_review": [
-        "Boy",
-        "Girl"
+        "Good morning",
+        "Nice to meet you"
       ],
       "story": {
-        "en": "How are you feeling today? Are you happy or sad?",
-        "es": "¿Cómo te sientes hoy? ¿Estás feliz o triste?"
+        "en": "How are you today? Answer with I am fine!",
+        "es": "¿Cómo estás hoy? ¡Responde con Estoy bien!"
       },
       "flow": [
         "story_moment",
@@ -307,20 +173,19 @@
     },
     {
       "id": "m1l7",
-      "title": "1.7: Cansado y Listo",
-      "desc": "Cómo te sientes hoy.",
-      "icon": "🔋",
+      "title": "1.7: Gracias",
+      "desc": "Dar las gracias.",
+      "icon": "🙏",
       "vocab_new": [
-        "Tired",
-        "Ready"
+        "Thank you"
       ],
       "vocab_review": [
-        "Happy",
-        "Sad"
+        "Fine",
+        "How are you?"
       ],
       "story": {
-        "en": "Are you tired from all the learning? I am ready!",
-        "es": "¿Estás cansado de tanto aprender? ¡Yo estoy listo!"
+        "en": "Thank you for climbing with me!",
+        "es": "¡Gracias por subir conmigo!"
       },
       "flow": [
         "story_moment",
@@ -336,528 +201,373 @@
     },
     {
       "id": "m1l8",
-      "title": "1.8: Tú eres...",
-      "desc": "El pronombre \"You\".",
-      "icon": "👉",
-      "steps": [
-        {
-          "type": "listen_click",
-          "prompt": "p_listen",
-          "cards": [
-            {
-              "word": "You are",
-              "translation": "Tú eres",
-              "emoji": "👉"
-            },
-            {
-              "word": "You",
-              "translation": "Tú",
-              "emoji": "👤"
-            }
-          ]
-        },
-        {
-          "type": "echo_chamber",
-          "prompt": "p_echo",
-          "word": "You are",
-          "successMsg": "s_pron",
-          "aliases": [
-            "ur",
-            "your",
-            "you're",
-            "ure",
-            "you r"
-          ]
-        },
-        {
-          "type": "echo_chamber",
-          "prompt": "p_echo",
-          "word": "You",
-          "successMsg": "s_pron",
-          "aliases": [
-            "u",
-            "jew",
-            "yoo",
-            "hue",
-            "ew",
-            "youth"
-          ]
-        },
-        {
-          "type": "echo_chamber",
-          "prompt": "p_think",
-          "word": "You are",
-          "displayWord": "Tú eres",
-          "successMsg": "s_trans",
-          "aliases": [
-            "ur",
-            "your",
-            "you're",
-            "ure",
-            "you r"
-          ]
-        },
-        {
-          "type": "echo_chamber",
-          "prompt": "p_think",
-          "word": "You",
-          "displayWord": "Tú",
-          "successMsg": "s_trans",
-          "aliases": [
-            "u",
-            "jew",
-            "yoo",
-            "hue",
-            "ew",
-            "youth"
-          ]
-        },
-        {
-          "type": "matching",
-          "prompt": "🧩 ¡Reto de Velocidad!",
-          "timer": true,
-          "pairs": {
-            "You": "Tú",
-            "You are": "Tú eres",
-            "I": "Yo",
-            "I am": "Yo soy"
-          }
-        }
-      ]
-    },
-    {
-      "id": "m1l9",
-      "title": "1.9: Mi nombre es...",
-      "desc": "Presentándote.",
-      "icon": "🏷️",
-      "steps": [
-        {
-          "type": "listen_click",
-          "prompt": "p_listen",
-          "cards": [
-            {
-              "word": "My name is",
-              "translation": "Mi nombre es",
-              "emoji": "🏷️"
-            },
-            {
-              "word": "Name",
-              "translation": "Nombre",
-              "emoji": "💭"
-            }
-          ]
-        },
-        {
-          "type": "echo_chamber",
-          "prompt": "p_echo",
-          "word": "My name is",
-          "successMsg": "s_pron"
-        },
-        {
-          "type": "echo_chamber",
-          "prompt": "p_echo",
-          "word": "Name",
-          "successMsg": "s_pron"
-        },
-        {
-          "type": "echo_chamber",
-          "prompt": "p_think",
-          "word": "My name is",
-          "displayWord": "Mi nombre es",
-          "successMsg": "s_trans"
-        },
-        {
-          "type": "echo_chamber",
-          "prompt": "p_think",
-          "word": "Name",
-          "displayWord": "Nombre",
-          "successMsg": "s_trans"
-        },
-        {
-          "type": "matching",
-          "prompt": "🧩 ¡Reto de Velocidad!",
-          "timer": true,
-          "pairs": {
-            "Name": "Nombre",
-            "My name is": "Mi nombre es",
-            "Hello": "Hola",
-            "Good morning": "Buenos días"
-          }
-        }
-      ]
-    },
-    {
-      "id": "m1l10",
-      "title": "1.10: Segundo Reto",
-      "desc": "¿Quién eres tú?",
-      "icon": "🧗",
-      "vocab_new": [
-        "You are happy",
-        "You are sad",
-        "I am ready",
-        "Happy"
-      ],
-      "vocab_review": [
-        "Sad",
-        "Ready",
-        "Tired"
-      ],
-      "story": {
-        "en": "Let us practice some phrases!",
-        "es": "¡Vamos a practicar frases!"
-      },
-      "flow": [
-        "story_moment",
-        "listen_click",
-        "echo_chamber",
-        "picture_it",
-        "echo_chamber_translation",
-        "speed_speak",
-        "memory_flip",
-        "matching",
-        "boss_battle"
-      ]
-    },
-    {
-      "id": "m1l11",
-      "title": "1.11: Rompecabezas I",
-      "desc": "Ordena palabras.",
-      "icon": "🧩",
-      "vocab_new": [
-        "Goodbye and good night",
-        "Student",
-        "Name",
-        "My"
-      ],
-      "vocab_review": [
-        "Happy"
-      ],
-      "story": {
-        "en": "Let us practice some phrases!",
-        "es": "¡Vamos a practicar frases!"
-      },
-      "flow": [
-        "story_moment",
-        "listen_click",
-        "echo_chamber",
-        "picture_it",
-        "echo_chamber_translation",
-        "speed_speak",
-        "memory_flip",
-        "matching",
-        "boss_battle"
-      ]
-    },
-    {
-      "id": "m1l12",
-      "title": "1.12: Rompecabezas II",
-      "desc": "Armando saludos.",
-      "icon": "🧩",
-      "vocab_new": [
-        "I am Moon",
-        "Good morning happy girl",
-        "Tired",
-        "Girl"
-      ],
-      "vocab_review": [
-        "Happy",
-        "Sad",
-        "Boy",
-        "Moon",
-        "Morning"
-      ],
-      "story": {
-        "en": "Let us practice some phrases!",
-        "es": "¡Vamos a practicar frases!"
-      },
-      "flow": [
-        "story_moment",
-        "listen_click",
-        "echo_chamber",
-        "picture_it",
-        "echo_chamber_translation",
-        "speed_speak",
-        "memory_flip",
-        "matching",
-        "boss_battle"
-      ]
-    },
-    {
-      "id": "m1l13",
-      "title": "1.13: Traducción I",
-      "desc": "Piensa en inglés.",
-      "icon": "⚡",
-      "vocab_new": [
-        "You are my student",
-        "I am ready",
-        "My",
-        "Student"
-      ],
-      "vocab_review": [
-        "Happy",
-        "Sad"
-      ],
-      "story": {
-        "en": "Let us practice some phrases!",
-        "es": "¡Vamos a practicar frases!"
-      },
-      "flow": [
-        "story_moment",
-        "listen_click",
-        "echo_chamber",
-        "picture_it",
-        "echo_chamber_translation",
-        "speed_speak",
-        "memory_flip",
-        "matching",
-        "boss_battle"
-      ]
-    },
-    {
-      "id": "m1l14",
-      "title": "1.14: Traducción II",
-      "desc": "Dominio mental.",
-      "icon": "⚡",
-      "vocab_new": [
-        "You are a boy",
-        "I am a student",
-        "I am happy",
-        "You are sad"
-      ],
-      "vocab_review": [
-        "Student",
-        "I",
-        "You"
-      ],
-      "story": {
-        "en": "Let us practice some phrases!",
-        "es": "¡Vamos a practicar frases!"
-      },
-      "flow": [
-        "story_moment",
-        "listen_click",
-        "echo_chamber",
-        "picture_it",
-        "echo_chamber_translation",
-        "speed_speak",
-        "memory_flip",
-        "matching",
-        "boss_battle"
-      ]
-    },
-    {
-      "id": "m1l15",
-      "title": "1.15: El Gran Ensamblaje",
-      "desc": "Armado de frases largas.",
-      "icon": "🏗️",
-      "vocab_new": [
-        "Goodbye sad girl",
-        "Morning",
-        "Ready",
-        "Sad"
-      ],
-      "vocab_review": [
-        "Good"
-      ],
-      "story": {
-        "en": "Let us practice some phrases!",
-        "es": "¡Vamos a practicar frases!"
-      },
-      "flow": [
-        "story_moment",
-        "listen_click",
-        "echo_chamber",
-        "picture_it",
-        "echo_chamber_translation",
-        "speed_speak",
-        "memory_flip",
-        "matching",
-        "boss_battle"
-      ]
-    },
-    {
-      "id": "m1l16",
-      "title": "1.16: Eco Continuo 1",
-      "desc": "Fluidez en saludos.",
-      "icon": "🗣️",
+      "title": "1.8: Feliz y Triste",
+      "desc": "Cómo te sientes.",
+      "icon": "😊",
       "vocab_new": [
         "Happy",
-        "Tired",
-        "Ready",
         "Sad"
       ],
       "vocab_review": [
         "I am",
-        "You are",
-        "My name is"
+        "Thank you"
       ],
       "story": {
-        "en": "Let us practice some phrases!",
-        "es": "¡Vamos a practicar frases!"
+        "en": "How do you feel? I am happy. Sometimes I am sad.",
+        "es": "¿Cómo te sientes? Estoy feliz. A veces estoy triste."
       },
       "flow": [
         "story_moment",
         "listen_click",
         "echo_chamber",
         "picture_it",
+        "interstitial_moon",
         "echo_chamber_translation",
         "speed_speak",
         "memory_flip",
-        "matching",
-        "boss_battle"
+        "matching"
       ]
     },
     {
-      "id": "m1l17",
-      "title": "1.17: Eco Continuo 2",
-      "desc": "Fluidez en emociones.",
-      "icon": "🗣️",
+      "id": "m1l9",
+      "title": "1.9: Cansado y Listo",
+      "desc": "Más emociones.",
+      "icon": "🔋",
       "vocab_new": [
-        "Happy boy",
-        "Sad girl",
-        "Tired student",
-        "Ready Moon"
+        "Tired",
+        "Ready"
       ],
       "vocab_review": [
         "Happy",
-        "Sad",
+        "Sad"
+      ],
+      "story": {
+        "en": "We climb all day. Are you tired? I am ready!",
+        "es": "Subimos todo el día. ¿Estás cansado? ¡Yo estoy listo!"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m1l10",
+      "title": "1.10: Frases de Campamento",
+      "desc": "Frases para hablar de cómo te sientes.",
+      "icon": "🏕️",
+      "vocab_new": [
+        "I am happy",
+        "I am tired"
+      ],
+      "vocab_review": [
+        "Fine",
+        "How are you?",
+        "Tired",
+        "Happy"
+      ],
+      "story": {
+        "en": "Let's practice phrases you can use at camp.",
+        "es": "Vamos a practicar frases que puedes usar en el campamento."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m1l11",
+      "title": "1.11: Niño o Niña",
+      "desc": "Hablar de tu identidad.",
+      "icon": "👦",
+      "vocab_new": [
+        "Boy",
+        "Girl"
+      ],
+      "vocab_review": [
+        "I am",
+        "Happy"
+      ],
+      "story": {
+        "en": "Are you a boy or a girl? I am a boy. I am a girl.",
+        "es": "¿Eres niño o niña? Yo soy niño. Yo soy niña."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m1l12",
+      "title": "1.12: Soy Estudiante",
+      "desc": "Presentarte como estudiante.",
+      "icon": "🎒",
+      "vocab_new": [
+        "Student",
+        "I am a student"
+      ],
+      "vocab_review": [
         "Boy",
         "Girl"
       ],
       "story": {
-        "en": "Let us practice some phrases!",
-        "es": "¡Vamos a practicar frases!"
+        "en": "We are all students at Moonsforest!",
+        "es": "¡Todos somos estudiantes en Moonsforest!"
       },
       "flow": [
         "story_moment",
         "listen_click",
         "echo_chamber",
         "picture_it",
+        "interstitial_moon",
         "echo_chamber_translation",
         "speed_speak",
         "memory_flip",
-        "matching",
-        "boss_battle"
+        "matching"
+      ]
+    },
+    {
+      "id": "m1l13",
+      "title": "1.13: ¿De dónde eres?",
+      "desc": "Decir de dónde eres.",
+      "icon": "🌎",
+      "vocab_new": [
+        "Where are you from?",
+        "I am from",
+        "Mexico"
+      ],
+      "vocab_review": [
+        "Student",
+        "My name is"
+      ],
+      "story": {
+        "en": "Where are you from? I am from Mexico!",
+        "es": "¿De dónde eres? ¡Soy de México!"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m1l14",
+      "title": "1.14: Sí y No",
+      "desc": "Responder con sí o no.",
+      "icon": "✅",
+      "vocab_new": [
+        "Yes",
+        "No",
+        "I am not"
+      ],
+      "vocab_review": [
+        "Happy",
+        "Tired"
+      ],
+      "story": {
+        "en": "Are you happy? Yes, I am! Are you tired? No, I am not.",
+        "es": "¿Estás feliz? ¡Sí, estoy feliz! ¿Estás cansado? No, no estoy cansado."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m1l15",
+      "title": "1.15: Buenos días, maestra",
+      "desc": "Saludar a un maestro.",
+      "icon": "👩‍🏫",
+      "vocab_new": [
+        "Teacher"
+      ],
+      "vocab_review": [
+        "Good morning",
+        "Hello",
+        "Nice to meet you"
+      ],
+      "story": {
+        "en": "Good morning, teacher! Nice to meet you.",
+        "es": "¡Buenos días, maestra! Mucho gusto."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m1l16",
+      "title": "1.16: Repaso de Saludos",
+      "desc": "Repasa los saludos.",
+      "icon": "🗣️",
+      "vocab_new": [
+        "Hi"
+      ],
+      "vocab_review": [
+        "Hello",
+        "Goodbye",
+        "Good morning",
+        "Good night",
+        "Nice to meet you"
+      ],
+      "story": {
+        "en": "Hi! Good morning! Nice to meet you.",
+        "es": "¡Hola! ¡Buenos días! Mucho gusto."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m1l17",
+      "title": "1.17: Repaso de Emociones",
+      "desc": "Repasa cómo te sientes.",
+      "icon": "🎭",
+      "vocab_new": [
+        "I feel good"
+      ],
+      "vocab_review": [
+        "Happy",
+        "Sad",
+        "Tired",
+        "Ready",
+        "Fine"
+      ],
+      "story": {
+        "en": "I feel good today! How do you feel?",
+        "es": "¡Me siento bien hoy! ¿Cómo te sientes?"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
       ]
     },
     {
       "id": "m1l18",
-      "title": "1.18: Eco Continuo 3",
-      "desc": "Fluidez personal.",
-      "icon": "🗣️",
-      "steps": [
-        {
-          "type": "echo_chamber",
-          "prompt": "p_speak_fast",
-          "word": "I am happy",
-          "displayWord": "Yo estoy feliz",
-          "successMsg": "s_great"
-        },
-        {
-          "type": "echo_chamber",
-          "prompt": "p_speak_fast",
-          "word": "You are sad",
-          "displayWord": "Tú estás triste",
-          "successMsg": "s_great"
-        },
-        {
-          "type": "echo_chamber",
-          "prompt": "p_speak_fast",
-          "word": "I am ready and tired",
-          "displayWord": "Yo estoy listo y cansado",
-          "successMsg": "s_great"
-        },
-        {
-          "type": "echo_chamber",
-          "prompt": "p_speak_fast",
-          "word": "Hello I am a good boy",
-          "displayWord": "Hola yo soy un buen niño",
-          "successMsg": "s_great"
-        },
-        {
-          "type": "matching",
-          "prompt": "🧩 Reto Personal",
-          "timer": true,
-          "pairs": {
-            "Hello": "Hola",
-            "Name": "Nombre",
-            "Boy": "Niño",
-            "Student": "Estudiante"
-          }
-        }
+      "title": "1.18: Conversación de Campamento",
+      "desc": "Una conversación completa.",
+      "icon": "💬",
+      "vocab_new": [
+        "Let's go"
+      ],
+      "vocab_review": [
+        "Hello",
+        "My name is",
+        "Nice to meet you",
+        "How are you?",
+        "Fine"
+      ],
+      "story": {
+        "en": "Hello, my name is Ana. Nice to meet you! How are you? Let's go!",
+        "es": "Hola, mi nombre es Ana. ¡Mucho gusto! ¿Cómo estás? ¡Vamos!"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
       ]
     },
     {
       "id": "m1l19",
       "title": "1.19: Ensayo General",
-      "desc": "Preparación para el Jefe.",
+      "desc": "Practica antes del guardián.",
       "icon": "🎭",
-      "steps": [
-        {
-          "type": "echo_chamber",
-          "prompt": "p_speak_fast",
-          "word": "Hello my name is Moon",
-          "displayWord": "Hola mi nombre es Moon",
-          "successMsg": "¡Perfecto!"
-        },
-        {
-          "type": "echo_chamber",
-          "prompt": "p_speak_fast",
-          "word": "I am a happy boy",
-          "displayWord": "Yo soy un niño feliz",
-          "successMsg": "¡Perfecto!"
-        },
-        {
-          "type": "echo_chamber",
-          "prompt": "p_speak_fast",
-          "word": "You are a ready student",
-          "displayWord": "Tú eres un estudiante listo",
-          "successMsg": "¡Perfecto!"
-        },
-        {
-          "type": "echo_chamber",
-          "prompt": "p_speak_fast",
-          "word": "Goodbye good night",
-          "displayWord": "Adiós buenas noches",
-          "successMsg": "¡Perfecto!"
-        },
-        {
-          "type": "matching",
-          "prompt": "🧩 Reto Final de Ensayo",
-          "timer": true,
-          "pairs": {
-            "Hello": "Hola",
-            "Goodbye": "Adiós",
-            "Morning": "Mañana",
-            "Night": "Noche"
-          }
-        }
+      "vocab_new": [],
+      "vocab_review": [
+        "I am from",
+        "Student",
+        "Thank you",
+        "Goodbye",
+        "I am happy"
+      ],
+      "story": {
+        "en": "Practice the whole conversation before the guardian!",
+        "es": "¡Practica toda la conversación antes del guardián!"
+      },
+      "flow": [
+        "story_moment",
+        "echo_chamber",
+        "speed_speak",
+        "matching"
       ]
     },
     {
       "id": "m1l20",
-      "title": "1.20: La Fogata",
-      "desc": "El Jefe del Campamento.",
+      "title": "1.20: El Guardián del Campamento",
+      "desc": "El jefe de la estación.",
       "icon": "🔥",
       "vocab_new": [
-        "I am ready",
-        "Hello Moon",
-        "My name is Moon",
-        "I am happy",
-        "Goodbye good night",
         "Hello",
-        "Goodbye",
-        "I",
-        "You",
-        "Boy",
-        "Girl",
-        "Happy",
-        "Sad"
+        "My name is",
+        "Nice to meet you",
+        "How are you?",
+        "Thank you"
       ],
       "vocab_review": [],
       "story": {
-        "en": "It's time to test your skills at the campfire! Get ready to face the Boss.",
-        "es": "¡Es hora de probar tus habilidades en la fogata! Prepárate para enfrentar al Jefe."
+        "en": "The camp guardian is ready. Show Moon what you have learned!",
+        "es": "El guardián del campamento está listo. ¡Muéstrale a Moon lo que aprendiste!"
       },
       "flow": [
         "story_moment",
@@ -870,20 +580,60 @@
       "id": "m1_eval_1",
       "title": "Conversación en el Campamento",
       "preview": {
-        "en": "You are at the camp. Moon welcomes you. Greet each other and talk about how you feel.",
-        "es": "Estás en el campamento. Moon te da la bienvenida. Salúdense y hablen sobre cómo se sienten."
+        "en": "You are at the base camp. Moon welcomes you. Greet each other, say your name, and tell how you feel.",
+        "es": "Estás en el campamento base. Moon te da la bienvenida. Salúdense, digan su nombre y cuenten cómo se sienten."
       },
       "lines": [
-        { "role": "moon", "en": "Hello! Welcome to Moonsforest!", "es": "¡Hola! ¡Bienvenido a Moonsforest!" },
-        { "role": "student", "en": "Hello Moon! I am happy to be here.", "es": "¡Hola Moon! Estoy feliz de estar aquí." },
-        { "role": "moon", "en": "What is your name?", "es": "¿Cuál es tu nombre?" },
-        { "role": "student", "en": "My name is [your name]. I am a student.", "es": "Mi nombre es [tu nombre]. Soy un estudiante." },
-        { "role": "moon", "en": "How are you today?", "es": "¿Cómo estás hoy?" },
-        { "role": "student", "en": "I am happy and ready!", "es": "¡Estoy feliz y listo!" },
-        { "role": "moon", "en": "Are you a boy or a girl?", "es": "¿Eres niño o niña?" },
-        { "role": "student", "en": "I am a [boy/girl]. I am ready to learn.", "es": "Soy [niño/niña]. Estoy listo para aprender." },
-        { "role": "moon", "en": "Goodbye, see you next time!", "es": "¡Adiós, nos vemos la próxima vez!" },
-        { "role": "student", "en": "Goodbye Moon! Thank you! I am happy.", "es": "¡Adiós Moon! ¡Gracias! Estoy feliz." }
+        {
+          "role": "moon",
+          "en": "Hello! Welcome to Moonsforest!",
+          "es": "¡Hola! ¡Bienvenido a Moonsforest!"
+        },
+        {
+          "role": "student",
+          "en": "Hello Moon! Nice to meet you.",
+          "es": "¡Hola Moon! Mucho gusto."
+        },
+        {
+          "role": "moon",
+          "en": "What is your name?",
+          "es": "¿Cuál es tu nombre?"
+        },
+        {
+          "role": "student",
+          "en": "My name is [your name].",
+          "es": "Mi nombre es [tu nombre]."
+        },
+        {
+          "role": "moon",
+          "en": "Where are you from?",
+          "es": "¿De dónde eres?"
+        },
+        {
+          "role": "student",
+          "en": "I am from [your city].",
+          "es": "Soy de [tu ciudad]."
+        },
+        {
+          "role": "moon",
+          "en": "How are you today?",
+          "es": "¿Cómo estás hoy?"
+        },
+        {
+          "role": "student",
+          "en": "I am fine, thank you! I am ready.",
+          "es": "Estoy bien, gracias. Estoy listo."
+        },
+        {
+          "role": "moon",
+          "en": "Goodbye, see you on the trail!",
+          "es": "¡Adiós, nos vemos en el sendero!"
+        },
+        {
+          "role": "student",
+          "en": "Goodbye Moon. Thank you!",
+          "es": "¡Adiós Moon! ¡Gracias!"
+        }
       ]
     }
   ]

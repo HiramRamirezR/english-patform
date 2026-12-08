@@ -1,0 +1,635 @@
+{
+  "id": "m11",
+  "title": "Módulo 11: El Valle de las Abejas",
+  "description": "Cuenta del uno al diez y habla de cuántas cosas tienes.",
+  "lessons": [
+    {
+      "id": "m11l1",
+      "title": "11.1: Uno, dos, tres",
+      "desc": "Cuenta del uno al tres.",
+      "icon": "1️⃣",
+      "vocab_new": [
+        "One",
+        "Two",
+        "Three"
+      ],
+      "vocab_review": [],
+      "story": {
+        "en": "One, two, three! Let's count together.",
+        "es": "¡Uno, dos, tres! Contemos juntos."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m11l2",
+      "title": "11.2: Cuatro y cinco",
+      "desc": "Cuenta hasta cinco.",
+      "icon": "4️⃣",
+      "vocab_new": [
+        "Four",
+        "Five"
+      ],
+      "vocab_review": [
+        "One",
+        "Two",
+        "Three"
+      ],
+      "story": {
+        "en": "Four bees and five flowers. Count with me!",
+        "es": "Cuatro abejas y cinco flores. ¡Cuenta conmigo!"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m11l3",
+      "title": "11.3: ¿Cuántos?",
+      "desc": "Pregunta cuántas cosas hay.",
+      "icon": "❓",
+      "vocab_new": [
+        "How many?",
+        "Many"
+      ],
+      "vocab_review": [
+        "Four",
+        "Five"
+      ],
+      "story": {
+        "en": "How many bees can you see? Many! Let's count them.",
+        "es": "¿Cuántas abejas ves? ¡Muchas! Vamos a contarlas."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m11l4",
+      "title": "11.4: Tengo dos hermanos",
+      "desc": "Habla de tus hermanos.",
+      "icon": "👦",
+      "vocab_new": [
+        "I have",
+        "Brothers"
+      ],
+      "vocab_review": [
+        "One",
+        "Two"
+      ],
+      "story": {
+        "en": "I have two brothers. I have one sister!",
+        "es": "Tengo dos hermanos. ¡Tengo una hermana!"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m11l5",
+      "title": "11.5: Hay tres abejas",
+      "desc": "Describe lo que hay.",
+      "icon": "🐝",
+      "vocab_new": [
+        "There are",
+        "Bee"
+      ],
+      "vocab_review": [
+        "Three",
+        "Two"
+      ],
+      "story": {
+        "en": "There are three bees here. Hello, little bee!",
+        "es": "Hay tres abejas aquí. ¡Hola, abejita!"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m11l6",
+      "title": "11.6: Abejas y miel",
+      "desc": "Habla de muchas abejas.",
+      "icon": "🍯",
+      "vocab_new": [
+        "Bees",
+        "Honey"
+      ],
+      "vocab_review": [
+        "Bee",
+        "Many"
+      ],
+      "story": {
+        "en": "Look at the bees! They make honey.",
+        "es": "¡Mira las abejas! Hacen miel."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m11l7",
+      "title": "11.7: Seis, siete, ocho",
+      "desc": "Cuenta del seis al ocho.",
+      "icon": "6️⃣",
+      "vocab_new": [
+        "Six",
+        "Seven",
+        "Eight"
+      ],
+      "vocab_review": [
+        "One",
+        "Four"
+      ],
+      "story": {
+        "en": "Six bees, seven flowers, eight apples. Count with me!",
+        "es": "Seis abejas, siete flores, ocho manzanas. ¡Cuenta conmigo!"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m11l8",
+      "title": "11.8: Nueve, diez",
+      "desc": "Cuenta hasta diez.",
+      "icon": "🔟",
+      "vocab_new": [
+        "Nine",
+        "Ten"
+      ],
+      "vocab_review": [
+        "Six",
+        "Seven",
+        "Eight"
+      ],
+      "story": {
+        "en": "Nine, ten! We are almost at the top!",
+        "es": "¡Nueve, diez! ¡Casi llegamos a la cima!"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m11l9",
+      "title": "11.9: Mi familia",
+      "desc": "Habla de tus amigos y tu familia.",
+      "icon": "👨‍👩‍👧‍👦",
+      "vocab_new": [
+        "Friends",
+        "Family"
+      ],
+      "vocab_review": [
+        "Brothers",
+        "Many"
+      ],
+      "story": {
+        "en": "I have many friends. My family is big!",
+        "es": "Tengo muchos amigos. ¡Mi familia es grande!"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m11l10",
+      "title": "11.10: ¿Tienes hermanos?",
+      "desc": "Pregunta si alguien tiene algo.",
+      "icon": "🙋",
+      "vocab_new": [
+        "Do you have",
+        "Any"
+      ],
+      "vocab_review": [
+        "How many?",
+        "Brothers",
+        "I have"
+      ],
+      "story": {
+        "en": "Do you have any brothers? I have two!",
+        "es": "¿Tienes hermanos? ¡Yo tengo dos!"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m11l11",
+      "title": "11.11: Cero",
+      "desc": "Di que no tienes nada.",
+      "icon": "0️⃣",
+      "vocab_new": [
+        "I don't have",
+        "Zero"
+      ],
+      "vocab_review": [
+        "Do you have",
+        "How many?"
+      ],
+      "story": {
+        "en": "How many apples do you have? I don't have any. Zero!",
+        "es": "¿Cuántas manzanas tienes? No tengo ninguna. ¡Cero!"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m11l12",
+      "title": "11.12: Muchos y algunos",
+      "desc": "Habla de cantidades grandes y pequeñas.",
+      "icon": "🌟",
+      "vocab_new": [
+        "A lot of",
+        "Some"
+      ],
+      "vocab_review": [
+        "Many",
+        "Bees"
+      ],
+      "story": {
+        "en": "There are a lot of flowers! I see some bees.",
+        "es": "¡Hay muchísimas flores! Veo algunas abejas."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m11l13",
+      "title": "11.13: Huevos y manzanas",
+      "desc": "Cuenta cosas de la cocina.",
+      "icon": "🥚",
+      "vocab_new": [
+        "Eggs",
+        "Apples"
+      ],
+      "vocab_review": [
+        "Three",
+        "Two",
+        "How many?"
+      ],
+      "story": {
+        "en": "We have two apples and three eggs. How many eggs?",
+        "es": "Tenemos dos manzanas y tres huevos. ¿Cuántos huevos?"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m11l14",
+      "title": "11.14: Una flor",
+      "desc": "Compara una y muchas.",
+      "icon": "🌸",
+      "vocab_new": [
+        "Flower",
+        "Flowers"
+      ],
+      "vocab_review": [
+        "Many",
+        "One"
+      ],
+      "story": {
+        "en": "One flower is pretty. Many flowers are even prettier!",
+        "es": "Una flor es bonita. ¡Muchas flores son aún más bonitas!"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m11l15",
+      "title": "11.15: Dos amigos",
+      "desc": "Presenta a tus amigos.",
+      "icon": "🤝",
+      "vocab_new": [
+        "Friend",
+        "Two friends"
+      ],
+      "vocab_review": [
+        "Friends",
+        "I have",
+        "Two"
+      ],
+      "story": {
+        "en": "Hi, friend! I have two friends here.",
+        "es": "¡Hola, amigo! Aquí tengo dos amigos."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m11l16",
+      "title": "11.16: Repaso de números",
+      "desc": "Repasa los números.",
+      "icon": "🔁",
+      "vocab_new": [],
+      "vocab_review": [
+        "One",
+        "Two",
+        "Three",
+        "Four",
+        "Five",
+        "Six"
+      ],
+      "story": {
+        "en": "Let's count! One, two, three, four, five, six!",
+        "es": "¡Contemos! ¡Uno, dos, tres, cuatro, cinco, seis!"
+      },
+      "flow": [
+        "story_moment",
+        "echo_chamber",
+        "picture_it",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m11l17",
+      "title": "11.17: El panal",
+      "desc": "Describe un panal lleno.",
+      "icon": "🏠",
+      "vocab_new": [
+        "Hive",
+        "Full"
+      ],
+      "vocab_review": [
+        "Bees",
+        "Many",
+        "There are"
+      ],
+      "story": {
+        "en": "The hive is full of bees! There are a lot of bees.",
+        "es": "¡El panal está lleno de abejas! Hay muchísimas abejas."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m11l18",
+      "title": "11.18: Cuenta a tus amigos",
+      "desc": "Cuenta a cada persona.",
+      "icon": "🔢",
+      "vocab_new": [
+        "Count",
+        "Each"
+      ],
+      "vocab_review": [
+        "Friend",
+        "Hat",
+        "How many?"
+      ],
+      "story": {
+        "en": "Count your friends. Each friend has a hat!",
+        "es": "Cuenta a tus amigos. ¡Cada amigo tiene un sombrero!"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m11l19",
+      "title": "11.19: Ensayo de cuentas",
+      "desc": "Practica los números.",
+      "icon": "🎭",
+      "vocab_new": [],
+      "vocab_review": [
+        "How many?",
+        "Two",
+        "Three",
+        "There are",
+        "I have",
+        "Friends"
+      ],
+      "story": {
+        "en": "Practice before the guardian! How many bees are there? There are three bees! I have two brothers.",
+        "es": "¡Practica antes del guardián! ¿Cuántas abejas hay? ¡Hay tres abejas! Tengo dos hermanos."
+      },
+      "flow": [
+        "story_moment",
+        "echo_chamber",
+        "picture_it",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m11l20",
+      "title": "11.20: La Reina de las Abejas",
+      "desc": "El jefe de la estación.",
+      "icon": "👑",
+      "vocab_new": [
+        "How many?",
+        "There are",
+        "Many",
+        "Three"
+      ],
+      "vocab_review": [],
+      "story": {
+        "en": "The bee queen is ready. Show Moon how well you can count!",
+        "es": "¡La reina de las abejas está lista! ¡Muéstrale a Moon qué bien sabes contar!"
+      },
+      "flow": [
+        "story_moment",
+        "boss_battle"
+      ]
+    }
+  ],
+  "evaluations": [
+    {
+      "id": "m11_eval_1",
+      "title": "Charla en el valle",
+      "preview": {
+        "en": "You are in the bee valley. Moon asks you to count and talk about your family.",
+        "es": "Estás en el valle de las abejas. Moon te pide contar y hablar de tu familia."
+      },
+      "lines": [
+        {
+          "role": "moon",
+          "en": "Hello! How many bees can you see?",
+          "es": "¡Hola! ¿Cuántas abejas ves?"
+        },
+        {
+          "role": "student",
+          "en": "There are three bees! One, two, three.",
+          "es": "¡Hay tres abejas! Uno, dos, tres."
+        },
+        {
+          "role": "moon",
+          "en": "Great! Do you have any brothers or sisters?",
+          "es": "¡Excelente! ¿Tienes hermanos o hermanas?"
+        },
+        {
+          "role": "student",
+          "en": "I have two brothers. I have one sister.",
+          "es": "Tengo dos hermanos. Tengo una hermana."
+        },
+        {
+          "role": "moon",
+          "en": "Wow! How many friends do you have?",
+          "es": "¡Wow! ¿Cuántos amigos tienes?"
+        },
+        {
+          "role": "student",
+          "en": "I have many friends! My family is big.",
+          "es": "¡Tengo muchos amigos! Mi familia es grande."
+        },
+        {
+          "role": "moon",
+          "en": "I don't have any brothers. Zero!",
+          "es": "No tengo hermanos. ¡Cero!"
+        },
+        {
+          "role": "student",
+          "en": "Oh no! Let's count again: one, two, three!",
+          "es": "¡Oh no! ¡Contemos otra vez: uno, dos, tres!"
+        }
+      ]
+    }
+  ]
+}

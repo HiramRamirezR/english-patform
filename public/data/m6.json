@@ -1,236 +1,626 @@
 {
   "id": "m6",
-  "title": "Módulo 6: La Mochila del Explorador",
-  "description": "Aprende a decir qué tienes y qué no tienes en tu mochila.",
+  "title": "Módulo 6: El Bosque Denso",
+  "description": "Di lo que te gusta y lo que no, y pregunta a los demás.",
   "lessons": [
     {
       "id": "m6l1",
-      "title": "6.1: I Have a Backpack",
-      "desc": "Cómo decir qué tienes en tu mochila.",
-      "icon": "🎒",
-      "vocab_new": ["Backpack", "Map"],
+      "title": "6.1: Me gusta",
+      "desc": "Decir lo que te gusta.",
+      "icon": "❤️",
+      "vocab_new": [
+        "I like",
+        "Apple"
+      ],
       "vocab_review": [],
-      "story": { "en": "We are going on an adventure! What do you have in your backpack?", "es": "¡Vamos de aventura! ¿Qué tienes en tu mochila?" },
-      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+      "story": {
+        "en": "Welcome to the Dense Forest! I like apples. They are sweet.",
+        "es": "¡Bienvenido al Bosque Denso! Me gustan las manzanas. Son dulces."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m6l2",
-      "title": "6.2: Compass and Tent",
-      "desc": "Más objetos de explorador.",
-      "icon": "🧭",
-      "vocab_new": ["Compass", "Tent"],
-      "vocab_review": ["Backpack", "Map"],
-      "story": { "en": "A compass helps you find direction. A tent is your home outside!", "es": "¡Una brújula te ayuda a encontrar el camino. ¡Una carpa es tu hogar afuera!" },
-      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+      "title": "6.2: No me gusta",
+      "desc": "Decir lo que no te gusta.",
+      "icon": "👎",
+      "vocab_new": [
+        "I don't like",
+        "Banana"
+      ],
+      "vocab_review": [
+        "I like",
+        "Apple"
+      ],
+      "story": {
+        "en": "I like apples. I don't like bananas.",
+        "es": "Me gustan las manzanas. No me gustan los plátanos."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m6l3",
-      "title": "6.3: Flashlight and Rope",
-      "desc": "Herramientas para la aventura.",
-      "icon": "🔦",
-      "vocab_new": ["Flashlight", "Rope"],
-      "vocab_review": ["Compass", "Tent"],
-      "story": { "en": "It is dark! You need a flashlight. And a rope is very useful!", "es": "¡Está oscuro! Necesitas una linterna. ¡Y una cuerda es muy útil!" },
-      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+      "title": "6.3: ¿Te gusta?",
+      "desc": "Preguntar si a alguien le gusta algo.",
+      "icon": "❓",
+      "vocab_new": [
+        "Do you like",
+        "Yes, I do"
+      ],
+      "vocab_review": [
+        "I like",
+        "Banana"
+      ],
+      "story": {
+        "en": "Do you like bread? Yes, I do! I like bread.",
+        "es": "¿Te gusta el pan? ¡Sí, sí! Me gusta el pan."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m6l4",
-      "title": "6.4: Knife and Hat",
-      "desc": "Más objetos para explorar.",
-      "icon": "🔪",
-      "vocab_new": ["Knife", "Hat"],
-      "vocab_review": ["Flashlight", "Rope"],
-      "story": { "en": "A knife is sharp! And a hat protects you from the sun.", "es": "¡Un cuchillo es filoso! Y un sombrero te protege del sol." },
-      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+      "title": "6.4: No, no me gusta",
+      "desc": "Responder con no.",
+      "icon": "🙅",
+      "vocab_new": [
+        "No, I don't",
+        "Water"
+      ],
+      "vocab_review": [
+        "Do you like",
+        "Yes, I do"
+      ],
+      "story": {
+        "en": "Do you like cold water? No, I don't. I like hot tea!",
+        "es": "¿Te gusta el agua fría? No, no me gusta. ¡Me gusta el té caliente!"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m6l5",
-      "title": "6.5: Mini-Reto del Explorador",
-      "desc": "¿Qué tienes en tu mochila?",
-      "icon": "⭐",
-      "vocab_new": [],
-      "vocab_review": ["Backpack", "Map", "Compass", "Tent", "Flashlight", "Rope", "Knife", "Hat", "I have"],
-      "story": { "en": "Time for your first explorer challenge!", "es": "¡Hora de tu primer reto de explorador!" },
-      "flow": ["story_moment", "speed_speak", "matching", "boss_battle"]
+      "title": "6.5: Me gusta la pizza",
+      "desc": "Hablar de tu comida favorita.",
+      "icon": "🍕",
+      "vocab_new": [
+        "Pizza",
+        "I like pizza"
+      ],
+      "vocab_review": [
+        "Do you like",
+        "I like"
+      ],
+      "story": {
+        "en": "Let's eat! I like pizza. Do you like pizza?",
+        "es": "¡Vamos a comer! Me gusta la pizza. ¿Te gusta la pizza?"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m6l6",
-      "title": "6.6: Water and Food",
-      "desc": "Lo que necesitas para vivir.",
-      "icon": "💧",
-      "vocab_new": ["Water", "Food"],
-      "vocab_review": ["Backpack", "Map"],
-      "story": { "en": "An explorer always needs water and food!", "es": "¡Un explorador siempre necesita agua y comida!" },
-      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+      "title": "6.6: Música",
+      "desc": "Hablar de la música.",
+      "icon": "🎵",
+      "vocab_new": [
+        "Music",
+        "Do you like music?"
+      ],
+      "vocab_review": [
+        "Pizza",
+        "Yes, I do"
+      ],
+      "story": {
+        "en": "Do you like music? Yes, I do! I like music a lot.",
+        "es": "¿Te gusta la música? ¡Sí, sí! Me gusta mucho la música."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m6l7",
-      "title": "6.7: I Don't Have",
-      "desc": "Cómo decir qué NO tienes.",
-      "icon": "🚫",
-      "vocab_new": ["I don't have"],
-      "vocab_review": ["I have", "Backpack", "Map", "Compass", "Tent"],
-      "story": { "en": "Oh no! You don't have everything. That's okay!", "es": "¡Oh no! No tienes todo. ¡Está bien!" },
-      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+      "title": "6.7: Cantar",
+      "desc": "Hablar de lo que te gusta hacer.",
+      "icon": "🎤",
+      "vocab_new": [
+        "Sing",
+        "Do you like singing?"
+      ],
+      "vocab_review": [
+        "Music",
+        "I like"
+      ],
+      "story": {
+        "en": "Do you like singing? I like to sing! Sing with me.",
+        "es": "¿Te gusta cantar? ¡Me gusta cantar! Canta conmigo."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m6l8",
-      "title": "6.8: Do You Have?",
-      "desc": "Pregunta a otros exploradores.",
-      "icon": "❓",
-      "vocab_new": ["Do you have"],
-      "vocab_review": ["I have", "I don't have", "Flashlight", "Rope", "Knife", "Hat"],
-      "story": { "en": "Ask your friends! Do you have a flashlight? Do you have a hat?", "es": "¡Pregunta a tus amigos! ¿Tienes una linterna? ¿Tienes un sombrero?" },
-      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+      "title": "6.8: Bailar",
+      "desc": "Hablar de bailar.",
+      "icon": "💃",
+      "vocab_new": [
+        "Dance",
+        "Dancing"
+      ],
+      "vocab_review": [
+        "Sing",
+        "Music"
+      ],
+      "story": {
+        "en": "Let's dance! Dancing is fun. Do you like dancing?",
+        "es": "¡Vamos a bailar! Bailar es divertido. ¿Te gusta bailar?"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m6l9",
-      "title": "6.9: Reviewing Items",
-      "desc": "Repasa todo lo que tienes.",
-      "icon": "🎒",
-      "vocab_new": [],
-      "vocab_review": ["Backpack", "Map", "Compass", "Tent", "Flashlight", "Rope", "Knife", "Hat", "Water", "Food", "I have", "I don't have", "Do you have"],
-      "story": { "en": "Let's review everything in your backpack!", "es": "¡Repasemos todo lo que hay en tu mochila!" },
-      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+      "title": "6.9: Helado y chocolate",
+      "desc": "Gustos dulces.",
+      "icon": "🍦",
+      "vocab_new": [
+        "Ice cream",
+        "Chocolate"
+      ],
+      "vocab_review": [
+        "I like",
+        "Do you like"
+      ],
+      "story": {
+        "en": "I like ice cream and chocolate! Do you like chocolate?",
+        "es": "¡Me gusta el helado y el chocolate! ¿Te gusta el chocolate?"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m6l10",
-      "title": "6.10: Segundo Reto",
-      "desc": "Reto completo del explorador.",
-      "icon": "⭐",
+      "title": "6.10: Repaso del Bosque",
+      "desc": "Repasa tus gustos.",
+      "icon": "🔁",
       "vocab_new": [],
-      "vocab_review": ["Backpack", "Map", "Compass", "Tent", "Flashlight", "Rope", "Knife", "Hat", "Water", "Food", "I have", "I don't have", "Do you have"],
-      "story": { "en": "The big explorer challenge! Show what you know!", "es": "¡El gran reto del explorador! ¡Demuestra lo que sabes!" },
-      "flow": ["story_moment", "speed_speak", "matching", "boss_battle"]
+      "vocab_review": [
+        "I like",
+        "I don't like",
+        "Do you like",
+        "Yes, I do",
+        "No, I don't",
+        "Pizza"
+      ],
+      "story": {
+        "en": "Let's review! Do you like pizza? Yes, I do! Do you like bananas? No, I don't.",
+        "es": "¡Repasemos! ¿Te gusta la pizza? ¡Sí, sí! ¿Te gustan los plátanos? No, no me gustan."
+      },
+      "flow": [
+        "story_moment",
+        "echo_chamber",
+        "picture_it",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m6l11",
-      "title": "6.11: Rompecabezas I",
-      "desc": "Ordena frases con objetos.",
-      "icon": "🧩",
-      "vocab_new": [],
-      "vocab_review": ["I have", "Backpack", "Map", "Compass", "Tent"],
-      "story": { "en": "Put the words in order! I have a backpack!", "es": "¡Pon las palabras en orden! ¡Tengo una mochila!" },
-      "flow": ["story_moment", "listen_click", "drag_and_drop", "echo_chamber", "fill_in_blank", "matching"]
+      "title": "6.11: Fútbol",
+      "desc": "Deportes que te gustan.",
+      "icon": "⚽",
+      "vocab_new": [
+        "Soccer",
+        "I like soccer"
+      ],
+      "vocab_review": [
+        "Dance",
+        "Music"
+      ],
+      "story": {
+        "en": "Do you like soccer? I like soccer! Let's play.",
+        "es": "¿Te gusta el fútbol? ¡Me gusta el fútbol! ¡Juguemos!"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m6l12",
-      "title": "6.12: Rompecabezas II",
-      "desc": "Más frases para ordenar.",
-      "icon": "🧩",
-      "vocab_new": [],
-      "vocab_review": ["I don't have", "Flashlight", "Rope", "Knife", "Hat"],
-      "story": { "en": "I don't have a knife. Put it together!", "es": "No tengo un cuchillo. ¡Ármalo!" },
-      "flow": ["story_moment", "listen_click", "drag_and_drop", "echo_chamber", "fill_in_blank", "matching"]
+      "title": "6.12: Pájaros",
+      "desc": "Hablar de animales que te gustan.",
+      "icon": "🐦",
+      "vocab_new": [
+        "Bird",
+        "I like birds"
+      ],
+      "vocab_review": [
+        "I like",
+        "Soccer"
+      ],
+      "story": {
+        "en": "Look at the blue bird! I like birds. Do you like birds?",
+        "es": "¡Mira el pájaro azul! Me gustan los pájaros. ¿Te gustan los pájaros?"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m6l13",
-      "title": "6.13: Traducción I",
-      "desc": "Piensa en inglés: ¿qué tienes?",
-      "icon": "💡",
-      "vocab_new": [],
-      "vocab_review": ["I have", "I don't have", "Backpack", "Map", "Compass", "Tent"],
-      "story": { "en": "Think in English! What do you have?", "es": "¡Piensa en inglés! ¿Qué tienes?" },
-      "flow": ["story_moment", "listen_click", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+      "title": "6.13: Árboles",
+      "desc": "Gustos de la naturaleza.",
+      "icon": "🌳",
+      "vocab_new": [
+        "Tree",
+        "I like trees"
+      ],
+      "vocab_review": [
+        "Bird",
+        "I like"
+      ],
+      "story": {
+        "en": "I like trees! This green tree is big. Do you like trees?",
+        "es": "¡Me gustan los árboles! Este árbol verde es grande. ¿Te gustan los árboles?"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m6l14",
-      "title": "6.14: Traducción II",
-      "desc": "Más traducciones de objetos.",
-      "icon": "💡",
-      "vocab_new": [],
-      "vocab_review": ["Do you have", "Flashlight", "Rope", "Knife", "Hat", "Water", "Food"],
-      "story": { "en": "Translate! Do you have water? Do you have food?", "es": "¡Traduce! ¿Tienes agua? ¿Tienes comida?" },
-      "flow": ["story_moment", "listen_click", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+      "title": "6.14: Osos",
+      "desc": "Preguntar por los animales.",
+      "icon": "🐻",
+      "vocab_new": [
+        "Bear",
+        "Do you like bears?"
+      ],
+      "vocab_review": [
+        "Do you like",
+        "Yes, I do"
+      ],
+      "story": {
+        "en": "Do you like bears? Yes, I do! A big bear is my favorite.",
+        "es": "¿Te gustan los osos? ¡Sí, sí! Un oso grande es mi favorito."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m6l15",
-      "title": "6.15: El Gran Ensamblaje",
-      "desc": "Une todo: objetos y frases.",
-      "icon": "🏛️",
-      "vocab_new": [],
-      "vocab_review": ["Backpack", "Map", "Compass", "Tent", "Flashlight", "Rope", "Knife", "Hat", "Water", "Food", "I have", "I don't have", "Do you have"],
-      "story": { "en": "The forest is calling! What do you have in your backpack?", "es": "¡El bosque te llama! ¿Qué tienes en tu mochila?" },
-      "flow": ["story_moment", "listen_click", "echo_chamber", "drag_and_drop", "fill_in_blank", "matching"]
+      "title": "6.15: Mi amigo",
+      "desc": "Hablar de los gustos de otra persona.",
+      "icon": "🤝",
+      "vocab_new": [
+        "Friend",
+        "My friend likes pizza"
+      ],
+      "vocab_review": [
+        "Pizza",
+        "I like"
+      ],
+      "story": {
+        "en": "My friend likes pizza. He likes it a lot!",
+        "es": "¡A mi amigo le gusta la pizza! Le gusta mucho."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m6l16",
-      "title": "6.16: Echo Continuo: I Have",
-      "desc": "Repite: I have a...",
-      "icon": "🔁",
-      "vocab_new": [],
-      "vocab_review": ["I have", "Backpack", "Map", "Compass", "Tent"],
-      "story": { "en": "Repeat after me! I have a backpack! I have a map!", "es": "¡Repite después de mí! ¡Tengo una mochila! ¡Tengo un mapa!" },
-      "flow": ["story_moment", "echo_chamber", "speed_speak", "memory_flip", "matching", "boss_battle"]
+      "title": "6.16: Jugar",
+      "desc": "Hablar de juegos.",
+      "icon": "🎮",
+      "vocab_new": [
+        "Play",
+        "Games"
+      ],
+      "vocab_review": [
+        "Soccer",
+        "Music"
+      ],
+      "story": {
+        "en": "Do you like to play games? I like to play soccer and games!",
+        "es": "¿Te gusta jugar juegos? ¡Me gusta jugar fútbol y juegos!"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m6l17",
-      "title": "6.17: Echo Continuo: I Don't Have",
-      "desc": "Repite: I don't have a...",
-      "icon": "🔁",
-      "vocab_new": [],
-      "vocab_review": ["I don't have", "Flashlight", "Rope", "Knife", "Hat"],
-      "story": { "en": "Say what you don't have! I don't have a knife!", "es": "¡Di lo que no tienes! ¡No tengo un cuchillo!" },
-      "flow": ["story_moment", "echo_chamber", "speed_speak", "memory_flip", "matching", "boss_battle"]
+      "title": "6.17: Dulce y ácido",
+      "desc": "Sabores que te gustan o no.",
+      "icon": "🍋",
+      "vocab_new": [
+        "Sweet",
+        "Lemon"
+      ],
+      "vocab_review": [
+        "Chocolate",
+        "Ice cream"
+      ],
+      "story": {
+        "en": "Chocolate is sweet! I don't like lemon. It is sour.",
+        "es": "El chocolate es dulce. No me gusta el limón. Es ácido."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m6l18",
-      "title": "6.18: Echo Continuo: Questions",
-      "desc": "Repite: Do you have a...?",
-      "icon": "🔁",
-      "vocab_new": [],
-      "vocab_review": ["Do you have", "Water", "Food", "Backpack", "Map", "Compass", "Tent"],
-      "story": { "en": "Ask questions! Do you have water? Do you have food?", "es": "¡Haz preguntas! ¿Tienes agua? ¿Tienes comida?" },
-      "flow": ["story_moment", "echo_chamber", "speed_speak", "memory_flip", "matching", "boss_battle"]
+      "title": "6.18: Vamos a comer",
+      "desc": "Conversación en el bosque.",
+      "icon": "🍽️",
+      "vocab_new": [
+        "Let's eat",
+        "Yummy"
+      ],
+      "vocab_review": [
+        "Pizza",
+        "Do you like"
+      ],
+      "story": {
+        "en": "Let's eat! Do you like pizza? Yes, I do. It is yummy!",
+        "es": "¡Vamos a comer! ¿Te gusta la pizza? Sí, sí. ¡Está deliciosa!"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m6l19",
-      "title": "6.19: Rehearsal",
-      "desc": "Ensayo general antes de la fogata.",
+      "title": "6.19: Ensayo General",
+      "desc": "Practica antes del guardián.",
       "icon": "🎭",
       "vocab_new": [],
-      "vocab_review": ["I have", "I don't have", "Do you have", "Backpack", "Map", "Compass", "Tent", "Flashlight", "Rope", "Knife", "Hat", "Water", "Food"],
-      "story": { "en": "Get ready for the campfire! Review everything!", "es": "¡Prepárate para la fogata! ¡Repasa todo!" },
-      "flow": ["story_moment", "listen_click", "echo_chamber", "memory_flip", "matching", "boss_battle"]
+      "vocab_review": [
+        "I like",
+        "I don't like",
+        "Do you like",
+        "Yes, I do",
+        "No, I don't",
+        "Music"
+      ],
+      "story": {
+        "en": "Practice your likes before the guardian! Do you like music? Yes, I do!",
+        "es": "¡Practica tus gustos antes del guardián! ¿Te gusta la música? ¡Sí, sí!"
+      },
+      "flow": [
+        "story_moment",
+        "echo_chamber",
+        "picture_it",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m6l20",
-      "title": "6.20: 🏕️ La Fogata — What Do You Have?",
-      "desc": "Roleplay: ¿qué tienes en tu mochila?",
-      "icon": "🏕️",
-      "vocab_new": [],
-      "vocab_review": ["I have", "I don't have", "Do you have", "Backpack", "Map", "Compass", "Tent", "Flashlight", "Rope", "Knife", "Hat", "Water", "Food"],
-      "story": { "en": "Welcome to the campfire! Everyone has a backpack. What do you have?", "es": "¡Bienvenido a la fogata! Todos tienen una mochila. ¿Qué tienes tú?" },
-      "flow": ["story_moment", "listen_click", "echo_chamber", "memory_flip", "matching", "boss_battle"]
+      "title": "6.20: El Guardián del Bosque",
+      "desc": "El jefe de la estación.",
+      "icon": "🌲",
+      "vocab_new": [
+        "I like",
+        "I don't like",
+        "Do you like",
+        "Yes, I do",
+        "No, I don't"
+      ],
+      "vocab_review": [],
+      "story": {
+        "en": "The forest guardian is ready. Show Moon what you like!",
+        "es": "El guardián del bosque está listo. ¡Muéstrale a Moon lo que te gusta!"
+      },
+      "flow": [
+        "story_moment",
+        "boss_battle"
+      ]
     }
   ],
   "evaluations": [
     {
       "id": "m6_eval_1",
-      "title": "Evaluación M6: What Do You Have?",
+      "title": "Conversación en el Bosque Denso",
       "preview": {
-        "en": "You and Moon are at the campfire! Talk about what you have in your backpack.",
-        "es": "¡Tú y Moon están en la fogata! Hablen sobre lo que tienen en su mochila."
+        "en": "You are in the Dense Forest. Moon asks what you like. Tell what you like and what you don't like.",
+        "es": "Estás en el Bosque Denso. Moon te pregunta qué te gusta. Di qué te gusta y qué no."
       },
       "lines": [
-        { "role": "moon", "en": "Welcome to the campfire, explorer! Let's see your backpack!", "es": "¡Bienvenido a la fogata, explorador! ¡Veamos tu mochila!" },
-        { "role": "student", "en": "(Say hello to Moon and say you are ready!)", "es": "(Saluda a Moon y di que estás listo.)" },
-        { "role": "moon", "en": "Do you have a backpack?", "es": "¿Tienes una mochila?" },
-        { "role": "student", "en": "(Say: Yes, I have a backpack!)", "es": "(Di: ¡Sí, tengo una mochila!)" },
-        { "role": "moon", "en": "Great! Do you have a map?", "es": "¡Genial! ¿Tienes un mapa?" },
-        { "role": "student", "en": "(Say: Yes, I have a map!)", "es": "(Di: ¡Sí, tengo un mapa!)" },
-        { "role": "moon", "en": "Do you have a compass?", "es": "¿Tienes una brújula?" },
-        { "role": "student", "en": "(Say: Yes, I have a compass!)", "es": "(Di: ¡Sí, tengo una brújula!)" },
-        { "role": "moon", "en": "Do you have a tent?", "es": "¿Tienes una carpa?" },
-        { "role": "student", "en": "(Say: No, I don't have a tent.)", "es": "(Di: No, no tengo una carpa.)" },
-        { "role": "moon", "en": "Do you have a flashlight?", "es": "¿Tienes una linterna?" },
-        { "role": "student", "en": "(Say: Yes, I have a flashlight!)", "es": "(Di: ¡Sí, tengo una linterna!)" },
-        { "role": "moon", "en": "Do you have water and food?", "es": "¿Tienes agua y comida?" },
-        { "role": "student", "en": "(Say: Yes, I have water and food!)", "es": "(Di: ¡Sí, tengo agua y comida!)" },
-        { "role": "moon", "en": "Do you have a knife?", "es": "¿Tienes un cuchillo?" },
-        { "role": "student", "en": "(Say: No, I don't have a knife.)", "es": "(Di: No, no tengo un cuchillo.)" },
-        { "role": "moon", "en": "You have so many things! You are a great explorer!", "es": "¡Tienes tantas cosas! ¡Eres un gran explorador!" },
-        { "role": "student", "en": "(Say thank you and goodbye to Moon!)", "es": "(Da las gracias y despídete de Moon.)" }
+        {
+          "role": "moon",
+          "en": "Welcome to the Dense Forest! Do you like music?",
+          "es": "¡Bienvenido al Bosque Denso! ¿Te gusta la música?"
+        },
+        {
+          "role": "student",
+          "en": "Yes, I do! I like music. Do you like pizza?",
+          "es": "¡Sí, sí! Me gusta la música. ¿Te gusta la pizza?"
+        },
+        {
+          "role": "moon",
+          "en": "Yes, I do! I like pizza. Do you like soccer?",
+          "es": "¡Sí, sí! Me gusta la pizza. ¿Te gusta el fútbol?"
+        },
+        {
+          "role": "student",
+          "en": "No, I don't. I don't like soccer. I like dancing!",
+          "es": "No, no. No me gusta el fútbol. ¡Me gusta bailar!"
+        },
+        {
+          "role": "moon",
+          "en": "Oh! Do you like apples?",
+          "es": "¡Ah! ¿Te gustan las manzanas?"
+        },
+        {
+          "role": "student",
+          "en": "Yes, I do. I like apples and bananas!",
+          "es": "Sí, sí. ¡Me gustan las manzanas y los plátanos!"
+        },
+        {
+          "role": "moon",
+          "en": "Great! Thank you for visiting the forest, [your name].",
+          "es": "¡Genial! Gracias por visitar el bosque, [tu nombre]."
+        },
+        {
+          "role": "student",
+          "en": "Thank you, Moon! Goodbye!",
+          "es": "¡Gracias, Moon! ¡Adiós!"
+        }
       ]
     }
   ]

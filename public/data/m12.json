@@ -1,0 +1,632 @@
+{
+  "id": "m12",
+  "title": "Módulo 12: El Círculo de Hongos",
+  "description": "Describe dónde están las cosas: dentro, sobre, debajo y junto a.",
+  "lessons": [
+    {
+      "id": "m12l1",
+      "title": "12.1: Dentro de la caja",
+      "desc": "Habla de lo que está dentro.",
+      "icon": "📦",
+      "vocab_new": [
+        "In",
+        "Box"
+      ],
+      "vocab_review": [],
+      "story": {
+        "en": "The key is in the box. Let's open it!",
+        "es": "La llave está dentro de la caja. ¡Vamos a abrirla!"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m12l2",
+      "title": "12.2: Sobre la mesa",
+      "desc": "Habla de lo que está encima.",
+      "icon": "📕",
+      "vocab_new": [
+        "On",
+        "Table",
+        "Book"
+      ],
+      "vocab_review": [
+        "In",
+        "Box"
+      ],
+      "story": {
+        "en": "The book is on the table. Look!",
+        "es": "¡Mira! El libro está sobre la mesa."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m12l3",
+      "title": "12.3: Debajo de la silla",
+      "desc": "Habla de lo que está abajo.",
+      "icon": "⬇️",
+      "vocab_new": [
+        "Under",
+        "Chair"
+      ],
+      "vocab_review": [
+        "In",
+        "On"
+      ],
+      "story": {
+        "en": "The map is under the chair.",
+        "es": "El mapa está debajo de la silla."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m12l4",
+      "title": "12.4: Junto a la puerta",
+      "desc": "Habla de lo que está al lado.",
+      "icon": "➡️",
+      "vocab_new": [
+        "Next to",
+        "Door"
+      ],
+      "vocab_review": [
+        "Box",
+        "Book"
+      ],
+      "story": {
+        "en": "My backpack is next to the door.",
+        "es": "Mi mochila está junto a la puerta."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m12l5",
+      "title": "12.5: Detrás del árbol",
+      "desc": "Habla de lo que está atrás.",
+      "icon": "🔙",
+      "vocab_new": [
+        "Behind",
+        "Mushroom"
+      ],
+      "vocab_review": [
+        "Under",
+        "Next to"
+      ],
+      "story": {
+        "en": "A mushroom is behind the tree!",
+        "es": "¡Un hongo está detrás del árbol!"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m12l6",
+      "title": "12.6: Círculo de hongos",
+      "desc": "Describe un círculo de hongos.",
+      "icon": "🍄",
+      "vocab_new": [
+        "Mushrooms",
+        "Circle"
+      ],
+      "vocab_review": [
+        "In",
+        "On"
+      ],
+      "story": {
+        "en": "Look at the mushrooms! They are in a circle.",
+        "es": "¡Mira los hongos! Están en círculo."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m12l7",
+      "title": "12.7: Entre dos rocas",
+      "desc": "Habla de lo que está en medio.",
+      "icon": "🪨",
+      "vocab_new": [
+        "Between",
+        "Rock"
+      ],
+      "vocab_review": [
+        "Behind",
+        "Mushroom"
+      ],
+      "story": {
+        "en": "The gem is between two rocks.",
+        "es": "La gema está entre dos rocas."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m12l8",
+      "title": "12.8: ¿Dónde está?",
+      "desc": "Pregunta dónde está algo.",
+      "icon": "❓",
+      "vocab_new": [
+        "Where is it?",
+        "Find"
+      ],
+      "vocab_review": [
+        "Box",
+        "Under"
+      ],
+      "story": {
+        "en": "Where is the key? Can you find it?",
+        "es": "¿Dónde está la llave? ¿Puedes encontrarla?"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m12l9",
+      "title": "12.9: Búsqueda del tesoro",
+      "desc": "Empieza una búsqueda.",
+      "icon": "🔍",
+      "vocab_new": [
+        "Hunt",
+        "Clue"
+      ],
+      "vocab_review": [
+        "Find",
+        "Where is it?"
+      ],
+      "story": {
+        "en": "Let's start the treasure hunt! Look for the first clue.",
+        "es": "¡Empecemos la búsqueda del tesoro! Busca la primera pista."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m12l10",
+      "title": "12.10: El tesoro",
+      "desc": "Encuentra el tesoro.",
+      "icon": "💰",
+      "vocab_new": [
+        "Treasure",
+        "Chest"
+      ],
+      "vocab_review": [
+        "Clue",
+        "In",
+        "Box"
+      ],
+      "story": {
+        "en": "The treasure is in the chest! We found it!",
+        "es": "¡El tesoro está en el cofre! ¡Lo encontramos!"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m12l11",
+      "title": "12.11: La cueva y el puente",
+      "desc": "Describe dos lugares.",
+      "icon": "🌉",
+      "vocab_new": [
+        "Cave",
+        "Bridge"
+      ],
+      "vocab_review": [
+        "Next to",
+        "Treasure"
+      ],
+      "story": {
+        "en": "The cave is next to the bridge.",
+        "es": "La cueva está junto al puente."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m12l12",
+      "title": "12.12: Pájaros y ríos",
+      "desc": "Describe la naturaleza.",
+      "icon": "🐦",
+      "vocab_new": [
+        "River",
+        "Bird"
+      ],
+      "vocab_review": [
+        "On",
+        "Under",
+        "Bridge"
+      ],
+      "story": {
+        "en": "A bird is on the bridge. A river is under the bridge.",
+        "es": "Un pájaro está sobre el puente. Un río está debajo del puente."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m12l13",
+      "title": "12.13: Mi mochila",
+      "desc": "Habla de lo que llevas.",
+      "icon": "🎒",
+      "vocab_new": [
+        "Flashlight",
+        "Rope"
+      ],
+      "vocab_review": [
+        "In",
+        "Next to"
+      ],
+      "story": {
+        "en": "My backpack has a flashlight and a rope.",
+        "es": "Mi mochila tiene una linterna y una cuerda."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m12l14",
+      "title": "12.14: La brújula",
+      "desc": "Pregunta dónde están las cosas.",
+      "icon": "🧭",
+      "vocab_new": [
+        "Compass",
+        "Map"
+      ],
+      "vocab_review": [
+        "Flashlight",
+        "Rope",
+        "Next to"
+      ],
+      "story": {
+        "en": "Where is the compass? It is next to the map.",
+        "es": "¿Dónde está la brújula? Está junto al mapa."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m12l15",
+      "title": "12.15: Tienda en el bosque",
+      "desc": "Describe un campamento.",
+      "icon": "⛺",
+      "vocab_new": [
+        "Forest",
+        "Tent"
+      ],
+      "vocab_review": [
+        "Between",
+        "In"
+      ],
+      "story": {
+        "en": "Our tent is in the forest, between two trees.",
+        "es": "Nuestra carpa está en el bosque, entre dos árboles."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m12l16",
+      "title": "12.16: Repaso de lugares",
+      "desc": "Repasa las preposiciones.",
+      "icon": "🔁",
+      "vocab_new": [],
+      "vocab_review": [
+        "In",
+        "On",
+        "Under",
+        "Next to",
+        "Behind",
+        "Between"
+      ],
+      "story": {
+        "en": "Let's review! The key is in the box. The map is on the table. The cat is under the chair.",
+        "es": "¡Repasemos! La llave está en la caja. El mapa está sobre la mesa. El gato está debajo de la silla."
+      },
+      "flow": [
+        "story_moment",
+        "echo_chamber",
+        "picture_it",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m12l17",
+      "title": "12.17: Escóndelo",
+      "desc": "Esconde algo.",
+      "icon": "🤫",
+      "vocab_new": [
+        "Hide",
+        "Hidden"
+      ],
+      "vocab_review": [
+        "Under",
+        "Rock",
+        "Between"
+      ],
+      "story": {
+        "en": "Hide the key! It is hidden under the rock.",
+        "es": "¡Esconde la llave! Está escondida debajo de la roca."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m12l18",
+      "title": "12.18: En la cueva",
+      "desc": "Describe lo que hay en la cueva.",
+      "icon": "🕳️",
+      "vocab_new": [
+        "Gem",
+        "Knife"
+      ],
+      "vocab_review": [
+        "Cave",
+        "In",
+        "Treasure"
+      ],
+      "story": {
+        "en": "In the cave, there is a gem and a knife!",
+        "es": "En la cueva hay una gema y un cuchillo."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m12l19",
+      "title": "12.19: Ensayo final",
+      "desc": "Practica la búsqueda.",
+      "icon": "🎭",
+      "vocab_new": [],
+      "vocab_review": [
+        "Clue",
+        "Find",
+        "Where is it?",
+        "Under",
+        "Next to",
+        "Chest"
+      ],
+      "story": {
+        "en": "Let's practice the hunt! Where is the clue? It is next to the chest!",
+        "es": "¡Practiquemos la búsqueda! ¿Dónde está la pista? ¡Está junto al cofre!"
+      },
+      "flow": [
+        "story_moment",
+        "echo_chamber",
+        "picture_it",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m12l20",
+      "title": "12.20: El Guardián del Círculo",
+      "desc": "El jefe de la estación.",
+      "icon": "🍄",
+      "vocab_new": [
+        "Where is it?",
+        "Under",
+        "Next to",
+        "Treasure"
+      ],
+      "vocab_review": [],
+      "story": {
+        "en": "The mushroom guardian is ready. Show Moon where things are!",
+        "es": "¡El guardián de los hongos está listo! ¡Muéstrale a Moon dónde están las cosas!"
+      },
+      "flow": [
+        "story_moment",
+        "boss_battle"
+      ]
+    }
+  ],
+  "evaluations": [
+    {
+      "id": "m12_eval_1",
+      "title": "La búsqueda en el círculo",
+      "preview": {
+        "en": "You are at the mushroom circle. Moon hides a treasure. Ask where it is and describe where things are.",
+        "es": "Estás en el círculo de hongos. Moon esconde un tesoro. Pregunta dónde está y describe dónde están las cosas."
+      },
+      "lines": [
+        {
+          "role": "moon",
+          "en": "Hello! I hid a treasure. Can you find it?",
+          "es": "¡Hola! Escondí un tesoro. ¿Puedes encontrarlo?"
+        },
+        {
+          "role": "student",
+          "en": "Where is it?",
+          "es": "¿Dónde está?"
+        },
+        {
+          "role": "moon",
+          "en": "It is under the big rock.",
+          "es": "Está debajo de la roca grande."
+        },
+        {
+          "role": "student",
+          "en": "Is it behind the tree?",
+          "es": "¿Está detrás del árbol?"
+        },
+        {
+          "role": "moon",
+          "en": "No. It is next to the river.",
+          "es": "No. Está junto al río."
+        },
+        {
+          "role": "student",
+          "en": "Great! I found it. It is in the chest!",
+          "es": "¡Qué bien! Lo encontré. ¡Está en el cofre!"
+        },
+        {
+          "role": "moon",
+          "en": "Yes! Thank you for the hunt!",
+          "es": "¡Sí! ¡Gracias por la búsqueda!"
+        },
+        {
+          "role": "student",
+          "en": "Thank you, Moon!",
+          "es": "¡Gracias, Moon!"
+        }
+      ]
+    }
+  ]
+}

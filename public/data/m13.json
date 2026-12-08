@@ -1,0 +1,293 @@
+{
+  "id": "m13",
+  "title": "Módulo 13: El Jardín Secreto",
+  "description": "Pide comida y bebida en un restaurante escondido en el jardín.",
+  "lessons": [
+    {
+      "id": "m13l1",
+      "title": "13.1: Bienvenidos al Restaurante",
+      "desc": "Entrar a un restaurante y pedir el menú.",
+      "icon": "🍴",
+      "vocab_new": ["Restaurant", "The menu"],
+      "vocab_review": [],
+      "story": {
+        "en": "Moon leads you to a secret garden restaurant. Look, here is the menu!",
+        "es": "Moon te lleva a un restaurante en un jardín secreto. ¡Mira, aquí está el menú!"
+      },
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m13l2",
+      "title": "13.2: Agua y Jugo",
+      "desc": "Pedir bebidas.",
+      "icon": "🧃",
+      "vocab_new": ["Water", "Juice"],
+      "vocab_review": ["Restaurant"],
+      "story": {
+        "en": "It is hot on the trail. Water or juice?",
+        "es": "Hace calor en el sendero. ¿Agua o jugo?"
+      },
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m13l3",
+      "title": "13.3: ¿Puedo tener...?",
+      "desc": "Pedir algo con cortesía.",
+      "icon": "🙋",
+      "vocab_new": ["Can I have", "Please"],
+      "vocab_review": ["Water", "Juice"],
+      "story": {
+        "en": "Can I have water, please? Thank you!",
+        "es": "¿Puedo tener agua, por favor? ¡Gracias!"
+      },
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m13l4",
+      "title": "13.4: Me gustaría...",
+      "desc": "Decir lo que quieres.",
+      "icon": "💬",
+      "vocab_new": ["I would like", "Bread"],
+      "vocab_review": ["Can I have", "Please"],
+      "story": {
+        "en": "I would like some bread, please.",
+        "es": "Me gustaría un poco de pan, por favor."
+      },
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m13l5",
+      "title": "13.5: Arroz y Pescado",
+      "desc": "Nombres de comidas.",
+      "icon": "🍚",
+      "vocab_new": ["Rice", "Fish"],
+      "vocab_review": ["Bread", "I would like", "The menu"],
+      "story": {
+        "en": "The menu has rice and fish. I would like fish, please.",
+        "es": "El menú tiene arroz y pescado. Me gustaría pescado, por favor."
+      },
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m13l6",
+      "title": "13.6: Carne y Huevo",
+      "desc": "Más comidas del menú.",
+      "icon": "🍖",
+      "vocab_new": ["Meat", "Egg"],
+      "vocab_review": ["Rice", "Fish"],
+      "story": {
+        "en": "Would you like meat or an egg? I like the egg.",
+        "es": "¿Quieres carne o un huevo? Me gusta el huevo."
+      },
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m13l7",
+      "title": "13.7: Hora del Postre",
+      "desc": "Pedir el postre.",
+      "icon": "🍰",
+      "vocab_new": ["Cake", "Ice cream"],
+      "vocab_review": ["Egg", "Bread"],
+      "story": {
+        "en": "Dessert time! I would like cake, please. Ice cream, too?",
+        "es": "¡Hora del postre! Me gustaría pastel, por favor. ¿Helado también?"
+      },
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m13l8",
+      "title": "13.8: Qué Delicioso",
+      "desc": "Decir que la comida está rica.",
+      "icon": "😋",
+      "vocab_new": ["Delicious", "Sweet"],
+      "vocab_review": ["Cake", "Ice cream"],
+      "story": {
+        "en": "The cake is sweet and delicious!",
+        "es": "¡El pastel es dulce y delicioso!"
+      },
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m13l9",
+      "title": "13.9: Tengo Hambre y Sed",
+      "desc": "Hablar de tu hambre y tu sed.",
+      "icon": "🥤",
+      "vocab_new": ["I am hungry", "I am thirsty"],
+      "vocab_review": ["Delicious", "Sweet"],
+      "story": {
+        "en": "I am hungry! I am thirsty too. Let's eat and drink!",
+        "es": "¡Tengo hambre! También tengo sed. ¡Vamos a comer y beber!"
+      },
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m13l10",
+      "title": "13.10: Caliente y Frío",
+      "desc": "Describir la comida y la bebida.",
+      "icon": "🌶️",
+      "vocab_new": ["Hot", "Cold"],
+      "vocab_review": ["Food", "Water"],
+      "story": {
+        "en": "The food is hot. The water is cold.",
+        "es": "La comida está caliente. El agua está fría."
+      },
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m13l11",
+      "title": "13.11: Sí, por Favor",
+      "desc": "Responder en el restaurante.",
+      "icon": "✅",
+      "vocab_new": ["Yes, please", "No, thank you"],
+      "vocab_review": ["Can I have", "I would like"],
+      "story": {
+        "en": "Would you like more water? Yes, please! Dessert? No, thank you.",
+        "es": "¿Quieres más agua? ¡Sí, por favor! ¿Postre? No, gracias."
+      },
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m13l12",
+      "title": "13.12: La Cuenta",
+      "desc": "Pedir la cuenta.",
+      "icon": "🧾",
+      "vocab_new": ["The bill, please", "Waiter"],
+      "vocab_review": ["Yes, please", "No, thank you"],
+      "story": {
+        "en": "Waiter! The bill, please.",
+        "es": "¡Mesero! La cuenta, por favor."
+      },
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m13l13",
+      "title": "13.13: Repaso del Menú",
+      "desc": "Repasa cómo pedir.",
+      "icon": "🔁",
+      "vocab_new": [],
+      "vocab_review": ["Restaurant", "The menu", "Can I have", "Water"],
+      "story": {
+        "en": "Let's review the restaurant. Can I see the menu?",
+        "es": "Repasemos el restaurante. ¿Puedo ver el menú?"
+      },
+      "flow": ["story_moment", "echo_chamber", "picture_it", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m13l14",
+      "title": "13.14: Un Jugo, por Favor",
+      "desc": "Practica pedir bebidas.",
+      "icon": "🧃",
+      "vocab_new": [],
+      "vocab_review": ["Juice", "Please", "I would like"],
+      "story": {
+        "en": "I would like juice, please.",
+        "es": "Me gustaría jugo, por favor."
+      },
+      "flow": ["story_moment", "echo_chamber", "picture_it", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m13l15",
+      "title": "13.15: Qué Quieres Comer",
+      "desc": "Practica los platillos.",
+      "icon": "🍽️",
+      "vocab_new": [],
+      "vocab_review": ["Rice", "Fish", "Meat", "Bread"],
+      "story": {
+        "en": "Rice, fish, meat, or bread? Choose one!",
+        "es": "¿Arroz, pescado, carne o pan? ¡Elige uno!"
+      },
+      "flow": ["story_moment", "echo_chamber", "picture_it", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m13l16",
+      "title": "13.16: Dulce Final",
+      "desc": "Repasa los postres.",
+      "icon": "🎂",
+      "vocab_new": [],
+      "vocab_review": ["Cake", "Sweet", "Delicious", "Ice cream"],
+      "story": {
+        "en": "Delicious cake. Sweet ice cream. Yum!",
+        "es": "Pastel delicioso. Helado dulce. ¡Mmm!"
+      },
+      "flow": ["story_moment", "echo_chamber", "picture_it", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m13l17",
+      "title": "13.17: Hambre y Sed",
+      "desc": "Repasa cómo te sientes al comer.",
+      "icon": "🍲",
+      "vocab_new": [],
+      "vocab_review": ["I am hungry", "I am thirsty", "Hot", "Cold"],
+      "story": {
+        "en": "I am hungry and thirsty. The food is hot, and the water is cold.",
+        "es": "Tengo hambre y sed. La comida está caliente y el agua está fría."
+      },
+      "flow": ["story_moment", "echo_chamber", "picture_it", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m13l18",
+      "title": "13.18: La Cuenta, Gracias",
+      "desc": "Repasa cómo pedir la cuenta.",
+      "icon": "🧾",
+      "vocab_new": [],
+      "vocab_review": ["Yes, please", "No, thank you", "Waiter", "The bill, please"],
+      "story": {
+        "en": "Would you like more? No, thank you. The bill, please!",
+        "es": "¿Quieres más? No, gracias. ¡La cuenta, por favor!"
+      },
+      "flow": ["story_moment", "echo_chamber", "picture_it", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m13l19",
+      "title": "13.19: Ensayo en el Jardín",
+      "desc": "Practica antes del guardián.",
+      "icon": "🎭",
+      "vocab_new": [],
+      "vocab_review": ["Restaurant", "Can I have", "I would like", "The bill, please", "Thank you"],
+      "story": {
+        "en": "Practice the whole restaurant talk before the guardian!",
+        "es": "¡Practica toda la conversación del restaurante antes del guardián!"
+      },
+      "flow": ["story_moment", "echo_chamber", "speed_speak", "matching"]
+    },
+    {
+      "id": "m13l20",
+      "title": "13.20: El Guardián del Jardín",
+      "desc": "El jefe de la estación.",
+      "icon": "🌿",
+      "vocab_new": ["The menu", "Can I have", "I would like", "Water", "The bill, please"],
+      "vocab_review": [],
+      "story": {
+        "en": "The garden guardian is ready. Show Moon what you have learned!",
+        "es": "El guardián del jardín está listo. ¡Muéstrale a Moon lo que aprendiste!"
+      },
+      "flow": ["story_moment", "boss_battle"]
+    }
+  ],
+  "evaluations": [
+    {
+      "id": "m13_eval_1",
+      "title": "Conversación en el Restaurante",
+      "preview": {
+        "en": "You are at a restaurant in the secret garden. Ask for the menu, order food and drinks, and ask for the bill.",
+        "es": "Estás en un restaurante del jardín secreto. Pide el menú, ordena comida y bebidas, y pide la cuenta."
+      },
+      "lines": [
+        { "role": "moon", "en": "Welcome to the garden restaurant! Here is the menu.", "es": "¡Bienvenido al restaurante del jardín! Aquí está el menú." },
+        { "role": "student", "en": "Thank you! Can I have water, please?", "es": "¡Gracias! ¿Puedo tener agua, por favor?" },
+        { "role": "moon", "en": "Of course! Would you like juice too?", "es": "¡Claro! ¿Quieres jugo también?" },
+        { "role": "student", "en": "Yes, please. I would like juice.", "es": "Sí, por favor. Me gustaría jugo." },
+        { "role": "moon", "en": "What would you like to eat?", "es": "¿Qué te gustaría comer?" },
+        { "role": "student", "en": "I would like fish and bread, please.", "es": "Me gustaría pescado y pan, por favor." },
+        { "role": "moon", "en": "Are you hungry?", "es": "¿Tienes hambre?" },
+        { "role": "student", "en": "Yes, I am hungry! Is the food hot?", "es": "¡Sí, tengo hambre! ¿La comida está caliente?" },
+        { "role": "moon", "en": "Yes, the food is hot. Enjoy!", "es": "Sí, la comida está caliente. ¡Buen provecho!" },
+        { "role": "student", "en": "It is delicious! Thank you, Moon.", "es": "¡Está deliciosa! Gracias, Moon." },
+        { "role": "moon", "en": "Would you like cake? Here is the bill, too.", "es": "¿Quieres pastel? Aquí está la cuenta también." },
+        { "role": "student", "en": "No, thank you. The bill, please.", "es": "No, gracias. La cuenta, por favor." },
+        { "role": "moon", "en": "Have a nice day on the trail!", "es": "¡Que tengas un buen día en el sendero!" },
+        { "role": "student", "en": "Goodbye Moon. Thank you!", "es": "¡Adiós Moon! ¡Gracias!" }
+      ]
+    }
+  ]
+}

@@ -238,7 +238,7 @@
         "aliases": []
     },
     "Morning": {
-        "es": "Morning",
+        "es": "Mañana",
         "emoji": "✨",
         "aliases": []
     },
@@ -272,7 +272,7 @@
         "aliases": []
     },
     "Good": {
-        "es": "Good",
+        "es": "Bueno",
         "emoji": "✨",
         "aliases": []
     },
@@ -314,11 +314,6 @@
             "they're",
             "day are"
         ]
-    },
-    "It is They are": {
-        "es": "It is They are",
-        "emoji": "✨",
-        "aliases": []
     },
     "Bear": {
         "es": "Oso",
@@ -442,21 +437,6 @@
         "emoji": "✨",
         "aliases": []
     },
-    "They are big bears": {
-        "es": "They are big bears",
-        "emoji": "✨",
-        "aliases": []
-    },
-    "It is a blue bird": {
-        "es": "It is a blue bird",
-        "emoji": "✨",
-        "aliases": []
-    },
-    "They are green trees": {
-        "es": "They are green trees",
-        "emoji": "✨",
-        "aliases": []
-    },
     "Big bears": {
         "es": "Osos grandes",
         "emoji": "✨",
@@ -464,21 +444,6 @@
     },
     "Green trees": {
         "es": "Árboles verdes",
-        "emoji": "✨",
-        "aliases": []
-    },
-    "Look it is a big bear": {
-        "es": "Look it is a big bear",
-        "emoji": "✨",
-        "aliases": []
-    },
-    "They are wolves": {
-        "es": "They are wolves",
-        "emoji": "✨",
-        "aliases": []
-    },
-    "It is a small tree": {
-        "es": "It is a small tree",
         "emoji": "✨",
         "aliases": []
     },
@@ -492,38 +457,8 @@
         "emoji": "✨",
         "aliases": []
     },
-    "A small blue bird": {
-        "es": "A small blue bird",
-        "emoji": "✨",
-        "aliases": []
-    },
-    "They are big green trees": {
-        "es": "They are big green trees",
-        "emoji": "✨",
-        "aliases": []
-    },
-    "The forest is big": {
-        "es": "The forest is big",
-        "emoji": "✨",
-        "aliases": []
-    },
     "Big forest": {
         "es": "Bosque grande",
-        "emoji": "✨",
-        "aliases": []
-    },
-    "I see a red bear": {
-        "es": "I see a red bear",
-        "emoji": "✨",
-        "aliases": []
-    },
-    "It is green and blue": {
-        "es": "It is green and blue",
-        "emoji": "✨",
-        "aliases": []
-    },
-    "They are happy birds": {
-        "es": "They are happy birds",
         "emoji": "✨",
         "aliases": []
     },
@@ -537,21 +472,6 @@
         "emoji": "✨",
         "aliases": []
     },
-    "The wolf is tired": {
-        "es": "The wolf is tired",
-        "emoji": "✨",
-        "aliases": []
-    },
-    "Look at the green trees": {
-        "es": "Look at the green trees",
-        "emoji": "✨",
-        "aliases": []
-    },
-    "It is a big day": {
-        "es": "It is a big day",
-        "emoji": "✨",
-        "aliases": []
-    },
     "Look at": {
         "es": "Mira a",
         "emoji": "✨",
@@ -559,21 +479,6 @@
     },
     "Big day": {
         "es": "Gran día",
-        "emoji": "✨",
-        "aliases": []
-    },
-    "Hello wolf you are big": {
-        "es": "Hello wolf you are big",
-        "emoji": "✨",
-        "aliases": []
-    },
-    "They are small and blue birds": {
-        "es": "They are small and blue birds",
-        "emoji": "✨",
-        "aliases": []
-    },
-    "Goodbye green bear": {
-        "es": "Goodbye green bear",
         "emoji": "✨",
         "aliases": []
     },
@@ -2046,7 +1951,8 @@
     },
     "I am wearing": {
         "es": "Estoy usando",
-        "aliases": []
+        "aliases": [],
+        "emoji": "👕"
     },
     "Every": {
         "es": "Cada",
@@ -2206,5 +2112,1730 @@
         "es": "Noche",
         "emoji": "🌙",
         "aliases": []
+    },
+    "Nice to meet you": {
+        "es": "Mucho gusto",
+        "emoji": "🤝",
+        "aliases": []
+    },
+    "How are you?": {
+        "es": "¿Cómo estás?",
+        "emoji": "🙂",
+        "aliases": []
+    },
+    "Fine": {
+        "es": "Bien",
+        "emoji": "👍",
+        "aliases": []
+    },
+    "Thank you": {
+        "es": "Gracias",
+        "emoji": "🙏",
+        "aliases": []
+    },
+    "I am tired": {
+        "es": "Estoy cansado",
+        "emoji": "🥱",
+        "aliases": []
+    },
+    "Where are you from?": {
+        "es": "¿De dónde eres?",
+        "emoji": "🌎",
+        "aliases": []
+    },
+    "I am from": {
+        "es": "Soy de",
+        "emoji": "📍",
+        "aliases": []
+    },
+    "Mexico": {
+        "es": "México",
+        "emoji": "🇲🇽",
+        "aliases": []
+    },
+    "Yes": {
+        "es": "Sí",
+        "emoji": "✅",
+        "aliases": []
+    },
+    "No": {
+        "es": "No",
+        "emoji": "❌",
+        "aliases": []
+    },
+    "I am not": {
+        "es": "No estoy",
+        "emoji": "🙅",
+        "aliases": []
+    },
+    "Teacher": {
+        "es": "Maestra",
+        "emoji": "👩‍🏫",
+        "aliases": []
+    },
+    "Hi": {
+        "es": "Hola",
+        "emoji": "🙋",
+        "aliases": []
+    },
+    "I feel good": {
+        "es": "Me siento bien",
+        "emoji": "😄",
+        "aliases": []
+    },
+    "Let's go": {
+        "es": "¡Vamos!",
+        "emoji": "🚀",
+        "aliases": []
+    },
+    "Aunt": {
+        "es": "Tía",
+        "aliases": [],
+        "emoji": "👩"
+    },
+    "Beach": {
+        "es": "Playa",
+        "aliases": [],
+        "emoji": "🏖️"
+    },
+    "Book": {
+        "es": "Libro",
+        "aliases": [],
+        "emoji": "📕"
+    },
+    "Busy": {
+        "es": "Ocupado",
+        "aliases": [],
+        "emoji": "⏳"
+    },
+    "Do you want to": {
+        "es": "¿Quieres...?",
+        "aliases": [],
+        "emoji": "🤔"
+    },
+    "English": {
+        "es": "Inglés",
+        "aliases": [],
+        "emoji": "🗣️"
+    },
+    "Go": {
+        "es": "Ir",
+        "aliases": [],
+        "emoji": "👣"
+    },
+    "Good luck": {
+        "es": "Buena suerte",
+        "aliases": [],
+        "emoji": "🍀"
+    },
+    "Have fun": {
+        "es": "Diviértete",
+        "aliases": [],
+        "emoji": "🎉"
+    },
+    "I am going to": {
+        "es": "Voy a",
+        "aliases": [],
+        "emoji": "➡️"
+    },
+    "I am going to eat": {
+        "es": "Voy a comer",
+        "aliases": [],
+        "emoji": "🍽️"
+    },
+    "I want to": {
+        "es": "Quiero",
+        "aliases": [],
+        "emoji": "💭"
+    },
+    "Learn": {
+        "es": "Aprender",
+        "aliases": [],
+        "emoji": "📘"
+    },
+    "Let's dance": {
+        "es": "Bailemos",
+        "aliases": [],
+        "emoji": "💃"
+    },
+    "Let's walk": {
+        "es": "Caminemos",
+        "aliases": [],
+        "emoji": "🚶"
+    },
+    "Lunch": {
+        "es": "Almuerzo",
+        "aliases": [],
+        "emoji": "🥪"
+    },
+    "Maybe": {
+        "es": "Quizás",
+        "aliases": [],
+        "emoji": "🤷"
+    },
+    "Next week": {
+        "es": "La próxima semana",
+        "aliases": [],
+        "emoji": "📆"
+    },
+    "Park": {
+        "es": "Parque",
+        "aliases": [],
+        "emoji": "🌳"
+    },
+    "Plan": {
+        "es": "Plan",
+        "aliases": [],
+        "emoji": "📝"
+    },
+    "Read": {
+        "es": "Leer",
+        "aliases": [],
+        "emoji": "📖"
+    },
+    "See you soon": {
+        "es": "Nos vemos pronto",
+        "aliases": [],
+        "emoji": "👋"
+    },
+    "Sing": {
+        "es": "Cantar",
+        "aliases": [],
+        "emoji": "🎤"
+    },
+    "Sorry": {
+        "es": "Lo siento",
+        "aliases": [],
+        "emoji": "😔"
+    },
+    "Sure": {
+        "es": "Claro",
+        "aliases": [],
+        "emoji": "👌"
+    },
+    "Tomorrow": {
+        "es": "Mañana",
+        "aliases": [],
+        "emoji": "🌅"
+    },
+    "Uncle": {
+        "es": "Tío",
+        "aliases": [],
+        "emoji": "👨"
+    },
+    "Visit": {
+        "es": "Visitar",
+        "aliases": [],
+        "emoji": "🏡"
+    },
+    "We are going to": {
+        "es": "Vamos a",
+        "aliases": [],
+        "emoji": "🚌"
+    },
+    "Weekend": {
+        "es": "Fin de semana",
+        "aliases": [],
+        "emoji": "🗓️"
+    },
+    "What are you going to do?": {
+        "es": "¿Qué vas a hacer?",
+        "aliases": [],
+        "emoji": "❓"
+    },
+    "Bad": {
+        "es": "Malo",
+        "aliases": [],
+        "emoji": "⛈️"
+    },
+    "Beautiful": {
+        "es": "Hermoso",
+        "aliases": [],
+        "emoji": "🌸"
+    },
+    "Better": {
+        "es": "Mejor",
+        "aliases": [],
+        "emoji": "📈"
+    },
+    "Boring": {
+        "es": "Aburrido",
+        "aliases": [],
+        "emoji": "😒"
+    },
+    "Campfire": {
+        "es": "Fogata",
+        "aliases": [],
+        "emoji": "🔥"
+    },
+    "Day": {
+        "es": "Día",
+        "aliases": [],
+        "emoji": "🌞"
+    },
+    "Fun": {
+        "es": "Divertido",
+        "aliases": [],
+        "emoji": "🎉"
+    },
+    "Good idea": {
+        "es": "Buena idea",
+        "aliases": [],
+        "emoji": "💡"
+    },
+    "Great": {
+        "es": "Genial",
+        "aliases": [],
+        "emoji": "🌟"
+    },
+    "Honestly": {
+        "es": "Sinceramente",
+        "aliases": [],
+        "emoji": "💯"
+    },
+    "I agree": {
+        "es": "Estoy de acuerdo",
+        "aliases": [],
+        "emoji": "🙌"
+    },
+    "I don't think so": {
+        "es": "No lo creo",
+        "aliases": [],
+        "emoji": "🙅"
+    },
+    "I feel": {
+        "es": "Me siento",
+        "aliases": [],
+        "emoji": "💭"
+    },
+    "I like it": {
+        "es": "Me gusta",
+        "aliases": [],
+        "emoji": "❤️"
+    },
+    "I love it": {
+        "es": "Me encanta",
+        "aliases": [],
+        "emoji": "😍"
+    },
+    "I think": {
+        "es": "Creo",
+        "aliases": [],
+        "emoji": "🤔"
+    },
+    "In my opinion": {
+        "es": "En mi opinión",
+        "aliases": [],
+        "emoji": "🧐"
+    },
+    "Lake": {
+        "es": "Lago",
+        "aliases": [],
+        "emoji": "🌊"
+    },
+    "Love": {
+        "es": "Encantar",
+        "aliases": [],
+        "emoji": "😍"
+    },
+    "Me neither": {
+        "es": "Yo tampoco",
+        "aliases": [],
+        "emoji": "🙅"
+    },
+    "Me too": {
+        "es": "Yo también",
+        "aliases": [],
+        "emoji": "🙋"
+    },
+    "Perfect": {
+        "es": "Perfecto",
+        "aliases": [],
+        "emoji": "🌈"
+    },
+    "Relaxed": {
+        "es": "Relajado",
+        "aliases": [],
+        "emoji": "😌"
+    },
+    "Remember": {
+        "es": "Recordar",
+        "aliases": [],
+        "emoji": "🕰️"
+    },
+    "Sleepy": {
+        "es": "Con sueño",
+        "aliases": [],
+        "emoji": "🥱"
+    },
+    "Smoke": {
+        "es": "Humo",
+        "aliases": [],
+        "emoji": "🌫️"
+    },
+    "Story": {
+        "es": "Historia",
+        "aliases": [],
+        "emoji": "📜"
+    },
+    "Tell me": {
+        "es": "Cuéntame",
+        "aliases": [],
+        "emoji": "🗣️"
+    },
+    "The best": {
+        "es": "El mejor",
+        "aliases": [],
+        "emoji": "🥇"
+    },
+    "Too much": {
+        "es": "Demasiado",
+        "aliases": [],
+        "emoji": "⬆️"
+    },
+    "Trip": {
+        "es": "Viaje",
+        "aliases": [],
+        "emoji": "🧳"
+    },
+    "What do you think?": {
+        "es": "¿Qué piensas?",
+        "aliases": [],
+        "emoji": "🧐"
+    },
+    "This is": {
+        "es": "Esto es",
+        "aliases": [],
+        "emoji": "👉"
+    },
+    "That is": {
+        "es": "Eso es",
+        "aliases": [],
+        "emoji": "👈"
+    },
+    "Dog": {
+        "es": "Perro",
+        "aliases": [],
+        "emoji": "🐶"
+    },
+    "What is this?": {
+        "es": "¿Qué es esto?",
+        "aliases": [],
+        "emoji": "❓"
+    },
+    "Almost there": {
+        "es": "Ya casi llegamos",
+        "aliases": [],
+        "emoji": "🏁"
+    },
+    "Be careful": {
+        "es": "Ten cuidado",
+        "aliases": [],
+        "emoji": "⚠️"
+    },
+    "I was": {
+        "es": "Estaba",
+        "aliases": [],
+        "emoji": "⏳"
+    },
+    "Keep going": {
+        "es": "Sigue adelante",
+        "aliases": [],
+        "emoji": "📈"
+    },
+    "Summit": {
+        "es": "Cumbre",
+        "aliases": [],
+        "emoji": "⛰️"
+    },
+    "We made it": {
+        "es": "¡Lo logramos!",
+        "aliases": [],
+        "emoji": "🎉"
+    },
+    "Yesterday": {
+        "es": "Ayer",
+        "aliases": [],
+        "emoji": "📅"
+    },
+    "Shirt": {
+        "es": "Camisa",
+        "aliases": [],
+        "emoji": "👕"
+    },
+    "Shoes": {
+        "es": "Zapatos",
+        "aliases": [],
+        "emoji": "👟"
+    },
+    "What are you wearing?": {
+        "es": "¿Qué estás usando?",
+        "aliases": [],
+        "emoji": "🤔"
+    },
+    "Pants": {
+        "es": "Pantalones",
+        "aliases": [],
+        "emoji": "👖"
+    },
+    "Socks": {
+        "es": "Calcetines",
+        "aliases": [],
+        "emoji": "🧦"
+    },
+    "Yellow": {
+        "es": "Amarillo",
+        "aliases": [],
+        "emoji": "🟡"
+    },
+    "Rainbow": {
+        "es": "Arcoíris",
+        "aliases": [],
+        "emoji": "🌈"
+    },
+    "Colors": {
+        "es": "Colores",
+        "aliases": [],
+        "emoji": "🎨"
+    },
+    "Raincoat": {
+        "es": "Impermeable",
+        "aliases": [],
+        "emoji": "🧥"
+    },
+    "Wear": {
+        "es": "Usar",
+        "aliases": [],
+        "emoji": "👕"
+    },
+    "Put on": {
+        "es": "Ponerse",
+        "aliases": [],
+        "emoji": "🧥"
+    },
+    "Favorite": {
+        "es": "Favorito",
+        "aliases": [],
+        "emoji": "⭐"
+    },
+    "Favorite shirt": {
+        "es": "Camisa favorita",
+        "aliases": [],
+        "emoji": "⭐"
+    },
+    "Sweater": {
+        "es": "Suéter",
+        "aliases": [],
+        "emoji": "🧶"
+    },
+    "Gloves": {
+        "es": "Guantes",
+        "aliases": [],
+        "emoji": "🧤"
+    },
+    "Shorts": {
+        "es": "Pantalones cortos",
+        "aliases": [],
+        "emoji": "🩳"
+    },
+    "Sandals": {
+        "es": "Sandalias",
+        "aliases": [],
+        "emoji": "🩴"
+    },
+    "He is wearing": {
+        "es": "Él está usando",
+        "aliases": [],
+        "emoji": "👤"
+    },
+    "She is wearing": {
+        "es": "Ella está usando",
+        "aliases": [],
+        "emoji": "👤"
+    },
+    "Take off": {
+        "es": "Quitarse",
+        "aliases": [],
+        "emoji": "🧥"
+    },
+    "Clothes": {
+        "es": "Ropa",
+        "aliases": [],
+        "emoji": "👚"
+    },
+    "Dark": {
+        "es": "Oscuro",
+        "aliases": [],
+        "emoji": "🌑"
+    },
+    "Bright": {
+        "es": "Brillante",
+        "aliases": [],
+        "emoji": "✨"
+    },
+    "One": {
+        "es": "Uno",
+        "aliases": [],
+        "emoji": "1️⃣"
+    },
+    "Two": {
+        "es": "Dos",
+        "aliases": [],
+        "emoji": "2️⃣"
+    },
+    "Three": {
+        "es": "Tres",
+        "aliases": [],
+        "emoji": "3️⃣"
+    },
+    "Four": {
+        "es": "Cuatro",
+        "aliases": [],
+        "emoji": "4️⃣"
+    },
+    "Five": {
+        "es": "Cinco",
+        "aliases": [],
+        "emoji": "5️⃣"
+    },
+    "How many?": {
+        "es": "¿Cuántos?",
+        "aliases": [],
+        "emoji": "❓"
+    },
+    "Many": {
+        "es": "Muchos",
+        "aliases": [],
+        "emoji": "🔢"
+    },
+    "Brothers": {
+        "es": "Hermanos",
+        "aliases": [],
+        "emoji": "👦"
+    },
+    "There are": {
+        "es": "Hay",
+        "aliases": [],
+        "emoji": "👉"
+    },
+    "Bee": {
+        "es": "Abeja",
+        "aliases": [],
+        "emoji": "🐝"
+    },
+    "Bees": {
+        "es": "Abejas",
+        "aliases": [],
+        "emoji": "🐝"
+    },
+    "Honey": {
+        "es": "Miel",
+        "aliases": [],
+        "emoji": "🍯"
+    },
+    "Six": {
+        "es": "Seis",
+        "aliases": [],
+        "emoji": "6️⃣"
+    },
+    "Seven": {
+        "es": "Siete",
+        "aliases": [],
+        "emoji": "7️⃣"
+    },
+    "Eight": {
+        "es": "Ocho",
+        "aliases": [],
+        "emoji": "8️⃣"
+    },
+    "Nine": {
+        "es": "Nueve",
+        "aliases": [],
+        "emoji": "9️⃣"
+    },
+    "Ten": {
+        "es": "Diez",
+        "aliases": [],
+        "emoji": "🔟"
+    },
+    "Friends": {
+        "es": "Amigos",
+        "aliases": [],
+        "emoji": "🤝"
+    },
+    "Any": {
+        "es": "Algún",
+        "aliases": [],
+        "emoji": "❔"
+    },
+    "Zero": {
+        "es": "Cero",
+        "aliases": [],
+        "emoji": "0️⃣"
+    },
+    "A lot of": {
+        "es": "Muchísimos",
+        "aliases": [],
+        "emoji": "🌟"
+    },
+    "Some": {
+        "es": "Algunos",
+        "aliases": [],
+        "emoji": "🔸"
+    },
+    "Eggs": {
+        "es": "Huevos",
+        "aliases": [],
+        "emoji": "🥚"
+    },
+    "Apples": {
+        "es": "Manzanas",
+        "aliases": [],
+        "emoji": "🍎"
+    },
+    "Flower": {
+        "es": "Flor",
+        "aliases": [],
+        "emoji": "🌸"
+    },
+    "Flowers": {
+        "es": "Flores",
+        "aliases": [],
+        "emoji": "💐"
+    },
+    "Two friends": {
+        "es": "Dos amigos",
+        "aliases": [],
+        "emoji": "🤝"
+    },
+    "Hive": {
+        "es": "Panal",
+        "aliases": [],
+        "emoji": "🏠"
+    },
+    "Full": {
+        "es": "Lleno",
+        "aliases": [],
+        "emoji": "🫙"
+    },
+    "Count": {
+        "es": "Contar",
+        "aliases": [],
+        "emoji": "🔢"
+    },
+    "Each": {
+        "es": "Cada",
+        "aliases": [],
+        "emoji": "🔁"
+    },
+    "Table": {
+        "es": "Mesa",
+        "aliases": [],
+        "emoji": "🪑"
+    },
+    "Chair": {
+        "es": "Silla",
+        "aliases": [],
+        "emoji": "🪑"
+    },
+    "Door": {
+        "es": "Puerta",
+        "aliases": [],
+        "emoji": "🚪"
+    },
+    "Mushroom": {
+        "es": "Hongo",
+        "aliases": [],
+        "emoji": "🍄"
+    },
+    "Mushrooms": {
+        "es": "Hongos",
+        "aliases": [],
+        "emoji": "🍄"
+    },
+    "Circle": {
+        "es": "Círculo",
+        "aliases": [],
+        "emoji": "⭕"
+    },
+    "Where is it?": {
+        "es": "¿Dónde está?",
+        "aliases": [],
+        "emoji": "❓"
+    },
+    "Find": {
+        "es": "Encontrar",
+        "aliases": [],
+        "emoji": "🔍"
+    },
+    "Hide": {
+        "es": "Esconder",
+        "aliases": [],
+        "emoji": "🙈"
+    },
+    "Hidden": {
+        "es": "Escondido",
+        "aliases": [],
+        "emoji": "🤫"
+    },
+    "Mom": {
+        "es": "Mamá",
+        "aliases": [],
+        "emoji": "👩"
+    },
+    "Dad": {
+        "es": "Papá",
+        "aliases": [],
+        "emoji": "👨"
+    },
+    "His name is": {
+        "es": "Su nombre es (de él)",
+        "aliases": [],
+        "emoji": "🏷️"
+    },
+    "Her name is": {
+        "es": "Su nombre es (de ella)",
+        "aliases": [],
+        "emoji": "🏷️"
+    },
+    "Grandma": {
+        "es": "Abuela",
+        "aliases": [],
+        "emoji": "👵"
+    },
+    "Grandpa": {
+        "es": "Abuelo",
+        "aliases": [],
+        "emoji": "👴"
+    },
+    "Son": {
+        "es": "Hijo",
+        "aliases": [],
+        "emoji": "👦"
+    },
+    "Daughter": {
+        "es": "Hija",
+        "aliases": [],
+        "emoji": "👧"
+    },
+    "Are you": {
+        "es": "¿Estás...?",
+        "aliases": [],
+        "emoji": "❓"
+    },
+    "Are you ready?": {
+        "es": "¿Estás listo?",
+        "aliases": [],
+        "emoji": "💥"
+    },
+    "Can you": {
+        "es": "¿Puedes...?",
+        "aliases": [],
+        "emoji": "💪"
+    },
+    "Help": {
+        "es": "Ayudar",
+        "aliases": [],
+        "emoji": "🤝"
+    },
+    "How old are you?": {
+        "es": "¿Cuántos años tienes?",
+        "aliases": [],
+        "emoji": "🔢"
+    },
+    "Is it": {
+        "es": "¿Es...?",
+        "aliases": [],
+        "emoji": "❓"
+    },
+    "What do you like?": {
+        "es": "¿Qué te gusta?",
+        "aliases": [],
+        "emoji": "💭"
+    },
+    "What is": {
+        "es": "¿Qué es?",
+        "aliases": [],
+        "emoji": "❓"
+    },
+    "What is your name?": {
+        "es": "¿Cuál es tu nombre?",
+        "aliases": [],
+        "emoji": "🏷️"
+    },
+    "What time is it?": {
+        "es": "¿Qué hora es?",
+        "aliases": [],
+        "emoji": "⏰"
+    },
+    "Where is": {
+        "es": "¿Dónde está?",
+        "aliases": [],
+        "emoji": "📍"
+    },
+    "Who are you?": {
+        "es": "¿Quién eres tú?",
+        "aliases": [],
+        "emoji": "❓"
+    },
+    "Who is": {
+        "es": "¿Quién es?",
+        "aliases": [],
+        "emoji": "❓"
+    },
+    "Your name": {
+        "es": "Tu nombre",
+        "aliases": [],
+        "emoji": "🏷️"
+    },
+    "New": {
+        "es": "Nuevo",
+        "aliases": [],
+        "emoji": "🆕"
+    },
+    "The dog is big": {
+        "es": "El perro es grande",
+        "aliases": [],
+        "emoji": "🐶"
+    },
+    "The rock is old": {
+        "es": "La roca es vieja",
+        "aliases": [],
+        "emoji": "🪨"
+    },
+    "It is fast": {
+        "es": "Es rápido",
+        "aliases": [],
+        "emoji": "⚡"
+    },
+    "It is slow": {
+        "es": "Es lento",
+        "aliases": [],
+        "emoji": "🐢"
+    },
+    "It is new": {
+        "es": "Es nuevo",
+        "aliases": [],
+        "emoji": "🆕"
+    },
+    "Small dog": {
+        "es": "Perro pequeño",
+        "aliases": [],
+        "emoji": "🐶"
+    },
+    "Old dog": {
+        "es": "Perro viejo",
+        "aliases": [],
+        "emoji": "🐶"
+    },
+    "They are big": {
+        "es": "Son grandes",
+        "aliases": [],
+        "emoji": "📏"
+    },
+    "It is old": {
+        "es": "Es viejo",
+        "aliases": [],
+        "emoji": "👴"
+    },
+    "Very big": {
+        "es": "Muy grande",
+        "aliases": [],
+        "emoji": "📏"
+    },
+    "Very small": {
+        "es": "Muy pequeño",
+        "aliases": [],
+        "emoji": "📏"
+    },
+    "Look!": {
+        "es": "¡Mira!",
+        "aliases": [],
+        "emoji": "👀"
+    },
+    "I don't like": {
+        "es": "No me gusta",
+        "aliases": [],
+        "emoji": "👎"
+    },
+    "Do you like": {
+        "es": "¿Te gusta?",
+        "aliases": [],
+        "emoji": "❓"
+    },
+    "Yes, I do": {
+        "es": "Sí, sí",
+        "aliases": [],
+        "emoji": "✅"
+    },
+    "No, I don't": {
+        "es": "No, no",
+        "aliases": [],
+        "emoji": "❌"
+    },
+    "Pizza": {
+        "es": "Pizza",
+        "aliases": [],
+        "emoji": "🍕"
+    },
+    "I like pizza": {
+        "es": "Me gusta la pizza",
+        "aliases": [],
+        "emoji": "🍕"
+    },
+    "Music": {
+        "es": "Música",
+        "aliases": [],
+        "emoji": "🎵"
+    },
+    "Do you like music?": {
+        "es": "¿Te gusta la música?",
+        "aliases": [],
+        "emoji": "🎵"
+    },
+    "Do you like singing?": {
+        "es": "¿Te gusta cantar?",
+        "aliases": [],
+        "emoji": "🎤"
+    },
+    "Dance": {
+        "es": "Bailar",
+        "aliases": [],
+        "emoji": "💃"
+    },
+    "Ice cream": {
+        "es": "Helado",
+        "aliases": [],
+        "emoji": "🍦"
+    },
+    "Chocolate": {
+        "es": "Chocolate",
+        "aliases": [],
+        "emoji": "🍫"
+    },
+    "Soccer": {
+        "es": "Fútbol",
+        "aliases": [],
+        "emoji": "⚽"
+    },
+    "I like soccer": {
+        "es": "Me gusta el fútbol",
+        "aliases": [],
+        "emoji": "⚽"
+    },
+    "I like birds": {
+        "es": "Me gustan los pájaros",
+        "aliases": [],
+        "emoji": "🐦"
+    },
+    "I like trees": {
+        "es": "Me gustan los árboles",
+        "aliases": [],
+        "emoji": "🌳"
+    },
+    "Do you like bears?": {
+        "es": "¿Te gustan los osos?",
+        "aliases": [],
+        "emoji": "🐻"
+    },
+    "My friend likes pizza": {
+        "es": "A mi amigo le gusta la pizza",
+        "aliases": [],
+        "emoji": "🍕"
+    },
+    "Games": {
+        "es": "Juegos",
+        "aliases": [],
+        "emoji": "🎮"
+    },
+    "Lemon": {
+        "es": "Limón",
+        "aliases": [],
+        "emoji": "🍋"
+    },
+    "Let's eat": {
+        "es": "Vamos a comer",
+        "aliases": [],
+        "emoji": "🍽️"
+    },
+    "Fox": {
+        "es": "Zorro",
+        "aliases": [],
+        "emoji": "🦊"
+    },
+    "I wake up": {
+        "es": "Me despierto",
+        "aliases": [],
+        "emoji": "⏰"
+    },
+    "Breakfast": {
+        "es": "Desayuno",
+        "aliases": [],
+        "emoji": "🥞"
+    },
+    "I eat breakfast": {
+        "es": "Yo desayuno",
+        "aliases": [],
+        "emoji": "🥞"
+    },
+    "School": {
+        "es": "Escuela",
+        "aliases": [],
+        "emoji": "🏫"
+    },
+    "I go to school": {
+        "es": "Voy a la escuela",
+        "aliases": [],
+        "emoji": "🏫"
+    },
+    "Bed": {
+        "es": "Cama",
+        "aliases": [],
+        "emoji": "🛏️"
+    },
+    "I go to bed": {
+        "es": "Me voy a dormir",
+        "aliases": [],
+        "emoji": "🛏️"
+    },
+    "At 7 o'clock": {
+        "es": "A las 7",
+        "aliases": [],
+        "emoji": "⏰"
+    },
+    "Sleep": {
+        "es": "Dormir",
+        "aliases": [],
+        "emoji": "😴"
+    },
+    "In the morning": {
+        "es": "En la mañana",
+        "aliases": [],
+        "emoji": "🌅"
+    },
+    "I brush my teeth": {
+        "es": "Me lavo los dientes",
+        "aliases": [],
+        "emoji": "🪥"
+    },
+    "At night": {
+        "es": "De noche",
+        "aliases": [],
+        "emoji": "🌙"
+    },
+    "I eat dinner": {
+        "es": "Ceno",
+        "aliases": [],
+        "emoji": "🍲"
+    },
+    "Homework": {
+        "es": "Tarea",
+        "aliases": [],
+        "emoji": "📝"
+    },
+    "I do my homework": {
+        "es": "Hago mi tarea",
+        "aliases": [],
+        "emoji": "📝"
+    },
+    "After school": {
+        "es": "Después de la escuela",
+        "aliases": [],
+        "emoji": "🎒"
+    },
+    "I play soccer": {
+        "es": "Juego fútbol",
+        "aliases": [],
+        "emoji": "⚽"
+    },
+    "I help my mother": {
+        "es": "Ayudo a mi mamá",
+        "aliases": [],
+        "emoji": "🤝"
+    },
+    "Room": {
+        "es": "Cuarto",
+        "aliases": [],
+        "emoji": "🚪"
+    },
+    "I clean my room": {
+        "es": "Limpio mi cuarto",
+        "aliases": [],
+        "emoji": "🧹"
+    },
+    "It is 7 o'clock": {
+        "es": "Son las 7",
+        "aliases": [],
+        "emoji": "⏰"
+    },
+    "Early": {
+        "es": "Temprano",
+        "aliases": [],
+        "emoji": "🌅"
+    },
+    "Late": {
+        "es": "Tarde",
+        "aliases": [],
+        "emoji": "⏳"
+    },
+    "Routine": {
+        "es": "Rutina",
+        "aliases": [],
+        "emoji": "🔁"
+    },
+    "My daily routine": {
+        "es": "Mi rutina diaria",
+        "aliases": [],
+        "emoji": "📅"
+    },
+    "Have a nice day": {
+        "es": "Que tengas un buen día",
+        "aliases": [],
+        "emoji": "🌞"
+    },
+    "Owl": {
+        "es": "Búho",
+        "aliases": [],
+        "emoji": "🦉"
+    },
+    "Nest": {
+        "es": "Nido",
+        "aliases": [],
+        "emoji": "🪺"
+    },
+    "I can": {
+        "es": "Yo puedo",
+        "aliases": [],
+        "emoji": "💪"
+    },
+    "I can't": {
+        "es": "Yo no puedo",
+        "aliases": [],
+        "emoji": "🚫"
+    },
+    "Can you run?": {
+        "es": "¿Puedes correr?",
+        "aliases": [],
+        "emoji": "🏃"
+    },
+    "Yes, I can": {
+        "es": "Sí, puedo",
+        "aliases": [],
+        "emoji": "✅"
+    },
+    "No, I can't": {
+        "es": "No, no puedo",
+        "aliases": [],
+        "emoji": "❌"
+    },
+    "Can you dance?": {
+        "es": "¿Puedes bailar?",
+        "aliases": [],
+        "emoji": "💃"
+    },
+    "Cook": {
+        "es": "Cocinar",
+        "aliases": [],
+        "emoji": "🍳"
+    },
+    "I can cook": {
+        "es": "Puedo cocinar",
+        "aliases": [],
+        "emoji": "🍳"
+    },
+    "Can you help me?": {
+        "es": "¿Me puedes ayudar?",
+        "aliases": [],
+        "emoji": "🤝"
+    },
+    "Draw": {
+        "es": "Dibujar",
+        "aliases": [],
+        "emoji": "🎨"
+    },
+    "I can draw": {
+        "es": "Puedo dibujar",
+        "aliases": [],
+        "emoji": "🎨"
+    },
+    "I can speak English": {
+        "es": "Puedo hablar inglés",
+        "aliases": [],
+        "emoji": "🗣️"
+    },
+    "I am good at": {
+        "es": "Soy bueno en",
+        "aliases": [],
+        "emoji": "⭐"
+    },
+    "Math": {
+        "es": "Matemáticas",
+        "aliases": [],
+        "emoji": "➗"
+    },
+    "I can run fast": {
+        "es": "Puedo correr rápido",
+        "aliases": [],
+        "emoji": "⚡"
+    },
+    "Can you swim?": {
+        "es": "¿Puedes nadar?",
+        "aliases": [],
+        "emoji": "🏊"
+    },
+    "Can a bird fly?": {
+        "es": "¿Puede volar un pájaro?",
+        "aliases": [],
+        "emoji": "🐦"
+    },
+    "Great!": {
+        "es": "¡Genial!",
+        "aliases": [],
+        "emoji": "🎉"
+    },
+    "Sun": {
+        "es": "Sol",
+        "aliases": [],
+        "emoji": "☀️"
+    },
+    "It is sunny": {
+        "es": "Está soleado",
+        "aliases": [],
+        "emoji": "☀️"
+    },
+    "Rain": {
+        "es": "Lluvia",
+        "aliases": [],
+        "emoji": "🌧️"
+    },
+    "It is raining": {
+        "es": "Está lloviendo",
+        "aliases": [],
+        "emoji": "🌧️"
+    },
+    "It is cold": {
+        "es": "Hace frío",
+        "aliases": [],
+        "emoji": "🥶"
+    },
+    "It is hot": {
+        "es": "Hace calor",
+        "aliases": [],
+        "emoji": "🥵"
+    },
+    "It is cloudy": {
+        "es": "Está nublado",
+        "aliases": [],
+        "emoji": "☁️"
+    },
+    "It is windy": {
+        "es": "Hace viento",
+        "aliases": [],
+        "emoji": "💨"
+    },
+    "It is snowing": {
+        "es": "Está nevando",
+        "aliases": [],
+        "emoji": "🌨️"
+    },
+    "Weather": {
+        "es": "Clima",
+        "aliases": [],
+        "emoji": "🌤️"
+    },
+    "What is the weather like?": {
+        "es": "¿Cómo está el clima?",
+        "aliases": [],
+        "emoji": "❓"
+    },
+    "Summer": {
+        "es": "Verano",
+        "aliases": [],
+        "emoji": "🌞"
+    },
+    "Winter": {
+        "es": "Invierno",
+        "aliases": [],
+        "emoji": "⛄"
+    },
+    "Spring": {
+        "es": "Primavera",
+        "aliases": [],
+        "emoji": "🌷"
+    },
+    "Storm": {
+        "es": "Tormenta",
+        "aliases": [],
+        "emoji": "⛈️"
+    },
+    "Thunder": {
+        "es": "Trueno",
+        "aliases": [],
+        "emoji": "🌩️"
+    },
+    "It is freezing": {
+        "es": "Hace muchísimo frío",
+        "aliases": [],
+        "emoji": "🥶"
+    },
+    "Rainy day": {
+        "es": "Día lluvioso",
+        "aliases": [],
+        "emoji": "🌧️"
+    },
+    "My favorite": {
+        "es": "Mi favorito",
+        "aliases": [],
+        "emoji": "⭐"
+    },
+    "On the mountain": {
+        "es": "En la montaña",
+        "aliases": [],
+        "emoji": "🏔️"
+    },
+    "Take": {
+        "es": "Llevar",
+        "aliases": [],
+        "emoji": "👉"
+    },
+    "Restaurant": {
+        "es": "Restaurante",
+        "aliases": [],
+        "emoji": "🍴"
+    },
+    "The menu": {
+        "es": "El menú",
+        "aliases": [],
+        "emoji": "📋"
+    },
+    "Juice": {
+        "es": "Jugo",
+        "aliases": [],
+        "emoji": "🧃"
+    },
+    "Please": {
+        "es": "Por favor",
+        "aliases": [],
+        "emoji": "🙏"
+    },
+    "Can I have": {
+        "es": "¿Puedo tener?",
+        "aliases": [],
+        "emoji": "🙋"
+    },
+    "I would like": {
+        "es": "Me gustaría",
+        "aliases": [],
+        "emoji": "💬"
+    },
+    "Waiter": {
+        "es": "Mesero",
+        "aliases": [],
+        "emoji": "🤵"
+    },
+    "Yes, please": {
+        "es": "Sí, por favor",
+        "aliases": [],
+        "emoji": "✅"
+    },
+    "No, thank you": {
+        "es": "No, gracias",
+        "aliases": [],
+        "emoji": "🙅"
+    },
+    "The bill, please": {
+        "es": "La cuenta, por favor",
+        "aliases": [],
+        "emoji": "🧾"
+    },
+    "Excuse me": {
+        "es": "Disculpe",
+        "aliases": [],
+        "emoji": "🙋"
+    },
+    "Turn left": {
+        "es": "Gira a la izquierda",
+        "aliases": [],
+        "emoji": "⬅️"
+    },
+    "Turn right": {
+        "es": "Gira a la derecha",
+        "aliases": [],
+        "emoji": "➡️"
+    },
+    "Go straight": {
+        "es": "Sigue derecho",
+        "aliases": [],
+        "emoji": "⬆️"
+    },
+    "Straight ahead": {
+        "es": "Derecho, hacia adelante",
+        "aliases": [],
+        "emoji": "⬆️"
+    },
+    "On the left": {
+        "es": "A la izquierda",
+        "aliases": [],
+        "emoji": "⬅️"
+    },
+    "On the right": {
+        "es": "A la derecha",
+        "aliases": [],
+        "emoji": "➡️"
+    },
+    "Bathroom": {
+        "es": "Baño",
+        "aliases": [],
+        "emoji": "🚻"
+    },
+    "Where is the bathroom?": {
+        "es": "¿Dónde está el baño?",
+        "aliases": [],
+        "emoji": "🚻"
+    },
+    "It is next to the bridge": {
+        "es": "Está junto al puente",
+        "aliases": [],
+        "emoji": "🌉"
+    },
+    "Frog": {
+        "es": "Sapo",
+        "aliases": [],
+        "emoji": "🐸"
+    },
+    "Time": {
+        "es": "Hora",
+        "aliases": [],
+        "emoji": "⏰"
+    },
+    "It is 3 o'clock": {
+        "es": "Son las tres",
+        "aliases": [],
+        "emoji": "🕒"
+    },
+    "It is half past four": {
+        "es": "Son las cuatro y media",
+        "aliases": [],
+        "emoji": "🕓"
+    },
+    "At noon": {
+        "es": "Al mediodía",
+        "aliases": [],
+        "emoji": "🕛"
+    },
+    "At midnight": {
+        "es": "A medianoche",
+        "aliases": [],
+        "emoji": "🌑"
+    },
+    "Hurry up": {
+        "es": "Apúrate",
+        "aliases": [],
+        "emoji": "⏩"
+    },
+    "Clock": {
+        "es": "Reloj",
+        "aliases": [],
+        "emoji": "⏰"
+    },
+    "Wait": {
+        "es": "Espera",
+        "aliases": [],
+        "emoji": "⌛"
+    },
+    "I wake up at 7": {
+        "es": "Me despierto a las 7",
+        "aliases": [],
+        "emoji": "⏰"
+    },
+    "Wake up": {
+        "es": "Despertarse",
+        "aliases": [],
+        "emoji": "🌅"
+    },
+    "Played": {
+        "es": "Jugué",
+        "aliases": [],
+        "emoji": "🎮"
+    },
+    "I played soccer yesterday": {
+        "es": "Jugué fútbol ayer",
+        "aliases": [],
+        "emoji": "⚽"
+    },
+    "Walked": {
+        "es": "Caminé",
+        "aliases": [],
+        "emoji": "🚶"
+    },
+    "Home": {
+        "es": "Casa",
+        "aliases": [],
+        "emoji": "🏠"
+    },
+    "I walked home": {
+        "es": "Caminé a casa",
+        "aliases": [],
+        "emoji": "🏠"
+    },
+    "Trail": {
+        "es": "Sendero",
+        "aliases": [],
+        "emoji": "🥾"
+    },
+    "Cleaned": {
+        "es": "Limpié",
+        "aliases": [],
+        "emoji": "🧹"
+    },
+    "My room": {
+        "es": "Mi cuarto",
+        "aliases": [],
+        "emoji": "🛏️"
+    },
+    "I cleaned my room": {
+        "es": "Limpié mi cuarto",
+        "aliases": [],
+        "emoji": "🧹"
+    },
+    "Clean": {
+        "es": "Limpio",
+        "aliases": [],
+        "emoji": "🧼"
+    },
+    "Watched": {
+        "es": "Miré",
+        "aliases": [],
+        "emoji": "📺"
+    },
+    "TV": {
+        "es": "Tele",
+        "aliases": [],
+        "emoji": "📺"
+    },
+    "I watched TV": {
+        "es": "Miré la tele",
+        "aliases": [],
+        "emoji": "📺"
+    },
+    "Dinner": {
+        "es": "Cena",
+        "aliases": [],
+        "emoji": "🍽️"
+    },
+    "Talked": {
+        "es": "Hablé",
+        "aliases": [],
+        "emoji": "💬"
+    },
+    "Studied": {
+        "es": "Estudié",
+        "aliases": [],
+        "emoji": "📚"
+    },
+    "Cooked": {
+        "es": "Cociné",
+        "aliases": [],
+        "emoji": "🍳"
+    },
+    "Jumped": {
+        "es": "Salté",
+        "aliases": [],
+        "emoji": "🦘"
+    },
+    "Laughed": {
+        "es": "Reí",
+        "aliases": [],
+        "emoji": "😄"
+    },
+    "Went": {
+        "es": "Fui",
+        "aliases": [],
+        "emoji": "🚶"
+    },
+    "I went to the park": {
+        "es": "Fui al parque",
+        "aliases": [],
+        "emoji": "🌳"
+    },
+    "Saw": {
+        "es": "Vi",
+        "aliases": [],
+        "emoji": "👀"
+    },
+    "I saw a bird": {
+        "es": "Vi un pájaro",
+        "aliases": [],
+        "emoji": "🐦"
+    },
+    "Ate": {
+        "es": "Comí",
+        "aliases": [],
+        "emoji": "🍽️"
+    },
+    "I had a sandwich": {
+        "es": "Comí un sándwich",
+        "aliases": [],
+        "emoji": "🥪"
+    },
+    "Sandwich": {
+        "es": "Sándwich",
+        "aliases": [],
+        "emoji": "🥪"
+    },
+    "Ran": {
+        "es": "Corrí",
+        "aliases": [],
+        "emoji": "🏃"
+    },
+    "Drank": {
+        "es": "Bebí",
+        "aliases": [],
+        "emoji": "🥤"
+    },
+    "Made": {
+        "es": "Hice",
+        "aliases": [],
+        "emoji": "🛠️"
+    },
+    "I made a cake": {
+        "es": "Hice un pastel",
+        "aliases": [],
+        "emoji": "🎂"
+    },
+    "Took": {
+        "es": "Tomé",
+        "aliases": [],
+        "emoji": "📸"
+    },
+    "Photo": {
+        "es": "Foto",
+        "aliases": [],
+        "emoji": "📷"
+    },
+    "Came": {
+        "es": "Vine",
+        "aliases": [],
+        "emoji": "🚶"
+    },
+    "Got": {
+        "es": "Conseguí",
+        "aliases": [],
+        "emoji": "🎁"
+    },
+    "Bought": {
+        "es": "Compré",
+        "aliases": [],
+        "emoji": "🛍️"
+    },
+    "Felt": {
+        "es": "Sentí",
+        "aliases": [],
+        "emoji": "😌"
+    },
+    "Told": {
+        "es": "Conté",
+        "aliases": [],
+        "emoji": "🗣️"
     }
 }

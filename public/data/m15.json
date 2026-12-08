@@ -1,0 +1,287 @@
+{
+  "id": "m15",
+  "title": "Módulo 15: El Estanque del Sapo",
+  "description": "Aprende a decir la hora y cuándo pasan las cosas.",
+  "lessons": [
+    {
+      "id": "m15l1",
+      "title": "15.1: El Estanque",
+      "desc": "Conocer al sapo del estanque.",
+      "icon": "🐸",
+      "vocab_new": ["Frog", "Time"],
+      "vocab_review": [],
+      "story": {
+        "en": "Hello, I am the frog of the pond! Do you have time to talk?",
+        "es": "¡Hola, soy el sapo del estanque! ¿Tienes tiempo para hablar?"
+      },
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m15l2",
+      "title": "15.2: ¿Qué hora es?",
+      "desc": "Preguntar la hora.",
+      "icon": "⏰",
+      "vocab_new": ["What time is it?", "Now"],
+      "vocab_review": ["Frog", "Time"],
+      "story": {
+        "en": "What time is it now? Let's ask the frog!",
+        "es": "¿Qué hora es ahora? ¡Preguntemos al sapo!"
+      },
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m15l3",
+      "title": "15.3: Son las Tres",
+      "desc": "Decir la hora en punto y la hora y media.",
+      "icon": "🕒",
+      "vocab_new": ["It is 3 o'clock", "It is half past four"],
+      "vocab_review": ["What time is it?", "Now"],
+      "story": {
+        "en": "It is 3 o'clock. Wait, no! It is half past four.",
+        "es": "Son las tres. ¡Espera, no! Son las cuatro y media."
+      },
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m15l4",
+      "title": "15.4: Por la Mañana",
+      "desc": "Hablar de la mañana.",
+      "icon": "🌅",
+      "vocab_new": ["In the morning", "The sun"],
+      "vocab_review": ["Good morning", "Time"],
+      "story": {
+        "en": "In the morning, the sun is up. Good morning, frog!",
+        "es": "Por la mañana, el sol está arriba. ¡Buenos días, sapo!"
+      },
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m15l5",
+      "title": "15.5: De Noche",
+      "desc": "Hablar de la noche.",
+      "icon": "🌃",
+      "vocab_new": ["At night", "Night"],
+      "vocab_review": ["In the morning", "Good night"],
+      "story": {
+        "en": "At night, the frog sleeps. Good night, pond!",
+        "es": "De noche, el sapo duerme. ¡Buenas noches, estanque!"
+      },
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m15l6",
+      "title": "15.6: Hoy y Todos los Días",
+      "desc": "Hablar de tu rutina.",
+      "icon": "📅",
+      "vocab_new": ["Today", "Every day"],
+      "vocab_review": ["At night", "In the morning"],
+      "story": {
+        "en": "Today I swim in the pond. Every day I swim!",
+        "es": "Hoy nado en el estanque. ¡Todos los días nado!"
+      },
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m15l7",
+      "title": "15.7: Siempre y A Veces",
+      "desc": "Frecuencia: siempre y a veces.",
+      "icon": "🔄",
+      "vocab_new": ["Always", "Sometimes"],
+      "vocab_review": ["Today", "Every day"],
+      "story": {
+        "en": "I always wake up early. Sometimes I am late.",
+        "es": "Siempre me despierto temprano. A veces llego tarde."
+      },
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m15l8",
+      "title": "15.8: Nunca Tarde",
+      "desc": "Decir que nunca llegas tarde.",
+      "icon": "🚫",
+      "vocab_new": ["Never", "Early"],
+      "vocab_review": ["Always", "Sometimes"],
+      "story": {
+        "en": "I never sleep late. I wake up early!",
+        "es": "Nunca duermo tarde. ¡Me despierto temprano!"
+      },
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m15l9",
+      "title": "15.9: ¡Llegas Tarde!",
+      "desc": "Apurar a alguien.",
+      "icon": "⏩",
+      "vocab_new": ["Late", "Hurry up"],
+      "vocab_review": ["Never", "Early"],
+      "story": {
+        "en": "You are late! Hurry up, the trail is waiting!",
+        "es": "¡Llegas tarde! ¡Apúrate, el sendero te espera!"
+      },
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m15l10",
+      "title": "15.10: Espera un Momento",
+      "desc": "Pedir que esperen.",
+      "icon": "⌛",
+      "vocab_new": ["Clock", "Wait"],
+      "vocab_review": ["Late", "Hurry up"],
+      "story": {
+        "en": "Wait for me! The clock says it is late.",
+        "es": "¡Espera por mí! El reloj dice que es tarde."
+      },
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m15l11",
+      "title": "15.11: Mediodía y Medianoche",
+      "desc": "Horas especiales del día.",
+      "icon": "🕛",
+      "vocab_new": ["At noon", "At midnight"],
+      "vocab_review": ["The sun", "Night"],
+      "story": {
+        "en": "At noon the sun is high. At midnight the pond is quiet.",
+        "es": "Al mediodía el sol está alto. A medianoche el estanque está tranquilo."
+      },
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m15l12",
+      "title": "15.12: Me Despierto",
+      "desc": "Decir a qué hora despiertas.",
+      "icon": "⏰",
+      "vocab_new": ["I wake up at 7", "Wake up"],
+      "vocab_review": ["Early", "Always"],
+      "story": {
+        "en": "I wake up at 7. Do you wake up early too?",
+        "es": "Me despierto a las 7. ¿Tú también te despiertas temprano?"
+      },
+      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m15l13",
+      "title": "15.13: Repaso de la Hora",
+      "desc": "Repasa cómo preguntar y decir la hora.",
+      "icon": "🔁",
+      "vocab_new": [],
+      "vocab_review": ["What time is it?", "It is 3 o'clock", "It is half past four"],
+      "story": {
+        "en": "What time is it? It is half past four!",
+        "es": "¿Qué hora es? ¡Son las cuatro y media!"
+      },
+      "flow": ["story_moment", "echo_chamber", "picture_it", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m15l14",
+      "title": "15.14: Buenos Días y Buenas Noches",
+      "desc": "Repasa los saludos del día.",
+      "icon": "🌙",
+      "vocab_new": [],
+      "vocab_review": ["In the morning", "At night", "Good morning", "Good night"],
+      "story": {
+        "en": "In the morning, say good morning. At night, say good night.",
+        "es": "Por la mañana, di buenos días. De noche, di buenas noches."
+      },
+      "flow": ["story_moment", "echo_chamber", "picture_it", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m15l15",
+      "title": "15.15: Cada Día",
+      "desc": "Repasa la rutina.",
+      "icon": "📅",
+      "vocab_new": [],
+      "vocab_review": ["Today", "Every day", "Always", "Sometimes", "Never"],
+      "story": {
+        "en": "Every day I swim. I always smile. Sometimes I am late, but I never give up!",
+        "es": "Todos los días nado. Siempre sonrío. A veces llego tarde, ¡pero nunca me rindo!"
+      },
+      "flow": ["story_moment", "echo_chamber", "picture_it", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m15l16",
+      "title": "15.16: ¡Apúrate, Espera!",
+      "desc": "Repasa cómo apurar y pedir espera.",
+      "icon": "⏳",
+      "vocab_new": [],
+      "vocab_review": ["Late", "Hurry up", "Wait"],
+      "story": {
+        "en": "Hurry up! Wait for me!",
+        "es": "¡Apúrate! ¡Espérame!"
+      },
+      "flow": ["story_moment", "echo_chamber", "picture_it", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m15l17",
+      "title": "15.17: Ahora Son las Tres",
+      "desc": "Repasa el reloj y el tiempo.",
+      "icon": "⏰",
+      "vocab_new": [],
+      "vocab_review": ["Clock", "Time", "Now"],
+      "story": {
+        "en": "Now the clock says 3 o'clock. Time to go!",
+        "es": "Ahora el reloj marca las tres. ¡Hora de irnos!"
+      },
+      "flow": ["story_moment", "echo_chamber", "picture_it", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m15l18",
+      "title": "15.18: Mi Día en el Estanque",
+      "desc": "Repasa horas y rutinas.",
+      "icon": "🌅",
+      "vocab_new": [],
+      "vocab_review": ["I wake up at 7", "Frog", "At noon", "At midnight"],
+      "story": {
+        "en": "I wake up at 7. The frog swims at noon. At midnight the pond is quiet.",
+        "es": "Me despierto a las 7. El sapo nada al mediodía. A medianoche el estanque está tranquilo."
+      },
+      "flow": ["story_moment", "echo_chamber", "picture_it", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+    },
+    {
+      "id": "m15l19",
+      "title": "15.19: Ensayo de la Hora",
+      "desc": "Practica antes del guardián.",
+      "icon": "🎭",
+      "vocab_new": [],
+      "vocab_review": ["What time is it?", "It is half past four", "At night", "In the morning", "Time"],
+      "story": {
+        "en": "Practice telling the time before the guardian!",
+        "es": "¡Practica cómo decir la hora antes del guardián!"
+      },
+      "flow": ["story_moment", "echo_chamber", "speed_speak", "matching"]
+    },
+    {
+      "id": "m15l20",
+      "title": "15.20: El Guardián del Estanque",
+      "desc": "El jefe de la estación.",
+      "icon": "🌕",
+      "vocab_new": ["What time is it?", "It is half past four", "At night", "In the morning", "Time"],
+      "vocab_review": [],
+      "story": {
+        "en": "The pond guardian asks you the time! Show Moon what you have learned.",
+        "es": "¡El guardián del estanque te pregunta la hora! Muéstrale a Moon lo que aprendiste."
+      },
+      "flow": ["story_moment", "boss_battle"]
+    }
+  ],
+  "evaluations": [
+    {
+      "id": "m15_eval_1",
+      "title": "La Hora en el Estanque",
+      "preview": {
+        "en": "You meet the pond guardian. Tell the time, say when you do things, and say good night.",
+        "es": "Conoces al guardián del estanque. Di la hora, cuándo haces las cosas y despídete."
+      },
+      "lines": [
+        { "role": "moon", "en": "Hello! What time is it?", "es": "¡Hola! ¿Qué hora es?" },
+        { "role": "student", "en": "It is half past four.", "es": "Son las cuatro y media." },
+        { "role": "moon", "en": "Great! Do you wake up early?", "es": "¡Qué bien! ¿Te despiertas temprano?" },
+        { "role": "student", "en": "Yes, I wake up at 7 in the morning.", "es": "Sí, me despierto a las 7 de la mañana." },
+        { "role": "moon", "en": "And at night, do you sleep early?", "es": "¿Y de noche, duermes temprano?" },
+        { "role": "student", "en": "Sometimes. I never sleep late, Moon!", "es": "A veces. ¡Nunca duermo tarde, Moon!" },
+        { "role": "moon", "en": "Good! Hurry up, the trail is long!", "es": "¡Muy bien! ¡Apúrate, el sendero es largo!" },
+        { "role": "student", "en": "Wait for me! Good night, pond!", "es": "¡Espérame! ¡Buenas noches, estanque!" }
+      ]
+    }
+  ]
+}

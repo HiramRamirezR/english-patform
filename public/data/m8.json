@@ -1,236 +1,626 @@
 {
   "id": "m8",
-  "title": "Módulo 8: Los Desafíos del Bosque",
-  "description": "Expresa qué puedes y qué no puedes hacer en el bosque.",
+  "title": "Módulo 8: El Nido del Búho",
+  "description": "Habla de lo que puedes y no puedes hacer.",
   "lessons": [
     {
       "id": "m8l1",
-      "title": "8.1: Can Swim",
-      "desc": "Habilidades en el agua.",
-      "icon": "🏊",
-      "vocab_new": ["Can swim", "Swim"],
+      "title": "8.1: El Nido del Búho",
+      "desc": "Conoce al búho.",
+      "icon": "🦉",
+      "vocab_new": [
+        "Owl",
+        "Nest"
+      ],
       "vocab_review": [],
-      "story": { "en": "The river is cold! But I can swim!", "es": "¡El río está frío! ¡Pero puedo nadar!" },
-      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+      "story": {
+        "en": "Welcome to the Owl's Nest! Look, an owl. This is its nest.",
+        "es": "¡Bienvenido al Nido del Búho! Mira, un búho. Este es su nido."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m8l2",
-      "title": "8.2: Can't Fly",
-      "desc": "Lo que no podemos hacer.",
-      "icon": "🚫",
-      "vocab_new": ["Can't fly", "Fly"],
-      "vocab_review": ["Can swim", "Swim"],
-      "story": { "en": "Birds can fly. I can't fly!", "es": "Los pájaros pueden volar. ¡Yo no puedo volar!" },
-      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+      "title": "8.2: Puedo",
+      "desc": "Decir lo que puedes hacer.",
+      "icon": "💪",
+      "vocab_new": [
+        "I can",
+        "Swim"
+      ],
+      "vocab_review": [
+        "Owl"
+      ],
+      "story": {
+        "en": "I can swim in the river! Look, I can swim.",
+        "es": "¡Puedo nadar en el río! Mira, puedo nadar."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m8l3",
-      "title": "8.3: Can Climb",
-      "desc": "Subir montañas y árboles.",
-      "icon": "🧗",
-      "vocab_new": ["Can climb", "Climb"],
-      "vocab_review": ["Can't fly", "Fly"],
-      "story": { "en": "I can climb the mountain! It's high!", "es": "¡Puedo subir la montaña! ¡Es alta!" },
-      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+      "title": "8.3: No puedo",
+      "desc": "Decir lo que no puedes hacer.",
+      "icon": "🚫",
+      "vocab_new": [
+        "I can't",
+        "Fly"
+      ],
+      "vocab_review": [
+        "I can",
+        "Swim"
+      ],
+      "story": {
+        "en": "I can swim, but I can't fly. The owl can fly!",
+        "es": "Puedo nadar, pero no puedo volar. ¡El búho puede volar!"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m8l4",
-      "title": "8.4: Can Run",
-      "desc": "Correr por el bosque.",
+      "title": "8.4: ¿Puedes correr?",
+      "desc": "Preguntar si alguien puede hacer algo.",
       "icon": "🏃",
-      "vocab_new": ["Can run", "Run"],
-      "vocab_review": ["Can climb", "Climb"],
-      "story": { "en": "I can run fast in the forest!", "es": "¡Puedo correr rápido en el bosque!" },
-      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+      "vocab_new": [
+        "Can you run?",
+        "Run"
+      ],
+      "vocab_review": [
+        "I can't",
+        "Swim"
+      ],
+      "story": {
+        "en": "Can you run? I can run! Can you run with me?",
+        "es": "¿Puedes correr? ¡Puedo correr! ¿Puedes correr conmigo?"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m8l5",
-      "title": "8.5: Mini-Reto del Bosque",
-      "desc": "Primer reto de habilidades.",
-      "icon": "⭐",
-      "vocab_new": [],
-      "vocab_review": ["Can swim", "Can't fly", "Can climb", "Can run", "Swim", "Fly", "Climb", "Run"],
-      "story": { "en": "Time for your first forest challenge!", "es": "¡Hora de tu primer reto del bosque!" },
-      "flow": ["story_moment", "speed_speak", "matching", "boss_battle"]
+      "title": "8.5: Sí, puedo",
+      "desc": "Responder que sí.",
+      "icon": "✅",
+      "vocab_new": [
+        "Yes, I can",
+        "Climb"
+      ],
+      "vocab_review": [
+        "Can you run?",
+        "I can"
+      ],
+      "story": {
+        "en": "Can you climb the mountain? Yes, I can! I can climb!",
+        "es": "¿Puedes escalar la montaña? ¡Sí, puedo! ¡Puedo escalar!"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m8l6",
-      "title": "8.6: Can Walk",
-      "desc": "Caminar por senderos.",
-      "icon": "🚶",
-      "vocab_new": ["Can walk", "Walk"],
-      "vocab_review": ["Can run", "Run"],
-      "story": { "en": "I can walk on the path. Careful!", "es": "Puedo caminar en el sendero. ¡Cuidado!" },
-      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+      "title": "8.6: No, no puedo",
+      "desc": "Responder que no.",
+      "icon": "❌",
+      "vocab_new": [
+        "No, I can't",
+        "Jump"
+      ],
+      "vocab_review": [
+        "Yes, I can",
+        "Can you run?"
+      ],
+      "story": {
+        "en": "Can you jump over the river? No, I can't! It is too big.",
+        "es": "¿Puedes saltar el río? No, no puedo. ¡Es muy grande!"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m8l7",
-      "title": "8.7: Can Talk",
-      "desc": "Hablar con amigos del bosque.",
-      "icon": "🗣️",
-      "vocab_new": ["Can talk", "Talk"],
-      "vocab_review": ["Can walk", "Walk", "Can swim"],
-      "story": { "en": "I can talk to the animals! Hello, rabbit!", "es": "¡Puedo hablar con los animales! ¡Hola, conejo!" },
-      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+      "title": "8.7: Leer y cantar",
+      "desc": "Actividades tranquilas.",
+      "icon": "📖",
+      "vocab_new": [
+        "Read",
+        "Sing"
+      ],
+      "vocab_review": [
+        "I can",
+        "Can you run?"
+      ],
+      "story": {
+        "en": "I can read a book. I can sing a song! Can you sing?",
+        "es": "¡Puedo leer un libro! ¡Puedo cantar una canción! ¿Puedes cantar?"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m8l8",
-      "title": "8.8: Can Eat",
-      "desc": "Comer frutas del bosque.",
-      "icon": "🍎",
-      "vocab_new": ["Can eat", "Eat"],
-      "vocab_review": ["Can talk", "Talk", "Can't fly"],
-      "story": { "en": "I can eat apples from the tree. Yummy!", "es": "¡Puedo comer manzanas del árbol! ¡Rico!" },
-      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+      "title": "8.8: Bailar juntos",
+      "desc": "Hablar de bailar.",
+      "icon": "💃",
+      "vocab_new": [
+        "Dance",
+        "Can you dance?"
+      ],
+      "vocab_review": [
+        "Sing",
+        "I can"
+      ],
+      "story": {
+        "en": "Can you dance? I can dance! Let's dance together.",
+        "es": "¿Puedes bailar? ¡Puedo bailar! ¡Bailemos juntos!"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m8l9",
-      "title": "8.9: Can Drink",
-      "desc": "Beber agua del río.",
-      "icon": "💧",
-      "vocab_new": ["Can drink", "Drink"],
-      "vocab_review": ["Can eat", "Eat", "Can climb"],
-      "story": { "en": "I can drink water from the river. Fresh!", "es": "¡Puedo beber agua del río! ¡Fresca!" },
-      "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+      "title": "8.9: Cocinar",
+      "desc": "Habilidades en la cocina.",
+      "icon": "🍳",
+      "vocab_new": [
+        "Cook",
+        "I can cook"
+      ],
+      "vocab_review": [
+        "Dance",
+        "Read"
+      ],
+      "story": {
+        "en": "I can cook eggs and rice! Can you cook?",
+        "es": "¡Puedo cocinar huevos y arroz! ¿Puedes cocinar?"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m8l10",
-      "title": "8.10: Segundo Reto",
-      "desc": "Reto de habilidades avanzado.",
-      "icon": "⭐",
+      "title": "8.10: Repaso del Nido",
+      "desc": "Repasa lo que puedes hacer.",
+      "icon": "🔁",
       "vocab_new": [],
-      "vocab_review": ["Can swim", "Can't fly", "Can climb", "Can run", "Can walk", "Can talk", "Can eat", "Can drink", "Swim", "Fly", "Climb", "Run", "Walk", "Talk", "Eat", "Drink"],
-      "story": { "en": "Another forest challenge! Show what you can do!", "es": "¡Otro reto del bosque! ¡Muestra lo que puedes hacer!" },
-      "flow": ["story_moment", "speed_speak", "matching", "boss_battle"]
+      "vocab_review": [
+        "I can",
+        "I can't",
+        "Can you run?",
+        "Yes, I can",
+        "Swim",
+        "Climb"
+      ],
+      "story": {
+        "en": "Let's review! I can swim. I can't fly. Can you run? Yes, I can!",
+        "es": "¡Repasemos! Puedo nadar. No puedo volar. ¿Puedes correr? ¡Sí, puedo!"
+      },
+      "flow": [
+        "story_moment",
+        "echo_chamber",
+        "picture_it",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m8l11",
-      "title": "8.11: Rompecabezas I",
-      "desc": "Arma oraciones con Can.",
-      "icon": "🧩",
-      "vocab_new": ["Can jump", "Jump"],
-      "vocab_review": ["Can swim", "Can climb", "Can run", "Can eat"],
-      "story": { "en": "Put the words in order! I can jump!", "es": "¡Pon las palabras en orden! ¡Puedo saltar!" },
-      "flow": ["story_moment", "listen_click", "drag_and_drop", "echo_chamber", "fill_in_blank", "matching"]
+      "title": "8.11: ¿Me ayudas?",
+      "desc": "Pedir ayuda.",
+      "icon": "🤝",
+      "vocab_new": [
+        "Help",
+        "Can you help me?"
+      ],
+      "vocab_review": [
+        "Can you run?",
+        "I can't"
+      ],
+      "story": {
+        "en": "Can you help me? I can't find my key! Yes, I can help you.",
+        "es": "¿Me puedes ayudar? ¡No puedo encontrar mi llave! Sí, puedo ayudarte."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m8l12",
-      "title": "8.12: Rompecabezas II",
-      "desc": "Más oraciones con Can't.",
-      "icon": "🧩",
-      "vocab_new": ["Can't play", "Play"],
-      "vocab_review": ["Can jump", "Jump", "Can't fly", "Can walk", "Can drink"],
-      "story": { "en": "I can't play here. It's dangerous!", "es": "¡No puedo jugar aquí! ¡Es peligroso!" },
-      "flow": ["story_moment", "listen_click", "drag_and_drop", "echo_chamber", "fill_in_blank", "matching"]
+      "title": "8.12: Dibujar",
+      "desc": "Hablar de arte.",
+      "icon": "🎨",
+      "vocab_new": [
+        "Draw",
+        "I can draw"
+      ],
+      "vocab_review": [
+        "Read",
+        "Sing"
+      ],
+      "story": {
+        "en": "I can draw a bird. Look at my drawing! I can draw a big tree.",
+        "es": "Puedo dibujar un pájaro. ¡Mira mi dibujo! Puedo dibujar un árbol grande."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m8l13",
-      "title": "8.13: Traducción I",
-      "desc": "Piensa en inglés: ¿qué puedes hacer?",
-      "icon": "💡",
-      "vocab_new": ["River", "Mountain"],
-      "vocab_review": ["Can swim", "Can climb", "Can run", "Can eat", "Can drink"],
-      "story": { "en": "Think in English! What can you do?", "es": "¡Piensa en inglés! ¿Qué puedes hacer?" },
-      "flow": ["story_moment", "listen_click", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+      "title": "8.13: Inglés",
+      "desc": "Decir que hablas inglés.",
+      "icon": "🗣️",
+      "vocab_new": [
+        "English",
+        "I can speak English"
+      ],
+      "vocab_review": [
+        "I can",
+        "Talk"
+      ],
+      "story": {
+        "en": "I can speak English! Hello, Moon! Let's talk.",
+        "es": "¡Puedo hablar inglés! ¡Hola, Moon! Hablemos."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m8l14",
-      "title": "8.14: Traducción II",
-      "desc": "Más traducciones de habilidades.",
-      "icon": "💡",
-      "vocab_new": ["Cave", "Bridge"],
-      "vocab_review": ["River", "Mountain", "Can walk", "Can talk", "Can't fly", "Can jump"],
-      "story": { "en": "I can cross the bridge! Be careful in the cave!", "es": "¡Puedo cruzar el puente! ¡Ten cuidado en la cueva!" },
-      "flow": ["story_moment", "listen_click", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
+      "title": "8.14: Soy bueno en",
+      "desc": "Hablar de lo que se te da bien.",
+      "icon": "⭐",
+      "vocab_new": [
+        "I am good at",
+        "Math"
+      ],
+      "vocab_review": [
+        "I can",
+        "English"
+      ],
+      "story": {
+        "en": "I am good at math! I can count to ten.",
+        "es": "¡Soy bueno en matemáticas! Puedo contar hasta diez."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m8l15",
-      "title": "8.15: El Gran Ensamblaje",
-      "desc": "Une todo: habilidades y lugares.",
-      "icon": "🏛️",
-      "vocab_new": ["Dangerous", "Safe"],
-      "vocab_review": ["Can swim", "Can't fly", "Can climb", "Can run", "Can walk", "Can talk", "Can eat", "Can drink", "Can jump", "Can't play", "River", "Mountain", "Cave", "Bridge"],
-      "story": { "en": "The forest is big! Some places are safe, some are dangerous. What can you do?", "es": "¡El bosque es grande! Algunos lugares son seguros, otros peligrosos. ¿Qué puedes hacer?" },
-      "flow": ["story_moment", "listen_click", "echo_chamber", "drag_and_drop", "fill_in_blank", "matching"]
+      "title": "8.15: Correr rápido",
+      "desc": "Velocidad y habilidades.",
+      "icon": "⚡",
+      "vocab_new": [
+        "I can run fast"
+      ],
+      "vocab_review": [
+        "Run",
+        "Can you run?"
+      ],
+      "story": {
+        "en": "I can run fast! Can you run fast too?",
+        "es": "¡Puedo correr rápido! ¿Tú también puedes correr rápido?"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m8l16",
-      "title": "8.16: Echo Continuo: Abilities",
-      "desc": "Repite habilidades sin pausa.",
-      "icon": "🔁",
-      "vocab_new": [],
-      "vocab_review": ["Can swim", "Can climb", "Can run", "Can walk", "Can talk", "Can eat", "Can drink", "Can jump"],
-      "story": { "en": "Repeat the abilities! Fast and clear!", "es": "¡Repite las habilidades! ¡Rápido y claro!" },
-      "flow": ["story_moment", "echo_chamber", "speed_speak", "memory_flip", "matching", "boss_battle"]
+      "title": "8.16: Nadar en el río",
+      "desc": "Seguridad en el agua.",
+      "icon": "🏊",
+      "vocab_new": [
+        "River",
+        "Can you swim?"
+      ],
+      "vocab_review": [
+        "Swim",
+        "Yes, I can"
+      ],
+      "story": {
+        "en": "Can you swim in the river? Careful! Yes, I can swim.",
+        "es": "¿Puedes nadar en el río? ¡Cuidado! Sí, puedo nadar."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m8l17",
-      "title": "8.17: Echo Continuo: Can't",
-      "desc": "Di lo que no puedes hacer.",
-      "icon": "🔁",
-      "vocab_new": [],
-      "vocab_review": ["Can't fly", "Can't play", "Dangerous", "Safe", "River", "Mountain", "Cave", "Bridge"],
-      "story": { "en": "Say what you can't do! Be careful!", "es": "¡Di lo que no puedes hacer! ¡Ten cuidado!" },
-      "flow": ["story_moment", "echo_chamber", "speed_speak", "memory_flip", "matching", "boss_battle"]
+      "title": "8.17: Volar",
+      "desc": "Hablar de pájaros.",
+      "icon": "🐦",
+      "vocab_new": [
+        "Bird",
+        "Can a bird fly?"
+      ],
+      "vocab_review": [
+        "Fly",
+        "I can't"
+      ],
+      "story": {
+        "en": "Can a bird fly? Yes, it can! But I can't fly.",
+        "es": "¿Puede volar un pájaro? ¡Sí, puede! Pero yo no puedo volar."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m8l18",
-      "title": "8.18: Echo Continuo: Full Challenge",
-      "desc": "Todo junto: habilidades y lugares.",
-      "icon": "🔁",
-      "vocab_new": [],
-      "vocab_review": ["Can swim", "Can't fly", "Can climb", "Can run", "Can walk", "Can talk", "Can eat", "Can drink", "Can jump", "Can't play", "River", "Mountain", "Cave", "Bridge", "Dangerous", "Safe"],
-      "story": { "en": "The forest is calling! What can you do everywhere?", "es": "¡El bosque te llama! ¿Qué puedes hacer en todas partes?" },
-      "flow": ["story_moment", "echo_chamber", "speed_speak", "memory_flip", "matching", "boss_battle"]
+      "title": "8.18: ¡Genial!",
+      "desc": "Conversación en el nido.",
+      "icon": "🎉",
+      "vocab_new": [
+        "Let's go",
+        "Great!"
+      ],
+      "vocab_review": [
+        "Can you run?",
+        "Yes, I can",
+        "I can't",
+        "Climb"
+      ],
+      "story": {
+        "en": "Great! Let's go! Can you climb the tree? Yes, I can!",
+        "es": "¡Genial! ¡Vamos! ¿Puedes trepar el árbol? ¡Sí, puedo!"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m8l19",
-      "title": "8.19: Rehearsal",
-      "desc": "Ensayo general del bosque.",
+      "title": "8.19: Ensayo General",
+      "desc": "Practica antes del guardián.",
       "icon": "🎭",
       "vocab_new": [],
-      "vocab_review": ["Can swim", "Can't fly", "Can climb", "Can run", "Can walk", "Can talk", "Can eat", "Can drink", "Can jump", "Can't play", "River", "Mountain", "Cave", "Bridge", "Dangerous", "Safe"],
-      "story": { "en": "Get ready for the forest adventure!", "es": "¡Prepárate para la aventura del bosque!" },
-      "flow": ["story_moment", "listen_click", "echo_chamber", "memory_flip", "matching", "boss_battle"]
+      "vocab_review": [
+        "I can",
+        "I can't",
+        "Can you run?",
+        "Yes, I can",
+        "No, I can't",
+        "Swim"
+      ],
+      "story": {
+        "en": "Practice everything you can do before the guardian! Can you swim? Yes, I can!",
+        "es": "¡Practica todo lo que puedes hacer antes del guardián! ¿Puedes nadar? ¡Sí, puedo!"
+      },
+      "flow": [
+        "story_moment",
+        "echo_chamber",
+        "picture_it",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
     },
     {
       "id": "m8l20",
-      "title": "8.20: 🌲 La Fogata — What Can You Do?",
-      "desc": "Roleplay: ¿qué puedes hacer en el bosque?",
-      "icon": "🌲",
-      "vocab_new": [],
-      "vocab_review": ["Can swim", "Can't fly", "Can climb", "Can run", "Can walk", "Can talk", "Can eat", "Can drink", "Can jump", "Can't play", "River", "Mountain", "Cave", "Bridge", "Dangerous", "Safe"],
-      "story": { "en": "Welcome to the forest campfire! Tell Moon what you can and can't do in the forest!", "es": "¡Bienvenido a la fogata del bosque! ¡Dile a Moon lo que puedes y no puedes hacer en el bosque!" },
-      "flow": ["story_moment", "listen_click", "echo_chamber", "memory_flip", "matching", "boss_battle"]
+      "title": "8.20: El Guardián del Nido",
+      "desc": "El jefe de la estación.",
+      "icon": "🦉",
+      "vocab_new": [
+        "I can",
+        "I can't",
+        "Can you run?",
+        "Yes, I can",
+        "Swim"
+      ],
+      "vocab_review": [],
+      "story": {
+        "en": "The owl guardian is ready. Show Moon what you can do!",
+        "es": "El guardián búho está listo. ¡Muéstrale a Moon lo que puedes hacer!"
+      },
+      "flow": [
+        "story_moment",
+        "boss_battle"
+      ]
     }
   ],
   "evaluations": [
     {
       "id": "m8_eval_1",
-      "title": "Evaluación M8: Forest Challenges",
+      "title": "Conversación en el Nido del Búho",
       "preview": {
-        "en": "You and Moon are at the forest campfire! Talk about what you can and can't do in the forest.",
-        "es": "¡Tú y Moon están en la fogata del bosque! Hablen sobre lo que pueden y no pueden hacer en el bosque."
+        "en": "You are at the Owl's Nest. Moon asks what you can do. Tell what you can and can't do.",
+        "es": "Estás en el Nido del Búho. Moon te pregunta qué puedes hacer. Di qué puedes hacer y qué no."
       },
       "lines": [
-        { "role": "moon", "en": "Welcome to the forest campfire! Let's talk about what you can do!", "es": "¡Bienvenido a la fogata del bosque! ¡Hablemos de lo que puedes hacer!" },
-        { "role": "student", "en": "(Greet Moon and say you are happy!)", "es": "(Saluda a Moon y di que estás feliz.)" },
-        { "role": "moon", "en": "Can you swim in the river?", "es": "¿Puedes nadar en el río?" },
-        { "role": "student", "en": "(Say: Yes, I can swim! The water is cold!)", "es": "(Di: Sí, ¡puedo nadar! ¡El agua está fría!)" },
-        { "role": "moon", "en": "Can you fly like a bird?", "es": "¿Puedes volar como un pájaro?" },
-        { "role": "student", "en": "(Say: No, I can't fly! I am not a bird!)", "es": "(Di: No, ¡no puedo volar! ¡No soy un pájaro!)" },
-        { "role": "moon", "en": "Can you climb the big mountain?", "es": "¿Puedes subir la montaña grande?" },
-        { "role": "student", "en": "(Say: Yes, I can climb! It is high!)", "es": "(Di: Sí, ¡puedo subir! ¡Es alta!)" },
-        { "role": "moon", "en": "Can you eat apples from the tree?", "es": "¿Puedes comer manzanas del árbol?" },
-        { "role": "student", "en": "(Say: Yes, I can eat! Apples are yummy!)", "es": "(Di: Sí, ¡puedo comer! ¡Las manzanas son ricas!)" },
-        { "role": "moon", "en": "Can you jump over the bridge?", "es": "¿Puedes saltar sobre el puente?" },
-        { "role": "student", "en": "(Say: Yes, I can jump! I am careful!)", "es": "(Di: Sí, ¡puedo saltar! ¡Tengo cuidado!)" },
-        { "role": "moon", "en": "Can you play in the dangerous cave?", "es": "¿Puedes jugar en la cueva peligrosa?" },
-        { "role": "student", "en": "(Say: No, I can't play there! It is dangerous!)", "es": "(Di: No, ¡no puedo jugar ahí! ¡Es peligrosa!)" },
-        { "role": "moon", "en": "What can you do in the forest?", "es": "¿Qué puedes hacer en el bosque?" },
-        { "role": "student", "en": "(Say: I can swim, climb, run, and eat! I can't fly!)", "es": "(Di: Puedo nadar, subir, correr y comer. ¡No puedo volar!)" },
-        { "role": "moon", "en": "Wonderful! You know all the forest challenges. Thank you!", "es": "¡Maravilloso! Conoces todos los desafíos del bosque. ¡Gracias!" },
-        { "role": "student", "en": "(Say goodbye and thank Moon for the adventure!)", "es": "(Despídete y agradece a Moon por la aventura.)" }
+        {
+          "role": "moon",
+          "en": "Welcome to the Owl's Nest! Can you climb?",
+          "es": "¡Bienvenido al Nido del Búho! ¿Puedes escalar?"
+        },
+        {
+          "role": "student",
+          "en": "Yes, I can! I can climb trees. Can you swim?",
+          "es": "¡Sí, puedo! Puedo trepar árboles. ¿Puedes nadar?"
+        },
+        {
+          "role": "moon",
+          "en": "No, I can't swim. Can you run fast?",
+          "es": "No, no puedo nadar. ¿Puedes correr rápido?"
+        },
+        {
+          "role": "student",
+          "en": "Yes, I can run fast! I can't fly, though.",
+          "es": "¡Sí, puedo correr rápido! Pero no puedo volar."
+        },
+        {
+          "role": "moon",
+          "en": "That's fine! The owl can fly. Can you help me?",
+          "es": "¡No pasa nada! El búho puede volar. ¿Me puedes ayudar?"
+        },
+        {
+          "role": "student",
+          "en": "Yes, I can help you! Let's go!",
+          "es": "¡Sí, puedo ayudarte! ¡Vamos!"
+        },
+        {
+          "role": "moon",
+          "en": "Great! Thank you, [your name].",
+          "es": "¡Genial! Gracias, [tu nombre]."
+        },
+        {
+          "role": "student",
+          "en": "Thank you, Moon! I can do it!",
+          "es": "¡Gracias, Moon! ¡Puedo hacerlo!"
+        }
       ]
     }
   ]

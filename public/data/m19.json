@@ -1,0 +1,655 @@
+{
+  "id": "m19",
+  "title": "Módulo 19: La Antigua Fogata",
+  "description": "Di lo que piensas y lo que sientes sobre lo que vives.",
+  "lessons": [
+    {
+      "id": "m19l1",
+      "title": "19.1: Creo que es divertido",
+      "desc": "Dar tu primera opinión.",
+      "icon": "💬",
+      "vocab_new": [
+        "I think",
+        "Fun"
+      ],
+      "vocab_review": [],
+      "story": {
+        "en": "The campfire is ready. I think this is fun!",
+        "es": "La fogata está lista. ¡Creo que esto es divertido!"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m19l2",
+      "title": "19.2: Me siento feliz",
+      "desc": "Hablar de cómo te sientes.",
+      "icon": "💭",
+      "vocab_new": [
+        "I feel",
+        "Trip"
+      ],
+      "vocab_review": [
+        "I think",
+        "Fun"
+      ],
+      "story": {
+        "en": "I feel happy about the trip!",
+        "es": "¡Me siento feliz por el viaje!"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m19l3",
+      "title": "19.3: Me gusta",
+      "desc": "Decir que algo te gusta.",
+      "icon": "❤️",
+      "vocab_new": [
+        "I like it",
+        "Great"
+      ],
+      "vocab_review": [
+        "I feel",
+        "Warm",
+        "Happy"
+      ],
+      "story": {
+        "en": "The fire is warm. I like it! This is great!",
+        "es": "El fuego está cálido. ¡Me gusta! ¡Esto es genial!"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m19l4",
+      "title": "19.4: No lo creo",
+      "desc": "Opinar sin estar de acuerdo.",
+      "icon": "🙅",
+      "vocab_new": [
+        "I don't think so",
+        "Boring"
+      ],
+      "vocab_review": [
+        "Fun",
+        "I think",
+        "I like it"
+      ],
+      "story": {
+        "en": "Is this boring? I don't think so!",
+        "es": "¿Esto es aburrido? ¡No lo creo!"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m19l5",
+      "title": "19.5: Qué hermoso",
+      "desc": "Opinar sobre paisajes.",
+      "icon": "🌸",
+      "vocab_new": [
+        "Beautiful",
+        "Mountain"
+      ],
+      "vocab_review": [
+        "I feel",
+        "I like it"
+      ],
+      "story": {
+        "en": "Look at the mountain! It is beautiful.",
+        "es": "¡Mira la montaña! Es hermosa."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m19l6",
+      "title": "19.6: Buena idea",
+      "desc": "Aceptar una propuesta.",
+      "icon": "💡",
+      "vocab_new": [
+        "Good idea",
+        "Bad"
+      ],
+      "vocab_review": [
+        "I think",
+        "Great",
+        "Today"
+      ],
+      "story": {
+        "en": "Let's go outside? Good idea! The weather is bad today.",
+        "es": "¿Vamos afuera? ¡Buena idea! Hoy el clima está malo."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m19l7",
+      "title": "19.7: Me encanta",
+      "desc": "Decir que algo te encanta.",
+      "icon": "😍",
+      "vocab_new": [
+        "I love it",
+        "Love"
+      ],
+      "vocab_review": [
+        "I like it",
+        "Great",
+        "Fun"
+      ],
+      "story": {
+        "en": "I love the campfire! I love it so much!",
+        "es": "¡Me encanta la fogata! ¡Me encanta mucho!"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m19l8",
+      "title": "19.8: ¿Qué piensas?",
+      "desc": "Preguntar la opinión de alguien.",
+      "icon": "🧐",
+      "vocab_new": [
+        "What do you think?",
+        "Tell me"
+      ],
+      "vocab_review": [
+        "I think",
+        "I love it",
+        "Fun"
+      ],
+      "story": {
+        "en": "The fire is great. What do you think? Tell me!",
+        "es": "El fuego es genial. ¿Qué piensas? ¡Cuéntame!"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m19l9",
+      "title": "19.9: Yo también",
+      "desc": "Estar de acuerdo con alguien.",
+      "icon": "🙌",
+      "vocab_new": [
+        "I agree",
+        "Me too"
+      ],
+      "vocab_review": [
+        "Fun",
+        "I think",
+        "I love it"
+      ],
+      "story": {
+        "en": "This is so fun! Me too! I agree.",
+        "es": "¡Qué divertido! ¡Yo también! Estoy de acuerdo."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m19l10",
+      "title": "19.10: Demasiado frío",
+      "desc": "Decir que algo es demasiado.",
+      "icon": "🌊",
+      "vocab_new": [
+        "Too much",
+        "Lake"
+      ],
+      "vocab_review": [
+        "Don't like",
+        "Cold",
+        "I don't think so"
+      ],
+      "story": {
+        "en": "The lake is cold! It is too much for me.",
+        "es": "¡El lago está frío! Es demasiado para mí."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m19l11",
+      "title": "19.11: La fogata",
+      "desc": "Hablar de la fogata.",
+      "icon": "🔥",
+      "vocab_new": [
+        "Campfire",
+        "Smoke"
+      ],
+      "vocab_review": [
+        "Fun",
+        "I like it",
+        "Big"
+      ],
+      "story": {
+        "en": "The campfire is warm. The smoke is big!",
+        "es": "La fogata está cálida. ¡El humo es grande!"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m19l12",
+      "title": "19.12: Una historia",
+      "desc": "Contar algo que recuerdas.",
+      "icon": "📜",
+      "vocab_new": [
+        "Story",
+        "Remember"
+      ],
+      "vocab_review": [
+        "Tell me",
+        "Campfire",
+        "I feel"
+      ],
+      "story": {
+        "en": "Tell me a story! I remember this campfire.",
+        "es": "¡Cuéntame una historia! Recuerdo esta fogata."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m19l13",
+      "title": "19.13: El mejor viaje",
+      "desc": "Comparar con lo de antes.",
+      "icon": "🥇",
+      "vocab_new": [
+        "Better",
+        "The best"
+      ],
+      "vocab_review": [
+        "Trip",
+        "Great",
+        "Fun"
+      ],
+      "story": {
+        "en": "This is the best trip! Today is better than yesterday.",
+        "es": "¡Este es el mejor viaje! Hoy es mejor que ayer."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m19l14",
+      "title": "19.14: En mi opinión",
+      "desc": "Dar tu opinión con más firmeza.",
+      "icon": "🧐",
+      "vocab_new": [
+        "In my opinion",
+        "Honestly"
+      ],
+      "vocab_review": [
+        "Great",
+        "I love it",
+        "Fun"
+      ],
+      "story": {
+        "en": "In my opinion, this camp is great. Honestly, I love it!",
+        "es": "En mi opinión, este campamento es genial. Sinceramente, me encanta."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m19l15",
+      "title": "19.15: Relajado y con sueño",
+      "desc": "Cómo te sientes al final del día.",
+      "icon": "😌",
+      "vocab_new": [
+        "Relaxed",
+        "Sleepy"
+      ],
+      "vocab_review": [
+        "I feel",
+        "Tired",
+        "Happy"
+      ],
+      "story": {
+        "en": "I feel relaxed by the fire. I feel sleepy, too!",
+        "es": "Me siento relajado junto al fuego. ¡También tengo sueño!"
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m19l16",
+      "title": "19.16: Repaso de opiniones",
+      "desc": "Repasa lo que piensas.",
+      "icon": "🗨️",
+      "vocab_new": [],
+      "vocab_review": [
+        "What do you think?",
+        "I think",
+        "Great",
+        "I feel",
+        "I like it",
+        "Fun"
+      ],
+      "story": {
+        "en": "What do you think of the trip? I think it is great! I feel happy.",
+        "es": "¿Qué piensas del viaje? ¡Creo que es genial! Me siento feliz."
+      },
+      "flow": [
+        "story_moment",
+        "echo_chamber",
+        "picture_it",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m19l17",
+      "title": "19.17: Un día perfecto",
+      "desc": "Describir un buen día.",
+      "icon": "🌈",
+      "vocab_new": [
+        "Perfect",
+        "Day"
+      ],
+      "vocab_review": [
+        "Today",
+        "I feel",
+        "Great"
+      ],
+      "story": {
+        "en": "Today is a perfect day! I feel great.",
+        "es": "¡Hoy es un día perfecto! Me siento genial."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m19l18",
+      "title": "19.18: Yo tampoco",
+      "desc": "Estar de acuerdo con una negación.",
+      "icon": "🙅",
+      "vocab_new": [
+        "Me neither"
+      ],
+      "vocab_review": [
+        "Don't like",
+        "Cold",
+        "I think",
+        "Perfect",
+        "I agree"
+      ],
+      "story": {
+        "en": "I don't like the cold. Me neither! I think the fire is perfect.",
+        "es": "No me gusta el frío. ¡Yo tampoco! Creo que la fogata es perfecta."
+      },
+      "flow": [
+        "story_moment",
+        "listen_click",
+        "echo_chamber",
+        "picture_it",
+        "interstitial_moon",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m19l19",
+      "title": "19.19: Ensayo de opiniones",
+      "desc": "Repasa todo antes del guardián.",
+      "icon": "🎭",
+      "vocab_new": [],
+      "vocab_review": [
+        "I think",
+        "I feel",
+        "I like it",
+        "I don't think so",
+        "What do you think?",
+        "Tell me"
+      ],
+      "story": {
+        "en": "Practice your opinions! What do you think? Tell me! I think it is fun.",
+        "es": "¡Practica tus opiniones! ¿Qué piensas? ¡Cuéntame! Creo que es divertido."
+      },
+      "flow": [
+        "story_moment",
+        "echo_chamber",
+        "picture_it",
+        "echo_chamber_translation",
+        "speed_speak",
+        "memory_flip",
+        "matching"
+      ]
+    },
+    {
+      "id": "m19l20",
+      "title": "19.20: El Guardián de la Fogata",
+      "desc": "El jefe de la estación.",
+      "icon": "🔥",
+      "vocab_new": [
+        "I think",
+        "I feel",
+        "I like it",
+        "I don't think so",
+        "Fun"
+      ],
+      "vocab_review": [
+        "Campfire",
+        "Story"
+      ],
+      "story": {
+        "en": "The guardian of the campfire asks: What do you think? Answer with your opinion!",
+        "es": "El guardián de la fogata pregunta: ¿Qué piensas? ¡Responde con tu opinión!"
+      },
+      "flow": [
+        "story_moment",
+        "boss_battle"
+      ]
+    }
+  ],
+  "evaluations": [
+    {
+      "id": "m19_eval_1",
+      "title": "Conversación de opiniones",
+      "preview": {
+        "en": "You are at the campfire with Moon. Share what you think, what you feel, and what you like.",
+        "es": "Estás en la fogata con Moon. Comparte lo que piensas, lo que sientes y lo que te gusta."
+      },
+      "lines": [
+        {
+          "role": "moon",
+          "en": "Welcome to the campfire! What do you think of the trip?",
+          "es": "¡Bienvenido a la fogata! ¿Qué piensas del viaje?"
+        },
+        {
+          "role": "student",
+          "en": "I think it is fun! I feel happy about the trip.",
+          "es": "¡Creo que es divertido! Me siento feliz por el viaje."
+        },
+        {
+          "role": "moon",
+          "en": "I love the campfire too. Do you like it?",
+          "es": "Yo también amo la fogata. ¿Te gusta?"
+        },
+        {
+          "role": "student",
+          "en": "Yes, I like it! It is great.",
+          "es": "¡Sí, me gusta! Es genial."
+        },
+        {
+          "role": "moon",
+          "en": "The lake is cold. Don't you think so?",
+          "es": "El lago está frío. ¿No lo crees?"
+        },
+        {
+          "role": "student",
+          "en": "I don't think so. The lake is beautiful!",
+          "es": "No lo creo. ¡El lago es hermoso!"
+        },
+        {
+          "role": "moon",
+          "en": "Tell me more. How do you feel now?",
+          "es": "Cuéntame más. ¿Cómo te sientes ahora?"
+        },
+        {
+          "role": "student",
+          "en": "I feel relaxed and sleepy.",
+          "es": "Me siento relajado y con sueño."
+        },
+        {
+          "role": "moon",
+          "en": "Good night, my friend!",
+          "es": "¡Buenas noches, amigo!"
+        },
+        {
+          "role": "student",
+          "en": "Good night, Moon! Thank you for the campfire!",
+          "es": "¡Buenas noches, Moon! ¡Gracias por la fogata!"
+        }
+      ]
+    }
+  ]
+}

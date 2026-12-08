@@ -1760,6 +1760,19 @@ body {
     color: #bbf7d0;
 }
 
+/* El signo de interrogación desaparece cuando la tarjeta está volteada */
+.memory-card.flipped .memory-card-front,
+.memory-card.matched .memory-card-front {
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.1s ease, visibility 0s linear 0.1s;
+}
+
+.memory-emoji {
+    font-size: clamp(3rem, 11vw, 4.4rem);
+    line-height: 1;
+}
+
 .memory-card:hover:not(.matched):not(.flipped) .memory-card-front {
     transform: scale(1.04);
     border-color: rgba(34, 197, 94, 0.5);

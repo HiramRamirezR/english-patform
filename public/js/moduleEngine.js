@@ -1764,7 +1764,7 @@ export class MoonsforestEngine {
             card.innerHTML = `
                 <div class="memory-card-inner">
                     <div class="memory-card-front">❓</div>
-                    <div class="memory-card-back">${item.content}</div>
+                    <div class="memory-card-back">${item.type === 'emoji' ? `<span class="memory-emoji">${item.content}</span>` : item.content}</div>
                 </div>
             `;
 

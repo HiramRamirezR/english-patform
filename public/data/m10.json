@@ -30,7 +30,7 @@
       "icon": "👫",
       "vocab_new": ["We like", "They like"],
       "vocab_review": ["He likes", "She likes"],
-      "story": { "en": "We like the forest. They like the campfire. Everyone is happy!", "es": "¡Nos gusta el bosque. A ellos les gusta la fogata. Todos están felices!" },
+      "story": { "en": "We like the forest. They like the campfire. Everyone is happy!", "es": "¡Nos gusta el bosque. A ellos les gusta la fogata. ¡Todos están felices!" },
       "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
     },
     {
@@ -90,7 +90,7 @@
       "icon": "🎪",
       "vocab_new": [],
       "vocab_review": ["I like", "I want", "I know", "I see", "I hear", "I eat", "I drink", "I live"],
-      "story": { "en": "The forest is alive! Everyone likes, wants, eats, drinks!", "es": "¡El bosque está vivo! A todos les gusta, quieren, comen, beben!" },
+      "story": { "en": "The forest is alive! Everyone likes, wants, eats, drinks!", "es": "¡El bosque está vivo! ¡A todos les gusta, quieren, comen, beben!" },
       "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
     },
     {

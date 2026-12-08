@@ -489,7 +489,7 @@
     {
       "id": "m1l10",
       "title": "1.10: Segundo Reto",
-      "desc": "¿Quién eres tú?.",
+      "desc": "¿Quién eres tú?",
       "icon": "🧗",
       "vocab_new": [
         "You are happy",
@@ -562,9 +562,7 @@
       "vocab_review": [
         "Happy",
         "Sad",
-        "Boy"
-      ],
-      "vocab_review": [
+        "Boy",
         "Moon",
         "Morning"
       ],

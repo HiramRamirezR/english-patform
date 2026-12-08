@@ -20,7 +20,8 @@ export async function startSubscription(userId, userName, email) {
                         <div style="font-size: 0.85rem; color: #94a3b8;">MXN al mes</div>
                     </div>
                     <ul style="list-style: none; padding: 0; margin: 0; font-size: 0.85rem; color: #475569;">
-                        <li style="padding: 0.3rem 0;">🎙️ <strong>4 evaluaciones al mes</strong> con feedback personalizado</li>
+                        <li style="padding: 0.3rem 0;">🎙️ <strong>Evaluación mensual en vivo</strong> con un maestro</li>
+                        <li style="padding: 0.3rem 0;">📩 <strong>Evaluaciones semanales asíncronas</strong> con feedback personalizado</li>
                         <li style="padding: 0.3rem 0;">🗂️ Avance progresivo por módulos</li>
                         <li style="padding: 0.3rem 0;">📊 Tu progreso guardado para siempre</li>
                         <li style="padding: 0.3rem 0;">🔄 Cancela cuando quieras</li>

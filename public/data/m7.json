@@ -302,8 +302,8 @@
         "School"
       ],
       "story": {
-        "en": "After school, I do my homework. Then Moon and I play.",
-        "es": "Después de la escuela, hago mi tarea. Luego Moon y yo jugamos."
+        "en": "When I get home, I do my homework. Then Moon and I play.",
+        "es": "Cuando llego a casa, hago mi tarea. Luego Moon y yo jugamos."
       },
       "flow": [
         "story_moment",
@@ -332,7 +332,7 @@
       ],
       "story": {
         "en": "After school, I play soccer with my friend.",
-        "es": "Después de la escuela, juego fútbol con mi amigo."
+        "es": "Después de la escuela, juego al fútbol con mi amigo."
       },
       "flow": [
         "story_moment",

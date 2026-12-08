@@ -232,8 +232,8 @@
       "vocab_new": [],
       "vocab_review": ["Homework", "Dinner", "Friend", "Food"],
       "story": {
-        "en": "After my homework, I cooked food with my friend.",
-        "es": "Después de mi tarea, cociné comida con mi amigo."
+        "en": "After I did my homework, I cooked food with my friend.",
+        "es": "Después de hacer mi tarea, cociné comida con mi amigo."
       },
       "flow": ["story_moment", "echo_chamber", "picture_it", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
     },

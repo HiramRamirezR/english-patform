@@ -1,6 +1,7 @@
 import { auth, db, getEffectiveUser } from './auth.js';
 import { onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-auth.js";
 import { doc, getDoc } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore.js";
+import { maybePlayStory } from './storyScene.js';
 
 document.addEventListener('DOMContentLoaded', async () => {
     const urlParams = new URLSearchParams(window.location.search);
@@ -181,6 +182,12 @@ document.addEventListener('DOMContentLoaded', async () => {
                 `;
 
                 mapPath.appendChild(node);
+            });
+
+            // Historia entre módulos (se muestra una sola vez por alumno)
+            const finishedModule = completedLessons.includes(`${moduleId}l20`);
+            maybePlayStory({ uid: effectiveUid, moduleId, moduleCompleted: finishedModule }).catch(err => {
+                console.warn('No se pudo mostrar la historia:', err);
             });
 
         } catch (error) {

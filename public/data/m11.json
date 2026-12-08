@@ -428,7 +428,7 @@
       ],
       "story": {
         "en": "Hi, friend! I have two friends here.",
-        "es": "¡Hola, amigo! Aquí tengo dos amigos."
+        "es": "¡Hola, amigo/a! Aquí tengo dos amigos."
       },
       "flow": [
         "story_moment",
@@ -516,7 +516,7 @@
       ],
       "story": {
         "en": "Count your friends. Each friend has a hat!",
-        "es": "Cuenta a tus amigos. ¡Cada amigo tiene un sombrero!"
+        "es": "Cuenta a tus amigos. ¡Cada amigo/a tiene un sombrero!"
       },
       "flow": [
         "story_moment",
@@ -626,8 +626,8 @@
         },
         {
           "role": "student",
-          "en": "Oh no! Let's count again: one, two, three!",
-          "es": "¡Oh no! ¡Contemos otra vez: uno, dos, tres!"
+          "en": "Zero? Let's count together: one, two, three!",
+          "es": "¿Cero? ¡Contemos juntos: uno, dos, tres!"
         }
       ]
     }

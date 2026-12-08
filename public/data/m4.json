@@ -181,7 +181,7 @@
       "vocab_review": ["Ready", "Yes", "No", "Let's go"],
       "story": {
         "en": "Are you ready? Yes, I am ready! Let's go!",
-        "es": "¿Estás listo? ¡Sí, estoy listo! ¡Vamos!"
+        "es": "¿Estás listo/a? ¡Sí, estoy listo/a! ¡Vamos!"
       },
       "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
     },
@@ -220,7 +220,7 @@
       "vocab_review": ["Who is", "What is your name?", "How old are you?", "Is it", "Are you ready?"],
       "story": {
         "en": "Who is that? What is your name? How old are you? Are you ready?",
-        "es": "¿Quién es ese? ¿Cuál es tu nombre? ¿Cuántos años tienes? ¿Estás listo?"
+        "es": "¿Quién es ese? ¿Cuál es tu nombre? ¿Cuántos años tienes? ¿Estás listo/a?"
       },
       "flow": ["story_moment", "echo_chamber", "picture_it", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
     },
@@ -336,12 +336,12 @@
         {
           "role": "moon",
           "en": "Let's go! Are you ready?",
-          "es": "¡Vamos! ¿Estás listo?"
+          "es": "¡Vamos! ¿Estás listo/a?"
         },
         {
           "role": "student",
           "en": "Yes, I am ready! Let's go!",
-          "es": "¡Sí, estoy listo! ¡Vamos!"
+          "es": "¡Sí, estoy listo/a! ¡Vamos!"
         }
       ]
     }

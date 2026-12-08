@@ -161,7 +161,7 @@
       ],
       "story": {
         "en": "Look at the mushrooms! They are in a circle.",
-        "es": "¡Mira los hongos! Están en círculo."
+        "es": "¡Mira los hongos! Están en un círculo."
       },
       "flow": [
         "story_moment",
@@ -513,7 +513,7 @@
       ],
       "story": {
         "en": "In the cave, there is a gem and a knife!",
-        "es": "En la cueva hay una gema y un cuchillo."
+        "es": "¡En la cueva hay una gema y un cuchillo!"
       },
       "flow": [
         "story_moment",

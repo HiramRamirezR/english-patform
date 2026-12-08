@@ -193,7 +193,7 @@
       ],
       "story": {
         "en": "I love the campfire! I love it so much!",
-        "es": "¡Me encanta la fogata! ¡Me encanta mucho!"
+        "es": "¡Me encanta la fogata! ¡Me encanta muchísimo!"
       },
       "flow": [
         "story_moment",
@@ -282,7 +282,7 @@
         "I don't think so"
       ],
       "story": {
-        "en": "The lake is cold! It is too much for me.",
+        "en": "The lake is cold! That is too much for me.",
         "es": "¡El lago está frío! Es demasiado para mí."
       },
       "flow": [
@@ -433,7 +433,7 @@
       ],
       "story": {
         "en": "I feel relaxed by the fire. I feel sleepy, too!",
-        "es": "Me siento relajado junto al fuego. ¡También tengo sueño!"
+        "es": "Me siento relajado/a junto al fuego. ¡También tengo sueño!"
       },
       "flow": [
         "story_moment",
@@ -602,7 +602,7 @@
         {
           "role": "moon",
           "en": "Welcome to the campfire! What do you think of the trip?",
-          "es": "¡Bienvenido a la fogata! ¿Qué piensas del viaje?"
+          "es": "¡Bienvenido/a a la fogata! ¿Qué piensas del viaje?"
         },
         {
           "role": "student",
@@ -612,7 +612,7 @@
         {
           "role": "moon",
           "en": "I love the campfire too. Do you like it?",
-          "es": "Yo también amo la fogata. ¿Te gusta?"
+          "es": "Yo también adoro la fogata. ¿Te gusta?"
         },
         {
           "role": "student",
@@ -637,12 +637,12 @@
         {
           "role": "student",
           "en": "I feel relaxed and sleepy.",
-          "es": "Me siento relajado y con sueño."
+          "es": "Me siento relajado/a y con sueño."
         },
         {
           "role": "moon",
           "en": "Good night, my friend!",
-          "es": "¡Buenas noches, amigo!"
+          "es": "¡Buenas noches, amigo/a!"
         },
         {
           "role": "student",

@@ -51,7 +51,7 @@
       "vocab_review": ["Good morning", "Time"],
       "story": {
         "en": "In the morning, the sun is up. Good morning, frog!",
-        "es": "Por la mañana, el sol está arriba. ¡Buenos días, sapo!"
+        "es": "Por la mañana, ya salió el sol. ¡Buenos días, sapo!"
       },
       "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
     },
@@ -129,7 +129,7 @@
       "vocab_review": ["Late", "Hurry up"],
       "story": {
         "en": "Wait for me! The clock says it is late.",
-        "es": "¡Espera por mí! El reloj dice que es tarde."
+        "es": "¡Espérame! El reloj dice que ya es tarde."
       },
       "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
     },

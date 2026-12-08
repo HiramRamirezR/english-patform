@@ -43,8 +43,8 @@
         "It is sunny"
       ],
       "story": {
-        "en": "Listen to the drops! It is raining now. Where is my umbrella?",
-        "es": "¡Escucha las gotas! Ahora está lloviendo. ¿Dónde está mi paraguas?"
+        "en": "Listen to the drops! It is raining now. Where is my jacket?",
+        "es": "¡Escucha las gotas! Ahora está lloviendo. ¿Dónde está mi chaqueta?"
       },
       "flow": [
         "story_moment",
@@ -188,8 +188,8 @@
         "Windy"
       ],
       "story": {
-        "en": "Look! It is snowing on the high mountain. Let's make a snowman!",
-        "es": "¡Mira! Está nevando en la montaña alta. ¡Vamos a hacer un muñeco de nieve!"
+        "en": "Look! It is snowing at the top of the mountain. Let's make a snowman!",
+        "es": "¡Mira! Está nevando en lo alto de la montaña. ¡Vamos a hacer un muñeco de nieve!"
       },
       "flow": [
         "story_moment",
@@ -308,7 +308,7 @@
       ],
       "story": {
         "en": "Thunder! A big storm is coming. Be careful!",
-        "es": "¡Trueno! Viene una tormenta grande. ¡Ten cuidado!"
+        "es": "¡Trueno! Viene una gran tormenta. ¡Ten cuidado!"
       },
       "flow": [
         "story_moment",
@@ -607,7 +607,7 @@
         {
           "role": "moon",
           "en": "Oh no, the clouds are coming. What do you think?",
-          "es": "Oh no, vienen las nubes. ¿Qué opinas?"
+          "es": "¡Ay, no! Vienen las nubes. ¿Qué opinas?"
         },
         {
           "role": "student",

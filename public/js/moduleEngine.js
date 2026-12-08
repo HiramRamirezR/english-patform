@@ -2,6 +2,7 @@ import { db, auth } from './auth.js';
 import { collection, addDoc, serverTimestamp, doc, updateDoc, arrayUnion } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore.js";
 import { getStorage, ref, uploadBytes, getDownloadURL } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-storage.js";
 import { sendDiscordNotification } from './discord.js';
+import { createBossScene } from './bossScene.js';
 
 /**
  * Module Learning Engine 🌲
@@ -1458,9 +1459,14 @@ export class MoonsforestEngine {
 
         this.container.appendChild(box);
 
+        // Escena 3D del jefe (Three.js). Si no carga, el jefe sigue funcionando sin ella.
+        let bossFx = null;
+        createBossScene(box, { name: 'Guardián de la Cumbre' }).then(fx => { bossFx = fx; });
+
         const nextWord = () => {
             if (hp <= 0) {
                 // Game Over logic
+                bossFx?.lose();
                 micBtn.style.display = 'none';
                 targetDisplay.innerText = "Game Over!";
                 targetDisplay.className = 'speed-target-display';
@@ -1477,6 +1483,7 @@ export class MoonsforestEngine {
 
             if (currentIndex >= targetWords.length) {
                 // Boss Defeated
+                bossFx?.defeat();
                 micBtn.style.display = 'none';
                 targetDisplay.innerText = "¡Jefe Derrotado!";
                 targetDisplay.className = 'speed-target-display success-word';
@@ -1532,6 +1539,7 @@ export class MoonsforestEngine {
                     this.playSound('error');
                     targetDisplay.classList.add('fail-word');
                     document.getElementById(`boss-dot-${currentIndex}`).classList.add('miss');
+                    bossFx?.miss();
                     currentIndex++;
                     setTimeout(() => {
                         targetDisplay.classList.remove('fail-word');
@@ -1591,6 +1599,7 @@ export class MoonsforestEngine {
                     this.playSound('success');
                     targetDisplay.classList.add('success-word');
                     document.getElementById(`boss-dot-${currentIndex}`).classList.add('hit');
+                    bossFx?.hit();
 
                     currentIndex++;
                     setTimeout(() => {

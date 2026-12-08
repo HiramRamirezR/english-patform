@@ -449,7 +449,7 @@
       ],
       "story": {
         "en": "Do you like to play games? I like to play soccer and games!",
-        "es": "¿Te gusta jugar juegos? ¡Me gusta jugar fútbol y juegos!"
+        "es": "¿Te gusta jugar a los juegos? ¡Me gusta jugar al fútbol y a los juegos!"
       },
       "flow": [
         "story_moment",

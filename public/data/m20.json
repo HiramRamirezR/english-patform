@@ -507,8 +507,8 @@
         "Tell me"
       ],
       "story": {
-        "en": "Practice everything with Moon. Tell me your plans and your opinion!",
-        "es": "¡Practica todo con Moon! ¡Cuéntame tus planes y tu opinión!"
+        "en": "Practice everything with Moon. Tell me your plans and your opinions!",
+        "es": "¡Practica todo con Moon! ¡Cuéntame tus planes y tus opiniones!"
       },
       "flow": [
         "story_moment",

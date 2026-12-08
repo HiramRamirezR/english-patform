@@ -159,7 +159,7 @@
       ],
       "story": {
         "en": "Can you jump over the river? No, I can't! It is too big.",
-        "es": "¿Puedes saltar el río? No, no puedo. ¡Es muy grande!"
+        "es": "¿Puedes saltar sobre el río? No, no puedo. ¡Es muy grande!"
       },
       "flow": [
         "story_moment",
@@ -390,7 +390,7 @@
       ],
       "story": {
         "en": "I am good at math! I can count to ten.",
-        "es": "¡Soy bueno en matemáticas! Puedo contar hasta diez."
+        "es": "¡Soy bueno/a en matemáticas! Puedo contar hasta diez."
       },
       "flow": [
         "story_moment",
@@ -507,7 +507,7 @@
       ],
       "story": {
         "en": "Great! Let's go! Can you climb the tree? Yes, I can!",
-        "es": "¡Genial! ¡Vamos! ¿Puedes trepar el árbol? ¡Sí, puedo!"
+        "es": "¡Genial! ¡Vamos! ¿Puedes escalar el árbol? ¡Sí, puedo!"
       },
       "flow": [
         "story_moment",
@@ -564,7 +564,7 @@
       "vocab_review": [],
       "story": {
         "en": "The owl guardian is ready. Show Moon what you can do!",
-        "es": "El guardián búho está listo. ¡Muéstrale a Moon lo que puedes hacer!"
+        "es": "El guardián del nido está listo. ¡Muéstrale a Moon lo que puedes hacer!"
       },
       "flow": [
         "story_moment",
@@ -589,7 +589,7 @@
         {
           "role": "student",
           "en": "Yes, I can! I can climb trees. Can you swim?",
-          "es": "¡Sí, puedo! Puedo trepar árboles. ¿Puedes nadar?"
+          "es": "¡Sí, puedo! Puedo escalar árboles. ¿Puedes nadar?"
         },
         {
           "role": "moon",

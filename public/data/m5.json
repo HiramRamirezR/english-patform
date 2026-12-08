@@ -43,8 +43,8 @@
         "Small"
       ],
       "story": {
-        "en": "The bear is happy! The climb is big, and I am tired now.",
-        "es": "¡El oso está feliz! La subida es grande, y ahora estoy cansado."
+        "en": "The bear is happy! The mountain is big, and I am tired now.",
+        "es": "¡El oso está feliz! La montaña es grande, y ahora estoy cansado/a."
       },
       "flow": [
         "story_moment",
@@ -102,7 +102,7 @@
       ],
       "story": {
         "en": "The river is fast! The bear is slow. Are you fast or slow?",
-        "es": "¡El río es rápido! El oso es lento. ¿Eres rápido o lento?"
+        "es": "¡El río es rápido! El oso es lento. ¿Eres rápido/a o lento/a?"
       },
       "flow": [
         "story_moment",
@@ -249,7 +249,7 @@
       ],
       "story": {
         "en": "We climb fast. I am tired! But I am happy.",
-        "es": "Subimos rápido. ¡Estoy cansado! Pero estoy feliz."
+        "es": "Subimos rápido. ¡Estoy cansado/a! Pero estoy feliz."
       },
       "flow": [
         "story_moment",
@@ -513,7 +513,7 @@
       ],
       "story": {
         "en": "Look! The big rock is old. Let's go! I am tired, but I am happy.",
-        "es": "¡Mira! La roca grande es vieja. ¡Vamos! Estoy cansado, pero estoy feliz."
+        "es": "¡Mira! La roca grande es vieja. ¡Vamos! Estoy cansado/a, pero estoy feliz."
       },
       "flow": [
         "story_moment",
@@ -610,12 +610,12 @@
         {
           "role": "moon",
           "en": "How do you feel? Are you tired?",
-          "es": "¿Cómo te sientes? ¿Estás cansado?"
+          "es": "¿Cómo te sientes? ¿Estás cansado/a?"
         },
         {
           "role": "student",
           "en": "I am tired, but I am happy!",
-          "es": "¡Estoy cansado, pero estoy feliz!"
+          "es": "¡Estoy cansado/a, pero estoy feliz!"
         },
         {
           "role": "moon",

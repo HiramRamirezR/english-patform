@@ -397,7 +397,7 @@
       ],
       "story": {
         "en": "When it is hot, I wear shorts and sandals.",
-        "es": "Cuando hace calor, me pongo shorts y sandalias."
+        "es": "Cuando hace calor, me pongo pantalones cortos y sandalias."
       },
       "flow": [
         "story_moment",
@@ -624,7 +624,7 @@
         {
           "role": "student",
           "en": "Let's go! I am ready.",
-          "es": "¡Vamos! Estoy listo."
+          "es": "¡Vamos! Estoy listo/a."
         }
       ]
     }

@@ -155,7 +155,7 @@
       "vocab_review": ["His", "Her", "My", "Sister"],
       "story": {
         "en": "This is my baby sister. She is kind!",
-        "es": "Esta es mi hermana bebé. ¡Ella es amable!"
+        "es": "Esta es mi hermanita. ¡Ella es amable!"
       },
       "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
     },
@@ -181,7 +181,7 @@
       "vocab_review": ["Tall", "Kind", "Grandpa"],
       "story": {
         "en": "Her father is tall. His mother is kind. Grandpa is funny too!",
-        "es": "El papá de ella es alto. La mamá de él es amable. ¡Abuelo también es gracioso!"
+        "es": "El papá de ella es alto. La mamá de él es amable. ¡El abuelo también es gracioso!"
       },
       "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
     },

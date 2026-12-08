@@ -1,0 +1,343 @@
+{
+  "intro": {
+    "scenes": [
+      {
+        "mood": "camino",
+        "en": "Welcome, traveler! I am Moon, and I will be your guide on this mountain.",
+        "es": "¡Bienvenido, viajero! Soy Moon y seré tu guía en esta montaña."
+      },
+      {
+        "mood": "niebla",
+        "en": "Look, there is a little fog. Do not worry. The path is still open.",
+        "es": "Mira, hay un poco de niebla. No te preocupes. El camino sigue abierto."
+      },
+      {
+        "mood": "luz",
+        "en": "Look up! Do you see the light on the top? That is the summit. Let's go!",
+        "es": "¡Mira arriba! ¿Ves la luz en la cima? Es la cumbre. ¡Vamos!"
+      }
+    ]
+  },
+  "interludes": {
+    "m1": {
+      "title": "El Campamento Base",
+      "scenes": [
+        {
+          "mood": "camino",
+          "en": "Here is the Base Camp. The tents are ready and the fire is lit.",
+          "es": "Aquí está el Campamento Base. Las tiendas están listas y la fogata está encendida."
+        },
+        {
+          "mood": "fogata",
+          "en": "Gather around the fire. Let's learn to say Hello and Goodbye!",
+          "es": "Reúnete alrededor de la fogata. ¡Aprendamos a decir Hola y Adiós!"
+        }
+      ]
+    },
+    "m2": {
+      "title": "Hacia el Puente",
+      "scenes": [
+        {
+          "mood": "fogata",
+          "en": "At the camp, you said Hello and Goodbye. Moon smiled. The trail is calling.",
+          "es": "En el campamento dijiste Hola y Adiós. Moon sonrió. El sendero nos llama."
+        },
+        {
+          "mood": "luz",
+          "en": "Look! This is a bridge. That is a river. It is beautiful!",
+          "es": "¡Mira! Esto es un puente. Aquello es un río. ¡Es hermoso!"
+        }
+      ]
+    },
+    "m3": {
+      "title": "Junto al Río",
+      "scenes": [
+        {
+          "mood": "camino",
+          "en": "You crossed the bridge! This is great. Now we hear a river nearby.",
+          "es": "¡Cruzaste el puente! Esto es genial. Ahora escuchamos un río cerca."
+        },
+        {
+          "mood": "rio",
+          "en": "Listen to the river! It whispers: Family, family! Tell me about your family.",
+          "es": "¡Escucha el río! Susurra: ¡Familia, familia! Háblame de tu familia."
+        }
+      ]
+    },
+    "m4": {
+      "title": "La Entrada a la Cueva",
+      "scenes": [
+        {
+          "mood": "camino",
+          "en": "You learned about your family. Now we walk to a cave by the river.",
+          "es": "Aprendiste sobre tu familia. Ahora caminamos hacia una cueva junto al río."
+        },
+        {
+          "mood": "niebla",
+          "en": "Listen to the echo! Let's ask basic questions, like: What is your name?",
+          "es": "¡Escucha el eco! Aprendamos preguntas básicas, como: ¿Cuál es tu nombre?"
+        }
+      ]
+    },
+    "m5": {
+      "title": "Las Rocas Hablan",
+      "scenes": [
+        {
+          "mood": "cumbre",
+          "en": "In the cave you asked questions, and the echo answered. Now come see the rocks!",
+          "es": "En la cueva hiciste preguntas y el eco respondió. ¡Ahora ven a ver las rocas!"
+        },
+        {
+          "mood": "luz",
+          "en": "Look at the rocks! They are big, tall, and beautiful. Tell me about them!",
+          "es": "¡Mira las rocas! Son grandes, altas y hermosas. ¡Háblame de ellas!"
+        }
+      ]
+    },
+    "m6": {
+      "title": "Entre los Árboles",
+      "scenes": [
+        {
+          "mood": "bosque",
+          "en": "The rocks taught you words to describe things. You are doing great!",
+          "es": "Las rocas te enseñaron palabras para describir las cosas. ¡Lo estás haciendo muy bien!"
+        },
+        {
+          "mood": "bosque",
+          "en": "Now we enter a dense forest. Do you like trees? I like the forest a lot!",
+          "es": "Ahora entramos a un bosque denso. ¿Te gustan los árboles? ¡A mí me gusta mucho el bosque!"
+        }
+      ]
+    },
+    "m7": {
+      "title": "El Sendero del Zorro",
+      "scenes": [
+        {
+          "mood": "niebla",
+          "en": "In the forest you shared what you like. Now the morning mist is soft.",
+          "es": "En el bosque dijiste lo que te gusta. Ahora la niebla de la mañana es suave."
+        },
+        {
+          "mood": "camino",
+          "en": "A fox! Every day he wakes up early. What do you do every day?",
+          "es": "¡Un zorro! Cada día se despierta temprano. ¿Qué haces tú cada día?"
+        }
+      ]
+    },
+    "m8": {
+      "title": "El Vuelo del Búho",
+      "scenes": [
+        {
+          "mood": "fogata",
+          "en": "The fox showed you his daily routine. Now look up at the trees.",
+          "es": "El zorro te mostró su rutina diaria. Ahora mira hacia arriba, a los árboles."
+        },
+        {
+          "mood": "luz",
+          "en": "An owl! I can fly high. Can you climb? Yes, I can!",
+          "es": "¡Un búho! Yo puedo volar alto. ¿Puedes trepar? ¡Sí, puedo!"
+        }
+      ]
+    },
+    "m9": {
+      "title": "Nubes sobre la Montaña",
+      "scenes": [
+        {
+          "mood": "niebla",
+          "en": "The owl told you what he can do. Now clouds gather over the mountain.",
+          "es": "El búho te contó lo que puede hacer. Ahora se juntan nubes sobre la montaña."
+        },
+        {
+          "mood": "tormenta",
+          "en": "It is windy and it is raining. What is the weather like today?",
+          "es": "Hace viento y llueve. ¿Cómo está el clima hoy?"
+        }
+      ]
+    },
+    "m10": {
+      "title": "Los Colores del Arcoíris",
+      "scenes": [
+        {
+          "mood": "luz",
+          "en": "After the storm, a rainbow shines! The weather is better now.",
+          "es": "¡Después de la tormenta brilla un arcoíris! El clima está mejor ahora."
+        },
+        {
+          "mood": "camino",
+          "en": "Look at my jacket! I wear a jacket when it is cold. Let's dress warm!",
+          "es": "¡Mira mi chaqueta! Me la pongo cuando hace frío. ¡Vamos a vestirnos bien!"
+        }
+      ]
+    },
+    "m11": {
+      "title": "El Zumbido de las Abejas",
+      "scenes": [
+        {
+          "mood": "fogata",
+          "en": "You know your clothes now. Let's warm up by the fire!",
+          "es": "Ya conoces tu ropa. ¡Calentémonos junto a la fogata!"
+        },
+        {
+          "mood": "bosque",
+          "en": "Bzz! Bees! One, two, three, four. Let's count how many bees there are!",
+          "es": "¡Bzz! ¡Abejas! Uno, dos, tres, cuatro. ¡Contemos cuántas abejas hay!"
+        }
+      ]
+    },
+    "m12": {
+      "title": "El Círculo de Hongos",
+      "scenes": [
+        {
+          "mood": "camino",
+          "en": "You can count now: one, two, three! Look at the mushrooms in a circle.",
+          "es": "¡Ya sabes contar: uno, dos, tres! Mira los hongos en círculo."
+        },
+        {
+          "mood": "niebla",
+          "en": "Where is the map? It is in your bag. Let's find where things are!",
+          "es": "¿Dónde está el mapa? Está en tu mochila. ¡Vamos a encontrar dónde están las cosas!"
+        }
+      ]
+    },
+    "m13": {
+      "title": "El Jardín Secreto",
+      "scenes": [
+        {
+          "mood": "luz",
+          "en": "You found the map and the mushrooms. Now a little garden with a table appears.",
+          "es": "Encontraste el mapa y los hongos. Ahora aparece un pequeño jardín con una mesa."
+        },
+        {
+          "mood": "fogata",
+          "en": "Let's eat at the restaurant! Here is the menu.",
+          "es": "¡Vamos a comer al restaurante! Aquí está el menú."
+        }
+      ]
+    },
+    "m14": {
+      "title": "El Camino de la Serpiente",
+      "scenes": [
+        {
+          "mood": "camino",
+          "en": "You enjoyed your meal. Now the path bends like a snake.",
+          "es": "Disfrutaste la comida. Ahora el camino se curva como una serpiente."
+        },
+        {
+          "mood": "bosque",
+          "en": "Go straight. Turn left. Turn right. Let's follow the snake path!",
+          "es": "Sigue derecho. Gira a la izquierda. Gira a la derecha. ¡Sigamos el camino de la serpiente!"
+        }
+      ]
+    },
+    "m15": {
+      "title": "La Orilla del Estanque",
+      "scenes": [
+        {
+          "mood": "rio",
+          "en": "You learned to find the way. Now a little pond sparkles near us.",
+          "es": "Aprendiste a encontrar el camino. Ahora un pequeño estanque brilla cerca."
+        },
+        {
+          "mood": "camino",
+          "en": "Look at the clock! What time is it? Let's learn to tell the time!",
+          "es": "¡Mira el reloj! ¿Qué hora es? ¡Aprendamos a decir la hora!"
+        }
+      ]
+    },
+    "m16": {
+      "title": "La Telaraña de Plata",
+      "scenes": [
+        {
+          "mood": "luz",
+          "en": "You know the time now. The morning is here, and the spider web shines.",
+          "es": "Ya sabes la hora. Llegó la mañana y la telaraña brilla."
+        },
+        {
+          "mood": "niebla",
+          "en": "Yesterday I walked. Yesterday I climbed! Let's learn about yesterday!",
+          "es": "¡Ayer caminé. Ayer subí! ¡Aprendamos sobre el pasado!"
+        }
+      ]
+    },
+    "m17": {
+      "title": "Las Huellas del Barro",
+      "scenes": [
+        {
+          "mood": "camino",
+          "en": "Yesterday you walked and climbed. Now look at the footprints in the mud.",
+          "es": "Ayer caminaste y subiste. Ahora mira las huellas en el barro."
+        },
+        {
+          "mood": "rio",
+          "en": "Look at the footprints! Yesterday I went up the hill and I saw a fox. Let's learn more about yesterday!",
+          "es": "¡Mira las huellas! Ayer subí la colina y vi un zorro. ¡Aprendamos más sobre el pasado!"
+        }
+      ]
+    },
+    "m18": {
+      "title": "El Tronco Hueco",
+      "scenes": [
+        {
+          "mood": "bosque",
+          "en": "You went up and you saw many things. Now a hollow log waits for us.",
+          "es": "Subiste y viste muchas cosas. Ahora un tronco hueco nos espera."
+        },
+        {
+          "mood": "camino",
+          "en": "Tomorrow I am going to climb the summit! What are you going to do?",
+          "es": "¡Mañana voy a subir a la cumbre! ¿Qué vas a hacer tú?"
+        }
+      ]
+    },
+    "m19": {
+      "title": "La Antigua Fogata",
+      "scenes": [
+        {
+          "mood": "fogata",
+          "en": "You made plans for tomorrow. Now let's sit by an old campfire.",
+          "es": "Hiciste planes para mañana. Ahora sentémonos junto a una antigua fogata."
+        },
+        {
+          "mood": "luz",
+          "en": "I think this trip is fun! What do you think? Tell me your opinion!",
+          "es": "¡Creo que este viaje es divertido! ¿Qué piensas? ¡Dime tu opinión!"
+        }
+      ]
+    },
+    "m20": {
+      "title": "Hacia la Cumbre",
+      "scenes": [
+        {
+          "mood": "luz",
+          "en": "You have learned so much! Moon is proud of you.",
+          "es": "¡Has aprendido muchísimo! Moon está orgulloso de ti."
+        },
+        {
+          "mood": "cumbre",
+          "en": "Almost there! Keep going, you can do it! Look at the summit!",
+          "es": "¡Ya casi llegamos! ¡Sigue así, tú puedes! ¡Mira la cumbre!"
+        }
+      ]
+    }
+  },
+  "ending": {
+    "title": "La Cumbre",
+    "scenes": [
+      {
+        "mood": "cumbre",
+        "en": "We made it! We are at the summit. The view is beautiful!",
+        "es": "¡Lo logramos! Estamos en la cumbre. ¡La vista es hermosa!"
+      },
+      {
+        "mood": "luz",
+        "en": "Thank you, Moon! I climbed the mountain with you.",
+        "es": "¡Gracias, Moon! Subí la montaña contigo."
+      },
+      {
+        "mood": "camino",
+        "en": "Goodbye, Moon. See you on the next mountain!",
+        "es": "Adiós, Moon. ¡Nos vemos en la próxima montaña!"
+      }
+    ]
+  }
+}

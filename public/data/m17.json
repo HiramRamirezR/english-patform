@@ -37,8 +37,8 @@
       "vocab_new": ["I saw a bird", "Bird"],
       "vocab_review": ["Saw", "I went to the park"],
       "story": {
-        "en": "I saw a bird in the tree. It is blue!",
-        "es": "Vi un pájaro en el árbol. ¡Es azul!"
+        "en": "I saw a bird in a tree. It is blue!",
+        "es": "Vi un pájaro en un árbol. ¡Es azul!"
       },
       "flow": ["story_moment", "listen_click", "echo_chamber", "picture_it", "interstitial_moon", "echo_chamber_translation", "speed_speak", "memory_flip", "matching"]
     },

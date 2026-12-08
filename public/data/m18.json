@@ -188,7 +188,7 @@
         "Food"
       ],
       "story": {
-        "en": "It is lunch time! I am going to eat rice and fish.",
+        "en": "It is lunchtime! I am going to eat rice and fish.",
         "es": "¡Es hora del almuerzo! Voy a comer arroz y pescado."
       },
       "flow": [
@@ -397,7 +397,7 @@
       ],
       "story": {
         "en": "I have a plan for today. I am not busy! Do you have a plan?",
-        "es": "Tengo un plan para hoy. ¡No estoy ocupado! ¿Tienes un plan?"
+        "es": "Tengo un plan para hoy. ¡No estoy ocupado/a! ¿Tienes un plan?"
       },
       "flow": [
         "story_moment",
